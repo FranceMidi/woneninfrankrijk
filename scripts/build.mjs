@@ -37,8 +37,16 @@ const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 const write = (rel, html) => {
   const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, rel.endsWith(".html") ? externeLinks(html) : html);
 };
+// Links naar andere sites (France Midi, officiële bronnen…) openen in een nieuw venster.
+function externeLinks(html) {
+  return html.replace(/<a\s([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>/g, (m, voor, url, na) => {
+    if (/^https?:\/\/(www\.)?woneninfrankrijk\.fr(\/|$)/.test(url) || /\btarget=/.test(voor + na)) return m;
+    const attrs = (voor + na).replace(/\s*rel="[^"]*"/, "");
+    return `<a ${attrs.trim() ? attrs.trim() + " " : ""}href="${url}" target="_blank" rel="noopener">`;
+  });
+}
 const copyDir = (from, to) => {
   if (!fs.existsSync(from)) return;
   fs.mkdirSync(to, { recursive: true });
