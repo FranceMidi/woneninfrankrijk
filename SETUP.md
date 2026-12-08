@@ -41,3 +41,26 @@ Zonder deze stap werkt de site gewoon; woorden worden dan alleen op het toestel 
    - Redirect URLs: `https://woneninfrankrijk.fr/mijn-lijst/` en `https://woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` (en eventueel `https://*-woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` voor previews)
 5. **Authentication → Emails**: pas de teksten aan naar het Nederlands (optioneel). Voor veel aanmeldingen per dag stel je best een eigen SMTP in (bv. via MailerLite of een andere mailprovider).
 6. **Project Settings → API**: kopieer de *Project URL* en de *anon public* key en zet ze in `static/assets/js/config.js`. De anon key mag publiek staan; de tabel is beschermd met Row Level Security.
+
+## 5. Nieuwsbrief via MailerLite
+
+De nieuwsbriefformulieren (onder elk artikel, op de startpagina, op `/nieuwsbrief/` en als vakje bij het aanmaken van een account) sturen naar `/api/nieuwsbrief`. Die route draait in de Worker (`worker/index.js`) en zet de inschrijving in MailerLite. Het toestemmingsvakje staat nooit vooraf aangevinkt.
+
+In MailerLite:
+
+1. **Groep maken:** Subscribers → Groups → Create group, bijvoorbeeld "Wonen in Frankrijk". Open de groep: het nummer in de adresbalk is de **group ID**.
+2. **Double opt-in aanzetten:** Account settings → Subscribe settings → Double opt-in for API and integrations. Dan krijgt elke nieuwe inschrijver eerst een bevestigingsmail (aangeraden voor GDPR, en het formulier zegt dat ook).
+3. **Optioneel veld `bron`:** Subscribers → Fields → Create field "bron" (tekst). Dan zie je per inschrijver op welke pagina die zich inschreef (bijvoorbeeld `artikel:huis/zonnepanelen`).
+4. **API-token maken:** Integrations → API → Generate new token. Kopieer het meteen.
+5. **Welkomstmail:** Automations → nieuwe automatisering met trigger "When subscriber joins group" → groep "Wonen in Frankrijk". Hier kan je een welkomstmail met een link naar France Midi zetten.
+
+In Cloudflare (Workers & Pages → woneninfrankrijk → Settings → Variables and Secrets):
+
+| Naam | Type | Waarde |
+|---|---|---|
+| `MAILERLITE_API_KEY` | **Secret** | het API-token uit stap 4 |
+| `MAILERLITE_GROUP_ID` | Text | de group ID uit stap 1 |
+
+Daarna opnieuw deployen. Zolang die twee ontbreken, toont het formulier "Inschrijven lukt nog niet".
+
+Het privacybeleid staat op `/privacy/` (gemaakt in `scripts/build.mjs`). Pas het aan als er iets verandert aan wat we bewaren.
