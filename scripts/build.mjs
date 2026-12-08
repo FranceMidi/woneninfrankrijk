@@ -64,7 +64,8 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${canonical}">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILD_ID}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wonen in Frankrijk">
@@ -78,7 +79,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">W</span><span><b>Wonen in <span>Frankrijk</span></b><small>een gids van France Midi</small></span></a>
+    <a class="logo" href="/" title="Naar de startpagina van Wonen in Frankrijk"><img src="/assets/img/logo-wonen.svg" alt="France Midi: Wonen in Frankrijk" width="640" height="152"></a>
     <nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
@@ -95,7 +96,7 @@ ${body}
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="foot-title">Wonen in Frankrijk</p>
+      <a class="foot-fm" href="https://francemidi.com" title="Naar francemidi.com"><img class="foot-logo" src="/assets/img/logo-wit.svg" alt="France Midi" width="168" height="40"></a>
       <p>Praktische uitleg in het Nederlands over het leven in Frankrijk, geschreven door Koen en Bieke, een Vlaams koppel dat sinds 2016 in de Gard woont.</p>
       <p class="foot-note">We controleren elke pagina bij de officiële bronnen (service-public.fr, impots.gouv.fr, ameli.fr) en vermelden de datum. Regels veranderen; bij twijfel heeft de officiële bron altijd gelijk.</p>
     </div>
