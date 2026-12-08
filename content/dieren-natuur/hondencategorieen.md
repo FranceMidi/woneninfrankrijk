@@ -16,6 +16,8 @@ bronnen:
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F35788
   - titel: "Douane: fiche chiens de catégorie 1 et 2 (2026)"
     url: https://www.douane.gouv.fr/sites/default/files/2026-07/31/Fiche%20chiens%20de%20cat%C3%A9gorie%201%20et%202.pdf
+  - titel: "De officiële lijst: arrêté du 27 avril 1999, met de kenmerken per type in de bijlage (kopie van de prefectuur Indre-et-Loire)"
+    url: https://www.indre-et-loire.gouv.fr/index.php/contenu/telechargement/3179/15480/file/AM-27-04-99-chiens-dangereux.pdf
   - titel: "Ministère de l'Agriculture: Les chiens de catégorie 1 et 2 et les chiens dangereux"
     url: https://agriculture.gouv.fr/les-chiens-de-categorie-1-et-2-et-les-chiens-dangereux
 francemidi:
@@ -44,6 +46,15 @@ Het gaat dus om **kruisingen en honden zonder papieren** die op deze rassen lijk
 ### En de rest?
 
 Andere rassen staan niet op de lijst, ook niet als ze groot zijn of een slechte naam hebben. Een Staffordshire **bull** terrier (de kleinere "staffie") is bijvoorbeeld een ander ras dan de American Staffordshire terrier en staat niet op de lijst. Let wel: elke hond kan als **gevaarlijk** worden beschouwd na een bijtincident, los van zijn ras.
+
+## De officiële lijst
+
+De categorieën staan in de wet (artikel L211-12 van de Code rural). De lijst van types staat in het **ministerieel besluit van 27 april 1999** (*arrêté du 27 avril 1999*). In de **bijlage** van dat besluit staan de lichamelijke kenmerken waaraan een dierenarts een type herkent: een zwaar, gespierd lichaam met een brede kop, plus richtwaarden per type voor de schofthoogte en de borstomtrek. Een type "pitbull" is bijvoorbeeld ongeveer 35 tot 50 cm hoog en heeft een borstomtrek van 60 tot 80 cm.
+
+- [Het besluit van 27 april 1999 met de bijlage (pdf, prefectuur Indre-et-Loire)](https://www.indre-et-loire.gouv.fr/index.php/contenu/telechargement/3179/15480/file/AM-27-04-99-chiens-dangereux.pdf)
+- [Uitleg van het ministerie van Landbouw](https://agriculture.gouv.fr/les-chiens-de-categorie-1-et-2-et-les-chiens-dangereux)
+- [Service-public.fr: de regels voor eigenaars (F1839)](https://www.service-public.gouv.fr/particuliers/vosdroits/F1839)
+- [Douane: wat geldt aan de grens (pdf, 2026)](https://www.douane.gouv.fr/sites/default/files/2026-07/31/Fiche%20chiens%20de%20cat%C3%A9gorie%201%20et%202.pdf)
 
 ## Hoe weet je of jouw hond erbij hoort?
 
