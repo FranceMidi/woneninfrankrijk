@@ -45,10 +45,30 @@ async function inschrijven(request, env) {
   return reply(502, { ok: false, fout: "Er ging iets mis. Probeer het later opnieuw." });
 }
 
+const HOOFDDOMEIN = "woneninfrankrijk.fr";
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // www en andere hostnamen op onze zone → hoofddomein (301, pad en query behouden)
+    if (url.hostname === "www." + HOOFDDOMEIN) {
+      url.hostname = HOOFDDOMEIN;
+      url.protocol = "https:";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
-    return env.ASSETS.fetch(request);
+
+    const res = await env.ASSETS.fetch(request);
+
+    // workers.dev (productie en previews) niet laten indexeren: zoekmachines
+    // moeten alleen woneninfrankrijk.fr tonen.
+    if (url.hostname.endsWith(".workers.dev")) {
+      const kopie = new Response(res.body, res);
+      kopie.headers.set("x-robots-tag", "noindex");
+      return kopie;
+    }
+    return res;
   },
 };

@@ -19,7 +19,8 @@ Elke push naar `main` zet de productieversie online. Elke andere branch of pull 
 
 1. Zet het domein in Cloudflare (**Add a site**) als het daar nog niet staat, en pas de nameservers aan bij je registrar.
 2. In de Worker → **Settings → Domains & Routes → Add → Custom domain** → voeg `woneninfrankrijk.fr` en `www.woneninfrankrijk.fr` toe.
-3. Laat `www` doorverwijzen naar het hoofddomein: **Rules → Redirect Rules** in de zone woneninfrankrijk.fr, of een Bulk Redirect `www.woneninfrankrijk.fr` → `https://woneninfrankrijk.fr` (301, pad behouden).
+3. `www` hoeft geen eigen Redirect Rule: de Worker stuurt `www.woneninfrankrijk.fr` zelf met een 301 door naar `https://woneninfrankrijk.fr` (pad en query blijven behouden). Het adres `www` moet wel als Custom domain gekoppeld zijn.
+4. Het workers.dev-adres en de previews blijven werken, maar krijgen de header `X-Robots-Tag: noindex`, zodat zoekmachines alleen woneninfrankrijk.fr tonen. Canonical-links, og:url, sitemap en robots.txt wijzen altijd naar woneninfrankrijk.fr.
 
 ## 3. leveninfrankrijk.com doorverwijzen
 

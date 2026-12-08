@@ -1,6 +1,6 @@
 {
   // Cloudflare Workers: serveert de statische site uit dist/ (gebouwd met `npm run build`)
-  // en de nieuwsbrief-API in worker/index.js (alleen /api/*).
+  // via worker/index.js: nieuwsbrief-API, www → woneninfrankrijk.fr, noindex op workers.dev.
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "woneninfrankrijk",
   "main": "worker/index.js",
@@ -10,7 +10,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": true
   },
   "observability": { "enabled": true }
 }
