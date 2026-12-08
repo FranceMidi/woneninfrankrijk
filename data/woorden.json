@@ -5236,5 +5236,239 @@
   "nl": "oplichterij",
   "cat": "Mensen en dagelijks leven",
   "ex": "Attention, c'est une arnaque."
+ },
+ {
+  "fr": "onduleur",
+  "g": "m",
+  "nl": "omvormer",
+  "cat": "Huis",
+  "ex": "L'onduleur est dans le garage."
+ },
+ {
+  "fr": "termite",
+  "g": "m",
+  "nl": "termiet",
+  "cat": "Huis",
+  "ex": "Le voisin a trouvé des termites dans sa charpente."
+ },
+ {
+  "fr": "charpente",
+  "g": "f",
+  "nl": "dakgebinte",
+  "cat": "Huis",
+  "ex": "La charpente est en bois de châtaignier."
+ },
+ {
+  "fr": "égout",
+  "g": "m",
+  "nl": "riool",
+  "cat": "Huis",
+  "ex": "La rue sera raccordée à l'égout l'an prochain."
+ },
+ {
+  "fr": "raccordement",
+  "g": "m",
+  "nl": "aansluiting",
+  "cat": "Huis",
+  "ex": "Le raccordement coûte cher."
+ },
+ {
+  "fr": "plus-value",
+  "g": "f",
+  "nl": "meerwaarde",
+  "cat": "Huis",
+  "ex": "Il n'y a pas de plus-value sur la résidence principale."
+ },
+ {
+  "fr": "résidence secondaire",
+  "g": "f",
+  "nl": "tweede verblijf",
+  "cat": "Huis",
+  "ex": "C'est notre résidence secondaire."
+ },
+ {
+  "fr": "débroussaillement",
+  "g": "m",
+  "nl": "kreupelhout opruimen",
+  "cat": "Natuur en dieren",
+  "ex": "Le débroussaillement est obligatoire ici."
+ },
+ {
+  "fr": "broussailles",
+  "g": "f",
+  "nl": "kreupelhout, struikgewas",
+  "cat": "Natuur en dieren",
+  "ex": "Il faut couper les broussailles autour de la maison.",
+  "pl": true
+ },
+ {
+  "fr": "poulailler",
+  "g": "m",
+  "nl": "kippenhok",
+  "cat": "Natuur en dieren",
+  "ex": "Ferme bien le poulailler le soir."
+ },
+ {
+  "fr": "grippe aviaire",
+  "g": "f",
+  "nl": "vogelgriep",
+  "cat": "Natuur en dieren",
+  "ex": "À cause de la grippe aviaire, les poules restent à l'intérieur."
+ },
+ {
+  "fr": "crue",
+  "g": "f",
+  "nl": "hoogwater",
+  "cat": "Natuur en dieren",
+  "ex": "La rivière est en crue."
+ },
+ {
+  "fr": "carnet de santé",
+  "g": "m",
+  "nl": "gezondheidsboekje",
+  "cat": "Gezondheid",
+  "ex": "N'oubliez pas le carnet de santé."
+ },
+ {
+  "fr": "affection de longue durée",
+  "g": "f",
+  "nl": "langdurige ziekte",
+  "cat": "Gezondheid",
+  "ex": "Elle est en affection de longue durée."
+ },
+ {
+  "fr": "téléconsultation",
+  "g": "f",
+  "nl": "teleconsultatie",
+  "cat": "Gezondheid",
+  "ex": "J'ai fait une téléconsultation ce matin."
+ },
+ {
+  "fr": "protocole de soins",
+  "g": "m",
+  "nl": "zorgprotocol",
+  "cat": "Gezondheid",
+  "ex": "Le médecin remplit le protocole de soins."
+ },
+ {
+  "fr": "statuts",
+  "g": "m",
+  "nl": "statuten",
+  "cat": "Administratie",
+  "ex": "Les statuts sont signés par deux membres.",
+  "pl": true
+ },
+ {
+  "fr": "concession",
+  "g": "f",
+  "nl": "grafconcessie",
+  "cat": "Administratie",
+  "ex": "La concession est de trente ans."
+ },
+ {
+  "fr": "prélèvement à la source",
+  "g": "m",
+  "nl": "bronheffing",
+  "cat": "Administratie",
+  "ex": "Le prélèvement à la source apparaît sur la fiche de paie."
+ },
+ {
+  "fr": "acompte",
+  "g": "m",
+  "nl": "voorschot",
+  "cat": "Administratie",
+  "ex": "L'acompte est prélevé chaque mois."
+ },
+ {
+  "fr": "taux",
+  "g": "m",
+  "nl": "tarief, percentage",
+  "cat": "Administratie",
+  "ex": "Mon taux a changé en septembre."
+ },
+ {
+  "fr": "vendangeur",
+  "g": "m",
+  "nl": "druivenplukker",
+  "cat": "Werk en school",
+  "ex": "On cherche des vendangeurs."
+ },
+ {
+  "fr": "saisonnier",
+  "g": "m",
+  "nl": "seizoenarbeider",
+  "cat": "Werk en school",
+  "ex": "Il travaille comme saisonnier l'été."
+ },
+ {
+  "fr": "brevet",
+  "g": "m",
+  "nl": "brevet (diploma collège)",
+  "cat": "Werk en school",
+  "ex": "Mon fils passe le brevet en juin."
+ },
+ {
+  "fr": "vœu",
+  "g": "m",
+  "nl": "wens, keuze",
+  "cat": "Werk en school",
+  "ex": "Il a fait dix vœux sur Parcoursup."
+ },
+ {
+  "fr": "moto",
+  "g": "f",
+  "nl": "motor",
+  "cat": "Auto en vervoer",
+  "ex": "Il roule en moto dans les Cévennes."
+ },
+ {
+  "fr": "gants",
+  "g": "m",
+  "nl": "handschoenen",
+  "cat": "Auto en vervoer",
+  "ex": "Les gants sont obligatoires à moto.",
+  "pl": true
+ },
+ {
+  "fr": "fête votive",
+  "g": "f",
+  "nl": "dorpsfeest",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "La fête votive dure trois jours."
+ },
+ {
+  "fr": "comité des fêtes",
+  "g": "m",
+  "nl": "feestcomité",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "Le comité des fêtes cherche des bénévoles."
+ },
+ {
+  "fr": "loto",
+  "g": "m",
+  "nl": "lotto, bingo",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "Il y a un loto à la salle des fêtes samedi."
+ },
+ {
+  "fr": "la bise",
+  "g": "f",
+  "nl": "kus op de wang",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "On se fait la bise ?"
+ },
+ {
+  "fr": "tutoyer",
+  "g": null,
+  "nl": "tu zeggen",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "On peut se tutoyer ?"
+ },
+ {
+  "fr": "vouvoyer",
+  "g": null,
+  "nl": "vous zeggen",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "Je vouvoie encore mes voisins."
  }
 ]
