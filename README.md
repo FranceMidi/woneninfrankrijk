@@ -27,3 +27,14 @@ Regel: elke Franse regel controleren bij een officiële bron (service-public.fr,
 ## Online zetten
 
 Zie [SETUP.md](SETUP.md) voor Cloudflare Workers, de domeinen en Supabase.
+
+## Deelkaarten en favicon
+
+Elke pagina heeft een eigen deelkaart (`og:image`, 1200x630) in `static/og/`. Die kaart verschijnt bij delen via WhatsApp, Facebook of LinkedIn. Na nieuwe artikels maak je ze zo opnieuw:
+
+```
+npm run build
+npm i --no-save playwright && node scripts/deelkaarten.mjs
+```
+
+Zolang een nieuw artikel nog geen eigen kaart heeft, gebruikt het de algemene kaart. Het favicon is `static/assets/img/favicon.svg`: een terracotta huisje met tricolore. Het script maakt daar ook de PNG-versies van.

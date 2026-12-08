@@ -51,7 +51,18 @@ const isoDate = (d) => new Date(d).toISOString().slice(0, 10);
 const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
 
 // ---------- layout ----------
+// Deelkaarten (og:image): per pagina static/og/<pad>.png, gemaakt met scripts/deelkaarten.mjs.
+// Ontbreekt er een (bv. nieuw artikel), dan valt de pagina terug op de algemene kaart.
+const DEELKAARTEN = [];
+function ogBeeld(canonical, title, description, crumbs) {
+  const naam = canonical === "/" ? "algemeen" : canonical.replace(/^\/|\/$/g, "") || "algemeen";
+  if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, cat: crumbs.length > 1 ? crumbs[0].name : "", title: title || "Praktische gids over wonen en leven in Frankrijk", sub: canonical === "/" ? "Administratie, huis, zorg, vervoer, werk en SOS, plus woordenboek en taaltools. Van Koen en Bieke uit de Gard." : crumbs.length > 1 ? "" : description });
+  const bestaat = fs.existsSync(path.join(ROOT, "static/og", `${naam}.png`));
+  return `/og/${bestaat ? naam : "algemeen"}.png`;
+}
+
 function layout({ title, description, canonical, body, scripts = [], crumbs = [] }) {
+  const ogImg = ogBeeld(canonical, title, description, crumbs);
   const fullTitle = title ? `${title} · Wonen in Frankrijk` : "Wonen in Frankrijk · praktische gids voor Nederlandstaligen";
   const crumbHtml = crumbs.length
     ? `<nav class="crumbs wrap" aria-label="Kruimelpad"><a href="/">Home</a>${crumbs.map((c) => (c.href ? ` <span aria-hidden="true">›</span> <a href="${c.href}">${esc(c.name)}</a>` : ` <span aria-hidden="true">›</span> <span>${esc(c.name)}</span>`)).join("")}</nav>`
@@ -64,8 +75,10 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${canonical}">
-<link rel="icon" href="/assets/img/icon.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/icon.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#c8643b">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILD_ID}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wonen in Frankrijk">
@@ -73,6 +86,11 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${SITE}${canonical}">
 <meta property="og:locale" content="nl_BE">
+<meta property="og:image" content="${SITE}${ogImg}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(title || "Wonen in Frankrijk")}">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <div class="tricolore" aria-hidden="true"></div>
@@ -409,3 +427,6 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`Klaar: ${articles.length} artikels, ${urls.length} pagina's in dist/`);
+
+fs.mkdirSync(path.join(ROOT, ".cache"), { recursive: true });
+fs.writeFileSync(path.join(ROOT, ".cache/deelkaarten.json"), JSON.stringify(DEELKAARTEN, null, 1));
