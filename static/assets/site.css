@@ -299,3 +299,14 @@ nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
 .lp-optie.juist { border-color: var(--ok); background: #eaf6ee; }
 .lp-optie.fout { border-color: var(--rouge); background: #fdecec; }
 .lp-optie:disabled { cursor: default; }
+
+/* leerpad: menu-item en banner */
+nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
+.lp-band { display: flex; align-items: center; gap: 20px; margin: 0 0 24px; padding: 22px 26px; background: #fff; border: 2px solid var(--terra); border-radius: var(--radius); text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.lp-band:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -14px rgba(16,29,71,.35); }
+.lp-band-icon { font-size: 40px; line-height: 1; }
+.lp-band-tekst { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.lp-band-tekst .eyebrow { color: var(--terra); }
+.lp-band-tekst b { font-family: var(--font-display); font-size: 22px; color: var(--bleu-deep); }
+.lp-band-tekst span:last-child { color: var(--ink-soft); }
+@media (max-width: 700px) { .lp-band { flex-direction: column; align-items: flex-start; padding: 20px; } }

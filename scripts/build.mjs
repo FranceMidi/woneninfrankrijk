@@ -23,6 +23,7 @@ const CATEGORIES = [
   { slug: "sos", name: "SOS", icon: "🚨", intro: "Noodnummers en wat je doet als het misloopt." },
 ];
 
+const LEERPAD = JSON.parse(fs.readFileSync(path.join(ROOT, "data/leerpad.json"), "utf8"));
 const TOOLS = [
   { href: "/taal/leerpad/", name: "Leerpad Frans", icon: "🎓", text: "Stap voor stap Frans voor het leven hier, in korte lessen met quiz. Je ziet je vooruitgang." },
   { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Ruim 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
@@ -114,6 +115,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
     <nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
+      <a href="/taal/leerpad/" class="nav-leerpad">Leerpad</a>
       <a href="/sos/" class="nav-sos">SOS</a>
       <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
@@ -270,6 +272,7 @@ function homePage(articles) {
   </div>
   <div class="hero-side">
     <p class="hero-side-title">Snel naar</p>
+    <a href="/taal/leerpad/">🎓 Leerpad Frans: start bij les 1</a>
     <a href="/dagelijks-leven/hoeveel-geld-nodig/">Hoeveel geld heb je nodig?</a>
     <a href="/gezondheid/ziekteverzekering-puma-carte-vitale/">Aansluiten bij de ziekteverzekering</a>
     <a href="/administratie/eerste-belastingaangifte/">Je eerste belastingaangifte</a>
@@ -288,6 +291,7 @@ function homePage(articles) {
 
 <section class="block block-ciel"><div class="wrap">
   <div class="head"><p class="eyebrow">Frans leren</p><h2>Taaltools voor elke dag</h2><p>Geen schoolfrans, maar de woorden en zinnen die je echt nodig hebt bij de bakker, de dokter en de notaris. Bewaar woorden in je eigen lijst.</p></div>
+  ${leerpadBand()}
   <div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div>
 </div></section>
 
@@ -312,7 +316,7 @@ function homePage(articles) {
 function taalIndex() {
   const body = `
 <section class="cat-head"><div class="wrap"><p class="eyebrow">💬 Frans leren</p><h1>Frans voor het echte leven</h1><p class="lead">Een leerpad en vijf tools om het Frans van elke dag onder de knie te krijgen. Woorden die je wilt onthouden, bewaar je met het sterretje in <a href="/mijn-lijst/">je eigen lijst</a>.</p></div></section>
-<section class="block"><div class="wrap"><div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div></div></section>`;
+<section class="block"><div class="wrap">${leerpadBand()}<div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div></div></section>`;
   return layout({ title: "Frans leren", description: "Woordenboek, praktijkzinnen, werkwoorden en le/la-quiz voor Nederlandstaligen in Frankrijk.", canonical: "/taal/", body, crumbs: [{ name: "Frans leren" }] });
 }
 
@@ -356,8 +360,12 @@ for (const t of tools) {
   urls.push(`/taal/${t.slug}/`);
 }
 
+function leerpadBand() {
+  const lessen = LEERPAD.reduce((n, v) => n + v.lessen.length, 0);
+  return `<a class="lp-band" href="/taal/leerpad/"><span class="lp-band-icon" aria-hidden="true">🎓</span><span class="lp-band-tekst"><span class="eyebrow">Nieuw · gratis</span><b>Leerpad Frans</b><span>${lessen} korte lessen met woorden, zinnen en een quiz. Begin bij les 1 en volg je vooruitgang.</span></span><span class="btn btn-rouge">Start het leerpad</span></a>`;
+}
+
 // ---------- leerpad ----------
-const LEERPAD = JSON.parse(fs.readFileSync(path.join(ROOT, "data/leerpad.json"), "utf8"));
 const WERKWOORDEN = JSON.parse(fs.readFileSync(path.join(ROOT, "data/werkwoorden.json"), "utf8"));
 const PERSONEN = ["je", "tu", "il/elle", "nous", "vous", "ils/elles"];
 const lidw = (w) => (w.pl ? "les " : w.g === "m" ? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : "le ") : w.g === "f" ? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : "la ") : "");
