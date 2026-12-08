@@ -60,9 +60,36 @@ export async function syncLocalToAccount() {
   await sb.from("saved_words").upsert(local.map(({ fr, nl, gender }) => ({ fr, nl, gender })), { onConflict: "user_id,fr" });
 }
 
-export function speak(text) {
+// Wat je echt zegt, los van de getoonde tekst: "enchanté(e)" → "enchanté" (of "enchantée"),
+// "belge / néerlandais(e)" → "belge", "il/elle/on" → "il", « … » weg.
+export function spreektekst(text, geslacht = "m") {
+  return String(text)
+    .replace(/«\s*(…|\.\.\.)\s*»/g, "ça")
+    .replace(/([\p{L}'’-]+(?:\([\p{L}]+\))*)\s+\/\s+[\p{L}'’()-]+/gu, "$1")
+    .replace(/([\p{L}]+)(?:\/[\p{L}]+)+/gu, "$1")
+    .replace(/\(([\p{L}]+)\)/gu, (_, x) => (geslacht === "f" ? x : ""))
+    .replace(/\s+([,.!?])/g, (m, c) => (c === "," || c === "." ? c : m))
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+// Opgenomen uitspraak (ElevenLabs, Clémence en Paul): /data/uitspraak.json koppelt tekst aan /audio/fr/<id>.mp3.
+// Teksten zonder opname vallen terug op de stem van de browser.
+let opnames = null;
+const laadOpnames = () => (opnames ??= fetch("/data/uitspraak.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+laadOpnames();
+let speler = null;
+
+export async function speak(text) {
+  const id = (await laadOpnames())[text];
+  if (speler) speler.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (id) {
+    speler = new Audio(`/audio/fr/${id}.mp3`);
+    try { await speler.play(); return; } catch { /* terugvallen op browserstem */ }
+  }
   if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(spreektekst(text));
   u.lang = "fr-FR";
   u.rate = 0.9;
   speechSynthesis.cancel();
