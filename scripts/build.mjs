@@ -106,7 +106,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
       <a href="/sos/" class="nav-sos">SOS</a>
-      <a href="/mijn-lijst/" class="nav-account" data-account-link>Mijn woorden</a>
+      <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
     <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg, rijbewijs…"></form>
   </div>
@@ -353,7 +353,7 @@ write("mijn-lijst/index.html", layout({
   canonical: "/mijn-lijst/",
   crumbs: [{ name: "Mijn woorden" }],
   scripts: ["/assets/js/mijnlijst.js"],
-  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">⭐ Mijn woorden</p><h1>Je eigen woordenlijst</h1><p class="lead">Woorden die je in het woordenboek bewaart, komen hier. Zonder account blijven ze op dit toestel; met een gratis account heb je ze op je gsm én je computer.</p></div></section>
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">⭐ Inloggen en mijn woorden</p><h1>Je eigen woordenlijst</h1><p class="lead">Woorden die je in het woordenboek bewaart, komen hier. Zonder account blijven ze op dit toestel; met een gratis account heb je ze op je gsm én je computer.</p></div></section>
 <section class="block"><div class="wrap"><div id="account-box" class="account-box"></div><div id="mijnlijst" class="tool-app"></div></div></section>`,
 }));
 
