@@ -258,3 +258,39 @@ nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
 .bud-ijk ul { padding-left: 18px; margin: 6px 0 0; }
 .bud-note, .bud-disclaimer { font-size: 13px; color: var(--ink-soft); }
 .bud-res .bud-note { color: #9aa6cf; margin: 12px 0 0; }
+
+/* ---------- Leerpad Frans ---------- */
+.lp-overzicht { margin-top: 22px; max-width: 560px; }
+.lp-balk { height: 12px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.lp-balk-vul { height: 100%; width: 0; background: linear-gradient(90deg, var(--terra), var(--rouge)); border-radius: 999px; transition: width .6s ease; }
+.lp-stand { margin: 10px 0 0; color: var(--ink-soft); }
+.lp-niveau { margin-bottom: 44px; max-width: 900px; }
+.lp-niveau-head h2 { font-size: 34px; margin: 6px 0 6px; }
+.lp-niveau-head p:last-child { color: var(--ink-soft); margin: 0 0 18px; }
+.lp-lessen { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lp-les { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); background: #fff; transition: border-color .15s, transform .15s; }
+.lp-les:hover { border-color: var(--terra); transform: translateY(-1px); }
+.lp-les.klaar { background: #f3faf5; border-color: #bfe0c9; }
+.lp-nr { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--bleu-deep); color: #fff; font-family: var(--font-display); font-weight: 800; }
+.lp-les.klaar .lp-nr { background: var(--ok); }
+.lp-tekst { flex: 1; display: flex; flex-direction: column; }
+.lp-tekst b { font-size: 18px; color: var(--bleu-deep); }
+.lp-tekst small { color: var(--ink-soft); font-size: 15px; }
+.lp-status { flex: none; min-width: 46px; text-align: center; font-weight: 700; color: var(--ink-soft); font-size: 18px; }
+.lp-status.ok { color: var(--ok); font-size: 24px; }
+.lp-status.bezig { color: var(--terra); font-size: 15px; }
+.lp-account { color: var(--ink-soft); font-size: 15px; }
+.lp-spreek { border: 0; background: var(--ciel); border-radius: 8px; padding: 2px 6px; cursor: pointer; font-size: 14px; }
+.lp-lidw { color: var(--ink-soft); }
+.lp-zinnen { list-style: none; padding: 0; }
+.lp-zinnen li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.lp-nl { color: var(--ink-soft); font-size: 15px; margin-left: 34px; }
+.prose table.lp-werkwoord { width: auto; min-width: 260px; }
+.lp-quiz .quiz { max-width: 640px; text-align: left; }
+.lp-vraag { font-size: 22px; margin: 8px 0 16px; color: var(--bleu-deep); }
+.lp-opties { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.lp-optie { justify-content: flex-start; text-align: left; border: 2px solid var(--line); background: #fff; color: var(--ink); font-weight: 500; border-radius: 12px; padding: 12px 16px; }
+.lp-optie:hover:not(:disabled) { border-color: var(--bleu); }
+.lp-optie.juist { border-color: var(--ok); background: #eaf6ee; }
+.lp-optie.fout { border-color: var(--rouge); background: #fdecec; }
+.lp-optie:disabled { cursor: default; }

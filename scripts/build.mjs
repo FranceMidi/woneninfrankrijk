@@ -24,6 +24,7 @@ const CATEGORIES = [
 ];
 
 const TOOLS = [
+  { href: "/taal/leerpad/", name: "Leerpad Frans", icon: "🎓", text: "Stap voor stap Frans voor het leven hier, in korte lessen met quiz. Je ziet je vooruitgang." },
   { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Ruim 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
   { href: "/taal/zinnen/", name: "Praktijkzinnen", icon: "💬", text: "Kant-en-klare zinnen voor de dokter, de mairie, de garage…" },
   { href: "/taal/werkwoorden/", name: "Werkwoorden", icon: "🔤", text: "De belangrijkste werkwoorden vervoegd in vier tijden." },
@@ -302,7 +303,7 @@ function homePage(articles) {
 // ---------- taal ----------
 function taalIndex() {
   const body = `
-<section class="cat-head"><div class="wrap"><p class="eyebrow">💬 Frans leren</p><h1>Frans voor het echte leven</h1><p class="lead">Vier tools om het Frans van elke dag onder de knie te krijgen. Woorden die je wilt onthouden, bewaar je met het sterretje in <a href="/mijn-lijst/">je eigen lijst</a>.</p></div></section>
+<section class="cat-head"><div class="wrap"><p class="eyebrow">💬 Frans leren</p><h1>Frans voor het echte leven</h1><p class="lead">Een leerpad en vijf tools om het Frans van elke dag onder de knie te krijgen. Woorden die je wilt onthouden, bewaar je met het sterretje in <a href="/mijn-lijst/">je eigen lijst</a>.</p></div></section>
 <section class="block"><div class="wrap"><div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div></div></section>`;
   return layout({ title: "Frans leren", description: "Woordenboek, praktijkzinnen, werkwoorden en le/la-quiz voor Nederlandstaligen in Frankrijk.", canonical: "/taal/", body, crumbs: [{ name: "Frans leren" }] });
 }
@@ -346,6 +347,59 @@ for (const t of tools) {
   write(`taal/${t.slug}/index.html`, toolPage(t));
   urls.push(`/taal/${t.slug}/`);
 }
+
+// ---------- leerpad ----------
+const LEERPAD = JSON.parse(fs.readFileSync(path.join(ROOT, "data/leerpad.json"), "utf8"));
+const WERKWOORDEN = JSON.parse(fs.readFileSync(path.join(ROOT, "data/werkwoorden.json"), "utf8"));
+const PERSONEN = ["je", "tu", "il/elle", "nous", "vous", "ils/elles"];
+const lidw = (w) => (w.pl ? "les " : w.g === "m" ? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : "le ") : w.g === "f" ? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : "la ") : "");
+const alleLessen = LEERPAD.flatMap((n) => n.lessen.map((l) => ({ ...l, niveau: n })));
+const voortgangBalk = `<div class="lp-balk" data-lp-totaal><div class="lp-balk-vul"></div></div>`;
+
+{
+  const body = `
+<section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/">💬 Frans leren</a></p><h1>Leerpad Frans</h1><p class="lead">Frans voor het leven hier, in korte lessen: eerst aankomen, dan de papieren. Elke les heeft woorden, zinnen, een werkwoord en een quiz. Haal 80% en de les staat op groen.</p>
+<div class="lp-overzicht" data-lp-overzicht>${voortgangBalk}<p class="lp-stand" data-lp-stand>Nog niet begonnen.</p></div></div></section>
+<section class="block"><div class="wrap">
+${LEERPAD.map((n) => `<div class="lp-niveau"><div class="lp-niveau-head"><p class="eyebrow">Niveau ${n.nr} · ${esc(n.niveau)}</p><h2>${esc(n.titel)}</h2><p>${esc(n.intro)}</p></div>
+<ol class="lp-lessen">${n.lessen.map((l, i) => `<li><a class="lp-les" href="/taal/leerpad/${l.id}/" data-les="${l.id}"><span class="lp-nr">${i + 1}</span><span class="lp-tekst"><b>${esc(l.titel)}</b><small>${esc(l.doel)}</small></span><span class="lp-status" aria-label="Nog niet gedaan">○</span></a></li>`).join("")}</ol></div>`).join("")}
+<p class="lp-account" data-lp-account>Je vooruitgang wordt op dit toestel bewaard. <a href="/mijn-lijst/">Log in</a> om hem op al je toestellen te hebben.</p>
+</div></section>`;
+  write("taal/leerpad/index.html", layout({ title: "Leerpad Frans", description: "Leer stap voor stap het Frans dat je nodig hebt in Frankrijk: korte lessen met woorden, zinnen, werkwoorden en een quiz. Volg je vooruitgang.", canonical: "/taal/leerpad/", body, scripts: ["/assets/js/leerpad.js"], crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Leerpad" }] }));
+  urls.push("/taal/leerpad/");
+}
+
+alleLessen.forEach((l, idx) => {
+  const ww = WERKWOORDEN.find((v) => v.inf === l.werkwoord);
+  const volgende = alleLessen[idx + 1];
+  const nrInNiveau = l.niveau.lessen.findIndex((x) => x.id === l.id) + 1;
+  const body = `
+<section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/leerpad/">🎓 Leerpad · niveau ${l.niveau.nr} ${esc(l.niveau.titel)} · les ${nrInNiveau}</a></p><h1>${esc(l.titel)}</h1><p class="lead">${esc(l.doel)}</p></div></section>
+<article class="article wrap lp-lespagina">
+  <div class="article-grid">
+    <div class="prose">
+      ${marked.parse(l.uitleg)}
+      <h2>Woorden</h2>
+      <table class="lp-woorden"><tbody>${l.woorden.map((w) => `<tr><td lang="fr"><button class="lp-spreek" type="button" data-spreek="${esc(lidw(w) + w.fr)}" aria-label="Luister">🔊</button> <span class="lp-lidw">${esc(lidw(w))}</span><b>${esc(w.fr)}</b></td><td>${esc(w.nl)}</td></tr>`).join("")}</tbody></table>
+      <h2>Zinnen</h2>
+      <ul class="lp-zinnen">${l.zinnen.map((z) => `<li><button class="lp-spreek" type="button" data-spreek="${esc(z.fr)}" aria-label="Luister">🔊</button> <span lang="fr"><b>${esc(z.fr)}</b></span><br><span class="lp-nl">${esc(z.nl)}</span></li>`).join("")}</ul>
+      ${ww ? `<h2>Werkwoord: ${esc(ww.inf)} (${esc(ww.nl)})</h2>
+      <table class="lp-werkwoord"><tbody>${ww.present.map((v, i) => `<tr><td>${PERSONEN[i] === "je" && /^[aeiouhéèê]/i.test(v) ? "j'" : PERSONEN[i]}</td><td lang="fr"><b>${esc(v)}</b></td></tr>`).join("")}</tbody></table>
+      <p>Meer tijden vind je bij de <a href="/taal/werkwoorden/">werkwoorden</a>.</p>` : ""}
+      <h2 id="quiz">Quiz</h2>
+      <div id="lp-quiz" class="lp-quiz" data-les="${l.id}"><noscript>Zet JavaScript aan voor de quiz.</noscript></div>
+    </div>
+    <aside class="side">
+      <div class="box box-kort"><p class="box-title">Jouw stand</p><p data-lp-lesstand>Nog niet gedaan.</p>${voortgangBalk}</div>
+      ${l.artikel ? `<div class="box"><p class="box-title">Lees ook</p><ul><li><a href="${l.artikel.href}">${esc(l.artikel.titel)}</a></li></ul></div>` : ""}
+      ${volgende ? `<div class="box"><p class="box-title">Volgende les</p><ul><li><a href="/taal/leerpad/${volgende.id}/">${esc(volgende.titel)}</a></li></ul></div>` : ""}
+      <div class="box"><p class="box-title">Alle lessen</p><ul><li><a href="/taal/leerpad/">Overzicht van het leerpad</a></li></ul></div>
+    </aside>
+  </div>
+</article>`;
+  write(`taal/leerpad/${l.id}/index.html`, layout({ title: `${l.titel} · Leerpad Frans`, description: `Les ${nrInNiveau} van niveau ${l.niveau.nr} (${l.niveau.titel}): ${l.doel}`, canonical: `/taal/leerpad/${l.id}/`, body, scripts: ["/assets/js/leerpad.js"], crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Leerpad", href: "/taal/leerpad/" }, { name: l.titel }] }));
+  urls.push(`/taal/leerpad/${l.id}/`);
+});
 
 write("mijn-lijst/index.html", layout({
   title: "Mijn woorden",

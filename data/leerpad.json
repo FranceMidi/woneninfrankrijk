@@ -1,0 +1,310 @@
+[
+  {
+    "id": "aankomen",
+    "nr": 1,
+    "titel": "Aankomen",
+    "niveau": "A1",
+    "intro": "Je eerste weken in Frankrijk: goeiedag zeggen, jezelf voorstellen, betalen en een afspraak maken.",
+    "lessen": [
+      {
+        "id": "begroeten",
+        "titel": "Begroeten en beleefd zijn",
+        "doel": "Je kunt iemand correct begroeten en bedanken, in de winkel en bij de buren.",
+        "uitleg": "In Frankrijk begint elk contact met **bonjour**: aan de kassa, in de wachtzaal, bij de bakker. Wie meteen zijn vraag stelt zonder goeiedag te zeggen, komt bot over. Na zes uur 's avonds wordt het **bonsoir**.\n\nTegen onbekenden zeg je **vous**. Pas als iemand **on se tutoie ?** voorstelt, mag je **tu** zeggen. Bij de buren in ons dorp duurde dat bij sommigen jaren, en dat is normaal.\n\nZeg ook altijd **merci** en **au revoir** als je buitengaat. Met **monsieur** of **madame** erbij klink je nog net iets vriendelijker: *Bonjour madame !*",
+        "artikel": { "href": "/dagelijks-leven/franse-beleefdheid/", "titel": "Franse beleefdheid" },
+        "werkwoord": "être",
+        "woorden": [
+          { "fr": "bonjour", "nl": "goeiedag (overdag)" },
+          { "fr": "bonsoir", "nl": "goeienavond" },
+          { "fr": "au revoir", "nl": "tot ziens" },
+          { "fr": "merci", "nl": "dank u" },
+          { "fr": "s'il vous plaît", "nl": "alstublieft (bij een vraag)" },
+          { "fr": "excusez-moi", "nl": "excuseer" },
+          { "fr": "voisin", "g": "m", "nl": "buurman" },
+          { "fr": "voisine", "g": "f", "nl": "buurvrouw" },
+          { "fr": "monsieur", "g": "m", "nl": "meneer" },
+          { "fr": "madame", "g": "f", "nl": "mevrouw" },
+          { "fr": "bonne journée", "g": "f", "nl": "nog een fijne dag" }
+        ],
+        "zinnen": [
+          { "fr": "Bonjour madame, comment allez-vous ?", "nl": "Goeiedag mevrouw, hoe gaat het met u?" },
+          { "fr": "Très bien, merci. Et vous ?", "nl": "Heel goed, dank u. En met u?" },
+          { "fr": "Merci beaucoup, bonne journée !", "nl": "Hartelijk dank, nog een fijne dag!" },
+          { "fr": "Excusez-moi, je ne parle pas encore bien français.", "nl": "Excuseer, ik spreek nog niet goed Frans." },
+          { "fr": "On se tutoie ?", "nl": "Zullen we 'tu' zeggen?" },
+          { "fr": "À bientôt !", "nl": "Tot binnenkort!" }
+        ]
+      },
+      {
+        "id": "voorstellen",
+        "titel": "Jezelf voorstellen",
+        "doel": "Je kunt zeggen wie je bent, waar je vandaan komt en waar je woont.",
+        "uitleg": "Nieuwe buren, de burgemeester of de juf van school: iedereen wil weten wie je bent. Met een paar vaste zinnen kom je al ver.\n\n**Je m'appelle…** gebruik je voor je naam. Voor je afkomst zeg je **je suis belge** of **je suis néerlandais(e)**. Een vrouw schrijft *néerlandaise*, maar *belge* blijft hetzelfde.\n\nVoor waar je woont gebruik je **habiter**: *J'habite à Cardet, dans le Gard.* Vóór een stad of dorp zet je **à**, vóór een departement meestal **dans le**.",
+        "artikel": { "href": "/onderwijs/frans-leren-als-volwassene/", "titel": "Frans leren als volwassene" },
+        "werkwoord": "habiter",
+        "woorden": [
+          { "fr": "nom", "g": "m", "nl": "achternaam, naam" },
+          { "fr": "prénom", "g": "m", "nl": "voornaam" },
+          { "fr": "âge", "g": "m", "nl": "leeftijd" },
+          { "fr": "adresse", "g": "f", "nl": "adres" },
+          { "fr": "village", "g": "m", "nl": "dorp" },
+          { "fr": "ville", "g": "f", "nl": "stad" },
+          { "fr": "mari", "g": "m", "nl": "echtgenoot" },
+          { "fr": "femme", "g": "f", "nl": "vrouw, echtgenote" },
+          { "fr": "enfants", "pl": true, "nl": "kinderen" },
+          { "fr": "retraité", "g": "m", "nl": "gepensioneerde" },
+          { "fr": "métier", "g": "m", "nl": "beroep" }
+        ],
+        "zinnen": [
+          { "fr": "Je m'appelle Koen, et voici ma femme Bieke.", "nl": "Ik heet Koen, en dit is mijn vrouw Bieke." },
+          { "fr": "Nous sommes belges.", "nl": "Wij zijn Belgen." },
+          { "fr": "Nous habitons à Cardet depuis 2016.", "nl": "We wonen sinds 2016 in Cardet." },
+          { "fr": "Je suis retraité.", "nl": "Ik ben met pensioen." },
+          { "fr": "Nous avons deux enfants.", "nl": "We hebben twee kinderen." },
+          { "fr": "Enchanté(e) !", "nl": "Aangenaam!" }
+        ]
+      },
+      {
+        "id": "cijfers",
+        "titel": "Cijfers, prijzen en betalen",
+        "doel": "Je verstaat een prijs aan de kassa en kunt zeggen hoe je betaalt.",
+        "uitleg": "Franse cijfers vanaf 70 zijn even wennen. In België zeg je *septante* en *nonante*, maar in Frankrijk is het **soixante-dix** (60+10) en **quatre-vingt-dix** (4×20+10). Tachtig is **quatre-vingts**.\n\nPrijzen klinken als *trois euros cinquante* (€ 3,50). Aan de kassa hoor je vaak **Ça fait…** (dat maakt…). Betalen met de kaart heet **payer par carte**, contactloos is **sans contact**.\n\nOefen de cijfers met je oren in de tool [Getallen, klok en telefoon](/taal/getallen-en-tijd/).",
+        "artikel": { "href": "/dagelijks-leven/betalen-cheques-en-kaart/", "titel": "Betalen: cheques en kaart" },
+        "werkwoord": "payer",
+        "woorden": [
+          { "fr": "prix", "g": "m", "nl": "prijs" },
+          { "fr": "caisse", "g": "f", "nl": "kassa" },
+          { "fr": "carte bancaire", "g": "f", "nl": "bankkaart" },
+          { "fr": "espèces", "pl": true, "nl": "cash, contant geld" },
+          { "fr": "monnaie", "g": "f", "nl": "wisselgeld, kleingeld" },
+          { "fr": "ticket de caisse", "g": "m", "nl": "kassabon" },
+          { "fr": "soixante-dix", "nl": "zeventig" },
+          { "fr": "quatre-vingts", "nl": "tachtig" },
+          { "fr": "quatre-vingt-dix", "nl": "negentig" },
+          { "fr": "cher", "nl": "duur" },
+          { "fr": "gratuit", "nl": "gratis" }
+        ],
+        "zinnen": [
+          { "fr": "Ça fait combien ?", "nl": "Hoeveel is het?" },
+          { "fr": "Ça fait douze euros quatre-vingts.", "nl": "Dat is twaalf euro tachtig." },
+          { "fr": "Je peux payer par carte ?", "nl": "Kan ik met de kaart betalen?" },
+          { "fr": "Je n'ai pas de monnaie, désolé.", "nl": "Ik heb geen kleingeld, sorry." },
+          { "fr": "Vous voulez le ticket ?", "nl": "Wilt u het kasticket?" },
+          { "fr": "Pouvez-vous répéter le prix ?", "nl": "Kunt u de prijs herhalen?" }
+        ]
+      },
+      {
+        "id": "bakker-en-markt",
+        "titel": "Bij de bakker en op de markt",
+        "doel": "Je kunt beleefd bestellen en vragen naar hoeveelheden.",
+        "uitleg": "Bestellen doe je niet met *je veux* (ik wil), dat klinkt te direct. Zeg **je voudrais** (ik zou graag willen) of gewoon **un pain, s'il vous plaît**.\n\nOp de markt vraagt men vaak **Et avec ceci ?** (nog iets?). Antwoord met **C'est tout, merci** als je klaar bent. Voor gewicht zeg je **un kilo de…**, **une livre de…** (een pond) of **deux cents grammes de…**.\n\nAan de toonbank van de bakker zie je bijna altijd een *baguette tradition*. Die is wat duurder, maar volgens de meeste Fransen ook veel lekkerder.",
+        "artikel": { "href": "/dagelijks-leven/markten-winkels-en-solden/", "titel": "Markten, winkels en solden" },
+        "werkwoord": "vouloir",
+        "woorden": [
+          { "fr": "boulangerie", "g": "f", "nl": "bakkerij" },
+          { "fr": "pain", "g": "m", "nl": "brood" },
+          { "fr": "baguette", "g": "f", "nl": "stokbrood" },
+          { "fr": "croissant", "g": "m", "nl": "croissant" },
+          { "fr": "marché", "g": "m", "nl": "markt" },
+          { "fr": "fromage", "g": "m", "nl": "kaas" },
+          { "fr": "légumes", "pl": true, "nl": "groenten" },
+          { "fr": "kilo", "g": "m", "nl": "kilo" },
+          { "fr": "livre", "g": "f", "nl": "pond (500 g)" },
+          { "fr": "morceau", "g": "m", "nl": "stuk" },
+          { "fr": "sac", "g": "m", "nl": "zak, tas" }
+        ],
+        "zinnen": [
+          { "fr": "Je voudrais une baguette tradition, s'il vous plaît.", "nl": "Ik zou graag een baguette tradition hebben, alstublieft." },
+          { "fr": "Un kilo de tomates, s'il vous plaît.", "nl": "Een kilo tomaten, alstublieft." },
+          { "fr": "Et avec ceci ?", "nl": "Mag het nog iets zijn?" },
+          { "fr": "C'est tout, merci.", "nl": "Dat is alles, dank u." },
+          { "fr": "Je peux goûter ?", "nl": "Mag ik proeven?" },
+          { "fr": "Vous avez un sac ?", "nl": "Hebt u een zakje?" }
+        ]
+      },
+      {
+        "id": "afspraak",
+        "titel": "Dagen, uren en afspraken",
+        "doel": "Je kunt een afspraak maken, verzetten en het uur verstaan.",
+        "uitleg": "Voor de dokter, de loodgieter of de mairie heb je een **rendez-vous** nodig. Vaak gaat dat via de telefoon of via een site zoals Doctolib.\n\nFransen gebruiken in afspraken de 24-uursklok: **à quatorze heures** is om 14 uur. Een halfuur is **et demie**, een kwartier **et quart**, en kwart voor is **moins le quart**.\n\nDe dagen schrijf je zonder hoofdletter: *lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche*. **Le lundi** (met *le*) betekent elke maandag.",
+        "artikel": { "href": "/gezondheid/medecin-traitant/", "titel": "Je huisarts (médecin traitant)" },
+        "werkwoord": "pouvoir",
+        "woorden": [
+          { "fr": "rendez-vous", "g": "m", "nl": "afspraak" },
+          { "fr": "heure", "g": "f", "nl": "uur" },
+          { "fr": "jour", "g": "m", "nl": "dag" },
+          { "fr": "semaine", "g": "f", "nl": "week" },
+          { "fr": "lundi", "g": "m", "nl": "maandag" },
+          { "fr": "vendredi", "g": "m", "nl": "vrijdag" },
+          { "fr": "matin", "g": "m", "nl": "ochtend" },
+          { "fr": "après-midi", "g": "m", "nl": "namiddag" },
+          { "fr": "demain", "nl": "morgen" },
+          { "fr": "aujourd'hui", "nl": "vandaag" },
+          { "fr": "en retard", "nl": "te laat" }
+        ],
+        "zinnen": [
+          { "fr": "Je voudrais prendre rendez-vous, s'il vous plaît.", "nl": "Ik zou graag een afspraak maken, alstublieft." },
+          { "fr": "Vous êtes disponible jeudi matin ?", "nl": "Bent u donderdagochtend vrij?" },
+          { "fr": "Mardi à quatorze heures, ça vous va ?", "nl": "Dinsdag om 14 uur, past dat voor u?" },
+          { "fr": "Je dois annuler mon rendez-vous.", "nl": "Ik moet mijn afspraak afzeggen." },
+          { "fr": "On peut le déplacer à la semaine prochaine ?", "nl": "Kunnen we het naar volgende week verzetten?" },
+          { "fr": "Désolé, je suis en retard de dix minutes.", "nl": "Sorry, ik ben tien minuten te laat." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "papieren",
+    "nr": 2,
+    "titel": "Papieren",
+    "niveau": "A1–A2",
+    "intro": "De woorden die je nodig hebt op de mairie, bij de bank en in brieven van de administratie.",
+    "lessen": [
+      {
+        "id": "op-de-mairie",
+        "titel": "Op de mairie",
+        "doel": "Je kunt aan het loket uitleggen wat je komt doen en wat je bij je hebt.",
+        "uitleg": "De **mairie** is het gemeentehuis en voor veel dingen je eerste adres: een bouwaanvraag, de kieslijst, een attest of gewoon een vraag over het afval.\n\nBegin aan het loket met *Bonjour* en zeg dan kort waarvoor je komt: **Je viens pour…** (ik kom voor…). Wil je iets laten bevestigen, dan vraag je een **attestation**. Een **formulaire** is een formulier dat je invult, en **signer** is ondertekenen.\n\nIn kleine dorpen is de mairie vaak maar een paar halve dagen per week open. Kijk de **horaires d'ouverture** dus altijd eerst na.",
+        "artikel": { "href": "/gemeente/de-mairie/", "titel": "De mairie" },
+        "werkwoord": "avoir",
+        "woorden": [
+          { "fr": "mairie", "g": "f", "nl": "gemeentehuis" },
+          { "fr": "maire", "g": "m", "nl": "burgemeester" },
+          { "fr": "secrétaire de mairie", "g": "f", "nl": "gemeentesecretaris" },
+          { "fr": "guichet", "g": "m", "nl": "loket" },
+          { "fr": "formulaire", "g": "m", "nl": "formulier" },
+          { "fr": "attestation", "g": "f", "nl": "attest, verklaring" },
+          { "fr": "demande", "g": "f", "nl": "aanvraag" },
+          { "fr": "signature", "g": "f", "nl": "handtekening" },
+          { "fr": "horaires d'ouverture", "pl": true, "nl": "openingsuren" },
+          { "fr": "liste électorale", "g": "f", "nl": "kiezerslijst" },
+          { "fr": "permis de construire", "g": "m", "nl": "bouwvergunning" }
+        ],
+        "zinnen": [
+          { "fr": "Bonjour, je viens pour m'inscrire sur la liste électorale.", "nl": "Goeiedag, ik kom om me op de kiezerslijst te laten zetten." },
+          { "fr": "Quels documents dois-je apporter ?", "nl": "Welke documenten moet ik meebrengen?" },
+          { "fr": "J'ai rempli le formulaire.", "nl": "Ik heb het formulier ingevuld." },
+          { "fr": "Où est-ce que je dois signer ?", "nl": "Waar moet ik tekenen?" },
+          { "fr": "Pourriez-vous me donner une attestation ?", "nl": "Kunt u me een attest geven?" },
+          { "fr": "La mairie est ouverte quels jours ?", "nl": "Op welke dagen is de mairie open?" }
+        ]
+      },
+      {
+        "id": "documenten",
+        "titel": "Documenten en bewijsstukken",
+        "doel": "Je weet welke papieren gevraagd worden en kunt ze benoemen.",
+        "uitleg": "Bij bijna elke aanvraag in Frankrijk hoort een lijst **pièces justificatives**: bewijsstukken die je moet meesturen. Dezelfde documenten komen telkens terug.\n\nEen **justificatif de domicile** is een bewijs van je adres, meestal een recente factuur van elektriciteit, water of internet. Een **pièce d'identité** is je identiteitskaart of paspoort. Een **RIB** (*relevé d'identité bancaire*) is het blad met je rekeningnummer.\n\nOnline vraagt men vaak een **copie** in pdf, en soms een **traduction** door een beëdigd vertaler (*traducteur assermenté*) voor Belgische of Nederlandse akten.",
+        "artikel": { "href": "/administratie/online-loketten-franceconnect/", "titel": "Online loketten en FranceConnect" },
+        "werkwoord": "envoyer",
+        "woorden": [
+          { "fr": "pièce d'identité", "g": "f", "nl": "identiteitsbewijs" },
+          { "fr": "justificatif de domicile", "g": "m", "nl": "bewijs van woonplaats" },
+          { "fr": "pièces justificatives", "pl": true, "nl": "bewijsstukken" },
+          { "fr": "RIB", "g": "m", "nl": "bankgegevens (rekeningbewijs)" },
+          { "fr": "acte de naissance", "g": "m", "nl": "geboorteakte" },
+          { "fr": "copie", "g": "f", "nl": "kopie" },
+          { "fr": "traduction", "g": "f", "nl": "vertaling" },
+          { "fr": "facture", "g": "f", "nl": "factuur" },
+          { "fr": "dossier", "g": "m", "nl": "dossier" },
+          { "fr": "photo d'identité", "g": "f", "nl": "pasfoto" },
+          { "fr": "en cours de validité", "nl": "nog geldig" }
+        ],
+        "zinnen": [
+          { "fr": "Il manque une pièce à votre dossier.", "nl": "Er ontbreekt een stuk in uw dossier." },
+          { "fr": "Une facture d'électricité, ça suffit comme justificatif ?", "nl": "Volstaat een elektriciteitsfactuur als bewijs?" },
+          { "fr": "Je vous envoie le RIB par mail.", "nl": "Ik stuur u de bankgegevens per mail." },
+          { "fr": "Faut-il une traduction officielle ?", "nl": "Is er een officiële vertaling nodig?" },
+          { "fr": "Ma carte d'identité est encore en cours de validité.", "nl": "Mijn identiteitskaart is nog geldig." },
+          { "fr": "Où dois-je déposer le dossier ?", "nl": "Waar moet ik het dossier indienen?" }
+        ]
+      },
+      {
+        "id": "bij-de-bank",
+        "titel": "Bij de bank",
+        "doel": "Je kunt een rekening openen en vragen stellen over je kaart en overschrijvingen.",
+        "uitleg": "Voor een Franse rekening maak je een **rendez-vous** met een **conseiller** (adviseur). Breng je identiteitsbewijs, een *justificatif de domicile* en soms een bewijs van inkomen mee.\n\nEen overschrijving heet **un virement**, en een domiciliëring of automatische betaling **un prélèvement**. Je pincode is **le code**. Op de **relevé de compte** (rekeninguittreksel) zie je alles staan.\n\nLet op met **découvert**: dat is rood staan, en Franse banken rekenen daar snel kosten voor aan.",
+        "artikel": { "href": "/dagelijks-leven/bankrekening-openen/", "titel": "Een bankrekening openen" },
+        "werkwoord": "ouvrir",
+        "woorden": [
+          { "fr": "banque", "g": "f", "nl": "bank" },
+          { "fr": "compte", "g": "m", "nl": "rekening" },
+          { "fr": "conseiller", "g": "m", "nl": "adviseur" },
+          { "fr": "virement", "g": "m", "nl": "overschrijving" },
+          { "fr": "prélèvement", "g": "m", "nl": "domiciliëring, automatische afhouding" },
+          { "fr": "relevé de compte", "g": "m", "nl": "rekeninguittreksel" },
+          { "fr": "découvert", "g": "m", "nl": "debetstand, rood staan" },
+          { "fr": "frais", "pl": true, "nl": "kosten" },
+          { "fr": "chéquier", "g": "m", "nl": "chequeboekje" },
+          { "fr": "distributeur", "g": "m", "nl": "geldautomaat" },
+          { "fr": "code", "g": "m", "nl": "pincode" }
+        ],
+        "zinnen": [
+          { "fr": "Je voudrais ouvrir un compte courant.", "nl": "Ik zou graag een zichtrekening openen." },
+          { "fr": "Quels sont les frais par mois ?", "nl": "Wat zijn de kosten per maand?" },
+          { "fr": "Ma carte a été bloquée au distributeur.", "nl": "Mijn kaart is in de geldautomaat geblokkeerd." },
+          { "fr": "Je n'ai pas reçu le virement.", "nl": "Ik heb de overschrijving niet ontvangen." },
+          { "fr": "Je voudrais annuler ce prélèvement.", "nl": "Ik zou deze domiciliëring willen stopzetten." },
+          { "fr": "Pouvez-vous m'imprimer un RIB ?", "nl": "Kunt u een rekeningbewijs voor me afdrukken?" }
+        ]
+      },
+      {
+        "id": "brieven-van-de-administratie",
+        "titel": "Brieven van de administratie",
+        "doel": "Je haalt uit een officiële brief wat je moet doen en tegen wanneer.",
+        "uitleg": "Een brief van de belastingen, de CAF of de CPAM ziet er vaak ingewikkeld uit. Meestal moet je maar drie dingen vinden: **wat** ze vragen, **tegen wanneer** (*avant le…*, *dans un délai de…*) en **hoe** je antwoordt.\n\nLet op woorden als **à compléter** (aan te vullen), **à retourner** (terug te sturen) en **pièces à fournir** (te bezorgen stukken). Een **relance** is een herinnering, en een **mise en demeure** is een ingebrekestelling. Die laatste neem je zeker ernstig.\n\nIn een brief staat vaak een **numéro de dossier** of een **référence**. Vermeld dat nummer altijd als je antwoordt.",
+        "artikel": { "href": "/administratie/avis-d-imposition/", "titel": "Je avis d'imposition lezen" },
+        "werkwoord": "recevoir",
+        "woorden": [
+          { "fr": "courrier", "g": "m", "nl": "post, brief" },
+          { "fr": "délai", "g": "m", "nl": "termijn" },
+          { "fr": "date limite", "g": "f", "nl": "uiterste datum" },
+          { "fr": "relance", "g": "f", "nl": "herinnering" },
+          { "fr": "mise en demeure", "g": "f", "nl": "ingebrekestelling" },
+          { "fr": "référence", "g": "f", "nl": "referentie" },
+          { "fr": "numéro fiscal", "g": "m", "nl": "fiscaal nummer" },
+          { "fr": "montant", "g": "m", "nl": "bedrag" },
+          { "fr": "remboursement", "g": "m", "nl": "terugbetaling" },
+          { "fr": "réclamation", "g": "f", "nl": "bezwaar, klacht" },
+          { "fr": "accusé de réception", "g": "m", "nl": "ontvangstbewijs" }
+        ],
+        "zinnen": [
+          { "fr": "Vous devez répondre avant le 15 mars.", "nl": "U moet vóór 15 maart antwoorden." },
+          { "fr": "Merci de nous retourner ce document complété et signé.", "nl": "Gelieve dit document ingevuld en ondertekend terug te sturen." },
+          { "fr": "J'ai reçu une relance, mais j'ai déjà payé.", "nl": "Ik kreeg een herinnering, maar ik heb al betaald." },
+          { "fr": "Je n'ai pas compris ce courrier.", "nl": "Ik heb deze brief niet begrepen." },
+          { "fr": "Voici ma référence de dossier.", "nl": "Hier is mijn dossiernummer." },
+          { "fr": "Je souhaite faire une réclamation.", "nl": "Ik wil bezwaar indienen." }
+        ]
+      },
+      {
+        "id": "telefoneren",
+        "titel": "Telefoneren met een loket",
+        "doel": "Je overleeft een telefoontje naar de CPAM, de CAF of een bedrijf.",
+        "uitleg": "Telefoneren in een vreemde taal is moeilijker dan praten, want je ziet geen gezicht. Bereid je voor: leg je **numéro de sécurité sociale** of je dossiernummer klaar en schrijf je vraag op in één zin.\n\nEerst krijg je vaak een keuzemenu: **tapez 1**, **tapez 2**, **appuyez sur étoile**. Krijg je een mens aan de lijn, zeg dan meteen dat je anderstalig bent. Dat helpt bijna altijd: *Je suis belge, pouvez-vous parler lentement ?*\n\nVraag op het einde wie je sprak en schrijf de datum op. Dan kun je er later naar verwijzen.",
+        "artikel": { "href": "/gezondheid/ziekteverzekering-puma-carte-vitale/", "titel": "Ziekteverzekering, PUMa en carte Vitale" },
+        "werkwoord": "comprendre",
+        "woorden": [
+          { "fr": "appel", "g": "m", "nl": "oproep" },
+          { "fr": "numéro", "g": "m", "nl": "nummer" },
+          { "fr": "conseiller", "g": "m", "nl": "medewerker, adviseur" },
+          { "fr": "attente", "g": "f", "nl": "wachttijd, het wachten" },
+          { "fr": "touche", "g": "f", "nl": "toets" },
+          { "fr": "étoile", "g": "f", "nl": "sterretje (toets)" },
+          { "fr": "dièse", "g": "m", "nl": "hekje (toets)" },
+          { "fr": "messagerie", "g": "f", "nl": "voicemail" },
+          { "fr": "rappeler", "nl": "terugbellen" },
+          { "fr": "raccrocher", "nl": "inhaken, ophangen" },
+          { "fr": "lentement", "nl": "traag" }
+        ],
+        "zinnen": [
+          { "fr": "Bonjour, j'appelle au sujet de mon dossier.", "nl": "Goeiedag, ik bel over mijn dossier." },
+          { "fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?", "nl": "Kunt u wat trager spreken, alstublieft?" },
+          { "fr": "Vous pouvez épeler, s'il vous plaît ?", "nl": "Kunt u het spellen, alstublieft?" },
+          { "fr": "Je n'ai pas bien compris, pouvez-vous répéter ?", "nl": "Ik heb het niet goed begrepen, kunt u herhalen?" },
+          { "fr": "Est-ce que vous pouvez me rappeler ?", "nl": "Kunt u me terugbellen?" },
+          { "fr": "C'est noté, merci pour votre aide.", "nl": "Genoteerd, bedankt voor uw hulp." }
+        ]
+      }
+    ]
+  }
+]
