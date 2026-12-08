@@ -1,21 +1,24 @@
-# Setup: Cloudflare Pages, domeinen en Supabase
+# Setup: Cloudflare Workers, domeinen en Supabase
 
 Deze stappen doe je één keer, met de accounts van France Midi.
 
-## 1. Cloudflare Pages
+## 1. Cloudflare Workers (gedaan op 8 december 2026)
 
-1. Cloudflare → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → kies `FranceMidi/woneninfrankrijk`.
+De site draait als Worker met statische assets. De instellingen staan in `wrangler.jsonc` (naam `woneninfrankrijk`, map `./dist`, eigen 404-pagina).
+
+1. Cloudflare → **Workers & Pages** → **Create** → **Import a repository** → kies `FranceMidi/woneninfrankrijk`.
 2. Instellingen:
-   - Production branch: `main`
    - Build command: `npm run build`
-   - Build output directory: `dist`
-   - Environment variable: `NODE_VERSION` = `22`
-3. **Save and Deploy**. De site staat dan op `woneninfrankrijk.pages.dev`.
+   - Deploy command: `npx wrangler deploy`
+   - Preview command: `npx wrangler versions upload` (of de standaard die Cloudflare voorstelt)
+3. **Deploy**. De site staat dan op `woneninfrankrijk.koenraad-178.workers.dev`.
+
+Elke push naar `main` zet de productieversie online. Elke andere branch of pull request krijgt een eigen **preview-link**, die Cloudflare als commentaar of check bij de PR zet.
 
 ## 2. Domein woneninfrankrijk.fr
 
 1. Zet het domein in Cloudflare (**Add a site**) als het daar nog niet staat, en pas de nameservers aan bij je registrar.
-2. In het Pages-project → **Custom domains** → voeg `woneninfrankrijk.fr` en `www.woneninfrankrijk.fr` toe.
+2. In de Worker → **Settings → Domains & Routes → Add → Custom domain** → voeg `woneninfrankrijk.fr` en `www.woneninfrankrijk.fr` toe.
 3. Laat `www` doorverwijzen naar het hoofddomein: **Rules → Redirect Rules** in de zone woneninfrankrijk.fr, of een Bulk Redirect `www.woneninfrankrijk.fr` → `https://woneninfrankrijk.fr` (301, pad behouden).
 
 ## 3. leveninfrankrijk.com doorverwijzen
@@ -35,6 +38,6 @@ Zonder deze stap werkt de site gewoon; woorden worden dan alleen op het toestel 
 3. **Authentication → Providers → Email**: aan laten, "Confirm email" aan.
 4. **Authentication → URL Configuration**:
    - Site URL: `https://woneninfrankrijk.fr`
-   - Redirect URLs: `https://woneninfrankrijk.fr/mijn-lijst/` en `https://*.woneninfrankrijk.pages.dev/mijn-lijst/`
+   - Redirect URLs: `https://woneninfrankrijk.fr/mijn-lijst/` en `https://woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` (en eventueel `https://*-woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` voor previews)
 5. **Authentication → Emails**: pas de teksten aan naar het Nederlands (optioneel). Voor veel aanmeldingen per dag stel je best een eigen SMTP in (bv. via MailerLite of een andere mailprovider).
 6. **Project Settings → API**: kopieer de *Project URL* en de *anon public* key en zet ze in `static/assets/js/config.js`. De anon key mag publiek staan; de tabel is beschermd met Row Level Security.

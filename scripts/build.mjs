@@ -1,5 +1,5 @@
 // Bouwt woneninfrankrijk.fr: van content/ (Markdown) en data/ (JSON) naar dist/.
-// Gebruik: npm run build  →  Cloudflare Pages publiceert de map dist/.
+// Gebruik: npm run build  →  Cloudflare Workers publiceert de map dist/ (zie wrangler.jsonc).
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";

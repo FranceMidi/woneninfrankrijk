@@ -26,4 +26,4 @@ Regel: elke Franse regel controleren bij een officiële bron (service-public.fr,
 
 ## Online zetten
 
-Zie [SETUP.md](SETUP.md) voor Cloudflare Pages, de domeinen en Supabase.
+Zie [SETUP.md](SETUP.md) voor Cloudflare Workers, de domeinen en Supabase.
