@@ -258,3 +258,8 @@ nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
 .bud-ijk ul { padding-left: 18px; margin: 6px 0 0; }
 .bud-note, .bud-disclaimer { font-size: 13px; color: var(--ink-soft); }
 .bud-res .bud-note { color: #9aa6cf; margin: 12px 0 0; }
+.login-google { margin: 14px 0 6px; }
+.btn-google { background: #fff; color: #1f1f1f; border: 1px solid #c7c7c7; font-weight: 600; gap: 10px; }
+.btn-google:hover { background: #f5f7fb; }
+.login-of { display: flex; align-items: center; gap: 12px; color: var(--ink-soft); font-size: 14px; margin: 10px 0 0; }
+.login-of::before, .login-of::after { content: ""; flex: 1; height: 1px; background: var(--line); }
