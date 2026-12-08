@@ -18,7 +18,7 @@ const CATEGORIES = [
   { slug: "residency", name: "Moving & residency", icon: "🛂", intro: "Visas, post-Brexit residence cards and staying legally in France." },
   { slug: "tax-admin", name: "Tax & paperwork", icon: "📋", intro: "French tax returns, UK and US pensions, online portals and inheritance." },
   { slug: "health", name: "Health", icon: "🩺", intro: "Getting into the French health system, the carte Vitale, top-up insurance and emergencies." },
-  { slug: "home", name: "Home", icon: "🏡", intro: "Buying, renting, septic tanks, property taxes and holiday lets." },
+  { slug: "home", name: "House & home", icon: "🏡", intro: "Buying, renting, septic tanks, property taxes and holiday lets." },
   { slug: "daily-life", name: "Money & daily life", icon: "🥖", intro: "Bank accounts, moving money, phones and what life here really costs." },
   { slug: "transport", name: "Driving", icon: "🚗", intro: "Swapping your licence and bringing your car to France." },
   { slug: "kids-school", name: "Kids & school", icon: "🎒", intro: "How French schools work, enrolling your child and international or bilingual options." },
