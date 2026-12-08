@@ -38,7 +38,7 @@ Verhuis je binnen Frankrijk of krijg je een ander telefoonnummer, pas dan je geg
 
 ## Gevaarlijke honden
 
-Voor bepaalde rassen (de zogenaamde honden van **categorie 1 en 2**, zoals bepaalde types staffordshire- en rottweilerhonden) gelden strenge regels: een vergunning van de mairie, een verzekering, een gedragsevaluatie, en muilkorf en leiband op straat. Informeer je voor je verhuist.
+Voor bepaalde rassen (de zogenaamde honden van **categorie 1 en 2**, zoals bepaalde types staffordshire- en rottweilerhonden) gelden strenge regels: een vergunning van de mairie, een verzekering, een gedragsevaluatie, en muilkorf en leiband op straat. Een hond van categorie 1 mag Frankrijk zelfs niet binnen. Lees alles in [hondencategorieën](/dieren-natuur/hondencategorieen/).
 
 ## Je dier is weggelopen
 
