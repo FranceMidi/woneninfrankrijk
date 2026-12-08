@@ -465,7 +465,7 @@ write("privacy/index.html", layout({
 <li><b>Uitschrijven:</b> met één klik onderaan elke mail, of met een mailtje aan ons.</li>
 </ul>
 <h2>Je woordenlijst en account</h2>
-<p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres en je woordenlijst bij Supabase, om je lijst op al je toestellen te tonen. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
+<p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres, je woordenlijst en je vooruitgang in het leerpad bij Supabase (servers in de EU), om alles op al je toestellen te tonen. Log je in met Google, dan krijgen we van Google alleen je naam en e-mailadres; Google ziet niet wat je op deze site doet. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
 <h2>Bezoekersstatistieken en cookies</h2>
 <p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden.</p>
 <h2>Je rechten</h2>
