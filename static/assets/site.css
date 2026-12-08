@@ -230,3 +230,29 @@ nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
 .nb-klaar .nb-velden, .nb-klaar .nb-ok { display: none; }
 .login-ok { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; font-size: 14px; color: var(--ink-soft); }
 .login-ok input { margin-top: 3px; }
+
+/* Rekentool budget */
+.bud-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
+.bud-voorbeelden span { font-weight: 600; margin-right: 4px; }
+.bud-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; }
+@media (max-width: 860px) { .bud-grid { grid-template-columns: 1fr; } }
+.bud-rij { display: flex; justify-content: space-between; gap: 14px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.bud-rij > span:first-child { flex: 1; }
+.bud-rij small { display: block; color: var(--ink-soft); font-size: 13px; }
+.bud-top { font-weight: 600; }
+.bud-in { display: flex; align-items: center; gap: 6px; }
+.bud-in input, .bud-rij select { font: inherit; width: 110px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; text-align: right; background: #fff; }
+.bud-rij select { width: 70px; text-align: left; }
+.bud-in em { font-style: normal; color: var(--ink-soft); }
+.bud-res { position: sticky; top: 100px; background: var(--bleu-deep); color: #fff; border-radius: 18px; padding: 24px; }
+.bud-label { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: #ff9ea2; font-weight: 700; margin: 0; }
+.bud-totaal { font-family: var(--font-display); font-size: 44px; font-weight: 900; margin: 6px 0 0; line-height: 1; }
+.bud-totaal small { font-size: 16px; font-weight: 500; }
+.bud-jaar { color: #c9d1ec; margin: 6px 0 14px; }
+.bud-rest { font-weight: 700; padding: 10px 12px; border-radius: 10px; }
+.bud-rest.plus { background: #1f6f4a; }
+.bud-rest.min { background: #b81e25; }
+.bud-ijk { font-size: 14px; color: #c9d1ec; border-top: 1px solid rgba(255,255,255,.2); margin-top: 14px; padding-top: 10px; }
+.bud-ijk ul { padding-left: 18px; margin: 6px 0 0; }
+.bud-note, .bud-disclaimer { font-size: 13px; color: var(--ink-soft); }
+.bud-res .bud-note { color: #9aa6cf; margin: 12px 0 0; }
