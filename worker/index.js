@@ -40,7 +40,10 @@ async function inschrijven(request, env) {
     headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${env.MAILERLITE_API_KEY}` },
     body: JSON.stringify(body),
   });
-  if (res.status === 200 || res.status === 201) return reply(200, { ok: true });
+  // 201 = nieuw adres (krijgt de double opt-in-mail als die in MailerLite aanstaat),
+  // 200 = adres bestond al in MailerLite (bv. via een andere France Midi-site): geen bevestigingsmail.
+  if (res.status === 201) return reply(200, { ok: true, nieuw: true });
+  if (res.status === 200) return reply(200, { ok: true, nieuw: false });
   console.log("MailerLite", res.status, (await res.text()).slice(0, 300));
   return reply(502, { ok: false, fout: "Er ging iets mis. Probeer het later opnieuw." });
 }
