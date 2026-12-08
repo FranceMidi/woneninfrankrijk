@@ -239,6 +239,7 @@ function homePage(articles) {
   </div>
   <div class="hero-side">
     <p class="hero-side-title">Snel naar</p>
+    <a href="/dagelijks-leven/hoeveel-geld-nodig/">Hoeveel geld heb je nodig?</a>
     <a href="/gezondheid/ziekteverzekering-puma-carte-vitale/">Aansluiten bij de ziekteverzekering</a>
     <a href="/administratie/eerste-belastingaangifte/">Je eerste belastingaangifte</a>
     <a href="/vervoer/rijbewijs/">Je rijbewijs in Frankrijk</a>
@@ -347,6 +348,19 @@ write("over/index.html", layout({
 <p>We zijn geen advocaten, notarissen of belastingadviseurs. Voor jouw persoonlijke situatie is de officiële bron, of een professional, altijd beslissend.</p>
 </div></article>`,
 }));
+
+write("budget/index.html", layout({
+  title: "Rekentool: hoeveel geld heb je nodig in Frankrijk?",
+  description: "Maak je maandbudget voor een leven in Frankrijk: wonen, energie, auto, mutuelle, boodschappen. Met voorbeelden voor de Lozère, de Gard en Montpellier.",
+  canonical: "/budget/",
+  crumbs: [{ name: "Dagelijks leven", href: "/dagelijks-leven/" }, { name: "Rekentool budget" }],
+  scripts: ["/assets/js/budget.js"],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">🧮 Rekentool</p><h1>Hoeveel geld heb je nodig in Frankrijk?</h1><p class="lead">Vul je eigen bedragen in of start met een voorbeeld. Uitleg over elke post en de verschillen tussen stad en platteland lees je in <a href="/dagelijks-leven/hoeveel-geld-nodig/">onze gids</a>.</p></div></section>
+<section class="block"><div class="wrap"><div id="budget" class="tool-app"><noscript>Zet JavaScript aan om de rekentool te gebruiken.</noscript></div>
+<p class="bud-disclaimer">De voorbeelden zijn ruwe schattingen om je op weg te helpen, geen officiële cijfers. Prijzen verschillen sterk per huis, dorp en levensstijl.</p></div></section>
+<div class="wrap">${nieuwsbrief("budget-tool", { titel: "Plannen om te verhuizen?", tekst: "Schrijf je in en krijg ongeveer één keer per maand praktische tips over wonen, geld en papierwerk in Frankrijk, van Koen en Bieke uit de Gard." })}</div>`,
+}));
+urls.push("/budget/");
 
 write("nieuwsbrief/index.html", layout({
   title: "Nieuwsbrief",
