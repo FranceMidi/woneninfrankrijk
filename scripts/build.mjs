@@ -20,6 +20,7 @@ const CATEGORIES = [
   { slug: "onderwijs", name: "Onderwijs", icon: "🎒", intro: "Het Franse schoolsysteem en hoe je je kind inschrijft." },
   { slug: "gemeente", name: "Gemeente", icon: "🏛️", intro: "Bouwvergunningen, verkiezingen en wat je op de mairie regelt." },
   { slug: "dieren-natuur", name: "Dieren & natuur", icon: "🐾", intro: "Huisdieren, de jacht, paddenstoelen en de natuur rond je huis." },
+  { slug: "streek-cultuur", name: "Streek & cultuur", icon: "🗺️", intro: "Geschiedenis, natuur, tradities en hoe Frankrijk bestuurd wordt, vanuit de Gard en de Cevennen." },
   { slug: "sos", name: "SOS", icon: "🚨", intro: "Noodnummers en wat je doet als het misloopt." },
 ];
 

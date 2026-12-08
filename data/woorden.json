@@ -5498,5 +5498,100 @@
   "nl": "schooluitstap",
   "cat": "Werk en school",
   "ex": "La sortie scolaire est jeudi."
+ },
+ {
+  "fr": "prêt immobilier",
+  "g": "m",
+  "nl": "woonlening; hypotheek",
+  "cat": "Huis",
+  "ex": "La banque a accepté notre prêt immobilier."
+ },
+ {
+  "fr": "fioul",
+  "g": "m",
+  "nl": "stookolie; mazout",
+  "cat": "Huis",
+  "ex": "Le prix du fioul a encore augmenté."
+ },
+ {
+  "fr": "argile",
+  "g": "f",
+  "nl": "klei",
+  "cat": "Huis",
+  "ex": "Le sol en argile se fissure quand il fait sec."
+ },
+ {
+  "fr": "squatteur",
+  "g": "m",
+  "nl": "kraker",
+  "cat": "Huis"
+ },
+ {
+  "fr": "pneus neige",
+  "g": "m",
+  "nl": "winterbanden",
+  "cat": "Auto en vervoer",
+  "ex": "Les pneus neige sont obligatoires sur cette route en hiver.",
+  "pl": true
+ },
+ {
+  "fr": "chaînes",
+  "g": "f",
+  "nl": "sneeuwkettingen",
+  "cat": "Auto en vervoer",
+  "ex": "N'oublie pas les chaînes dans le coffre.",
+  "pl": true
+ },
+ {
+  "fr": "dépistage",
+  "g": "m",
+  "nl": "opsporing; bevolkingsonderzoek",
+  "cat": "Gezondheid",
+  "ex": "J'ai reçu une lettre pour le dépistage."
+ },
+ {
+  "fr": "mammographie",
+  "g": "f",
+  "nl": "mammografie",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "carafe",
+  "g": "f",
+  "nl": "karaf",
+  "cat": "Winkel en eten",
+  "ex": "Une carafe d'eau, s'il vous plaît."
+ },
+ {
+  "fr": "lettre de motivation",
+  "g": "f",
+  "nl": "motivatiebrief",
+  "cat": "Werk en school",
+  "ex": "Il faut joindre une lettre de motivation au CV."
+ },
+ {
+  "fr": "bourse",
+  "g": "f",
+  "nl": "studiebeurs",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "licence",
+  "g": "f",
+  "nl": "licentie (3 jaar universiteit; ook sportlicentie)",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "caravane",
+  "g": "f",
+  "nl": "caravan",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "camping-car",
+  "g": "m",
+  "nl": "camper",
+  "cat": "Natuur en dieren",
+  "ex": "On peut garer le camping-car sur l'aire près du village."
  }
 ]
