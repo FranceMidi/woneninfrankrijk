@@ -8,9 +8,9 @@
   "name": "midifrance",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  // MAILERLITE_API_KEY (secret) and MAILERLITE_GROUP_ID are set in the dashboard; keep them on deploy.
+  // MAILERLITE_GROUP_ID = group "Midi France (EN)". MAILERLITE_API_KEY is a secret set in the dashboard.
   "keep_vars": true,
-  "vars": { "HOOFDDOMEIN": "midifrance.com", "TAAL": "en" },
+  "vars": { "HOOFDDOMEIN": "midifrance.com", "TAAL": "en", "MAILERLITE_GROUP_ID": "206326174532503495" },
   "assets": {
     "directory": "./dist-en",
     "binding": "ASSETS",
