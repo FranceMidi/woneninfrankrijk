@@ -73,7 +73,21 @@ export function spreektekst(text, geslacht = "m") {
     .trim();
 }
 
-export function speak(text) {
+// Opgenomen uitspraak (ElevenLabs, Clémence en Paul): /data/uitspraak.json koppelt tekst aan /audio/fr/<id>.mp3.
+// Teksten zonder opname vallen terug op de stem van de browser.
+let opnames = null;
+const laadOpnames = () => (opnames ??= fetch("/data/uitspraak.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+laadOpnames();
+let speler = null;
+
+export async function speak(text) {
+  const id = (await laadOpnames())[text];
+  if (speler) speler.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (id) {
+    speler = new Audio(`/audio/fr/${id}.mp3`);
+    try { await speler.play(); return; } catch { /* terugvallen op browserstem */ }
+  }
   if (!("speechSynthesis" in window)) return;
   const u = new SpeechSynthesisUtterance(spreektekst(text));
   u.lang = "fr-FR";
