@@ -1,0 +1,2412 @@
+[
+ {
+  "id": "arriving",
+  "nr": 1,
+  "titel": "Arriving",
+  "niveau": "A1",
+  "intro": "Your first weeks in France: saying hello properly, introducing yourself, paying, shopping and making an appointment.",
+  "lessen": [
+   {
+    "id": "greetings",
+    "titel": "Greetings and politeness",
+    "doel": "You can greet people correctly and thank them, in shops and with the neighbours.",
+    "werkwoord": "être",
+    "artikel": {
+     "href": "/daily-life/french-etiquette/",
+     "titel": "French etiquette"
+    },
+    "uitleg": "In France every contact starts with **bonjour**: at the till, in the waiting room, at the bakery. Walking in and asking your question straight away comes across as rude. After about six in the evening it becomes **bonsoir**.\n\nWith people you don't know you say **vous**. Only when someone suggests **on se tutoie ?** do you switch to **tu**. With some of our neighbours that took years, and that's perfectly normal.\n\nAlways say **merci** and **au revoir** when you leave. Add **monsieur** or **madame** and you sound even friendlier: *Bonjour madame !*",
+    "tip": "English has one \"you\"; French has two. When in doubt, use **vous**: nobody is offended by too much politeness. And don't translate \"Hi!\" into *Salut !* with strangers: *salut* is for friends.",
+    "woorden": [
+     {
+      "fr": "bonjour",
+      "en": "hello, good morning/afternoon"
+     },
+     {
+      "fr": "bonsoir",
+      "en": "good evening"
+     },
+     {
+      "fr": "au revoir",
+      "en": "goodbye"
+     },
+     {
+      "fr": "merci",
+      "en": "thank you"
+     },
+     {
+      "fr": "s'il vous plaît",
+      "en": "please"
+     },
+     {
+      "fr": "excusez-moi",
+      "en": "excuse me"
+     },
+     {
+      "fr": "voisin",
+      "en": "neighbour (man)",
+      "g": "m"
+     },
+     {
+      "fr": "voisine",
+      "en": "neighbour (woman)",
+      "g": "f"
+     },
+     {
+      "fr": "monsieur",
+      "en": "sir, Mr",
+      "g": "m"
+     },
+     {
+      "fr": "madame",
+      "en": "madam, Mrs",
+      "g": "f"
+     },
+     {
+      "fr": "bonne journée",
+      "en": "have a nice day",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Bonjour madame, comment allez-vous ?",
+      "en": "Hello (madam), how are you?"
+     },
+     {
+      "fr": "Très bien, merci. Et vous ?",
+      "en": "Very well, thank you. And you?"
+     },
+     {
+      "fr": "Merci beaucoup, bonne journée !",
+      "en": "Thank you very much, have a nice day!"
+     },
+     {
+      "fr": "Excusez-moi, je ne parle pas encore bien français.",
+      "en": "Sorry, I don't speak French well yet."
+     },
+     {
+      "fr": "On se tutoie ?",
+      "en": "Shall we say \"tu\" to each other?"
+     },
+     {
+      "fr": "À bientôt !",
+      "en": "See you soon!"
+     }
+    ]
+   },
+   {
+    "id": "introducing-yourself",
+    "titel": "Introducing yourself",
+    "doel": "You can say who you are, where you live and what you do.",
+    "werkwoord": "habiter",
+    "artikel": {
+     "href": "/residency/visas-for-non-eu-citizens/",
+     "titel": "Visas and residence"
+    },
+    "uitleg": "Sooner or later everyone asks: *Vous êtes d'où ?* (Where are you from?) and *Vous habitez où ?* (Where do you live?). Prepare two or three sentences about yourself and you'll get through most conversations at the market or the school gate.\n\nFor nationalities, French uses no capital letter: *je suis anglais*, *elle est américaine*. A woman adds an **e**: *anglaise*, *américaine*, *écossaise*. Irish is *irlandais(e)*, Welsh is *gallois(e)*, Canadian *canadien(ne)*.\n\n*Je suis retraité(e)* means I'm retired. For your job you don't use \"a\": *je suis infirmière*, not *je suis une infirmière*.",
+    "tip": "Watch out for **J'ai 60 ans**: in French you *have* an age, you don't *are* it. \"I am 60\" (*je suis 60*) means nothing in French.",
+    "woorden": [
+     {
+      "fr": "nom",
+      "en": "surname, name",
+      "g": "m"
+     },
+     {
+      "fr": "prénom",
+      "en": "first name",
+      "g": "m"
+     },
+     {
+      "fr": "âge",
+      "en": "age",
+      "g": "m"
+     },
+     {
+      "fr": "adresse",
+      "en": "address",
+      "g": "f"
+     },
+     {
+      "fr": "village",
+      "en": "village",
+      "g": "m"
+     },
+     {
+      "fr": "ville",
+      "en": "town, city",
+      "g": "f"
+     },
+     {
+      "fr": "mari",
+      "en": "husband",
+      "g": "m"
+     },
+     {
+      "fr": "femme",
+      "en": "wife, woman",
+      "g": "f"
+     },
+     {
+      "fr": "enfants",
+      "en": "children",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "retraité",
+      "en": "retired person",
+      "g": "m"
+     },
+     {
+      "fr": "métier",
+      "en": "job, trade",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je m'appelle Sarah, je suis anglaise.",
+      "en": "My name is Sarah, I'm English."
+     },
+     {
+      "fr": "Nous habitons à Cardet depuis deux ans.",
+      "en": "We've lived in Cardet for two years."
+     },
+     {
+      "fr": "Je suis retraité, mon mari est infirmier.",
+      "en": "I'm retired, my husband is a nurse."
+     },
+     {
+      "fr": "Nous avons deux enfants.",
+      "en": "We have two children."
+     },
+     {
+      "fr": "Vous êtes d'où ?",
+      "en": "Where are you from?"
+     },
+     {
+      "fr": "J'ai soixante ans.",
+      "en": "I'm sixty."
+     }
+    ]
+   },
+   {
+    "id": "numbers-and-paying",
+    "titel": "Numbers, prices and paying",
+    "doel": "You understand prices and can pay by card or in cash.",
+    "werkwoord": "payer",
+    "artikel": {
+     "href": "/daily-life/opening-a-bank-account/",
+     "titel": "Opening a bank account"
+    },
+    "uitleg": "French numbers are straightforward up to sixty. Then it gets creative: 70 is **soixante-dix** (sixty-ten), 80 is **quatre-vingts** (four twenties) and 90 is **quatre-vingt-dix** (four twenties and ten). So 97 is *quatre-vingt-dix-sept*. Practise these with our [numbers tool](/learn-french/numbers/).\n\nPrices are said with **euros** in the middle: 4,50 € is *quatre euros cinquante*. And yes, the French use a comma for decimals and a space for thousands: 1 250,00 €.\n\nAt the till you'll hear *Vous payez comment ?* (How are you paying?) and *Vous avez la carte de fidélité ?* (Do you have the loyalty card?).",
+    "tip": "**Monnaie** is not \"money\" but *change* (coins). Money in general is **argent** (which also means silver). And the receipt is **le ticket**, not *la recette* (that's a recipe).",
+    "woorden": [
+     {
+      "fr": "prix",
+      "en": "price",
+      "g": "m"
+     },
+     {
+      "fr": "caisse",
+      "en": "till, checkout",
+      "g": "f"
+     },
+     {
+      "fr": "carte bancaire",
+      "en": "bank card",
+      "g": "f"
+     },
+     {
+      "fr": "espèces",
+      "en": "cash",
+      "g": "f",
+      "pl": true
+     },
+     {
+      "fr": "monnaie",
+      "en": "change (coins)",
+      "g": "f"
+     },
+     {
+      "fr": "ticket de caisse",
+      "en": "receipt",
+      "g": "m"
+     },
+     {
+      "fr": "soixante-dix",
+      "en": "seventy"
+     },
+     {
+      "fr": "quatre-vingts",
+      "en": "eighty"
+     },
+     {
+      "fr": "quatre-vingt-dix",
+      "en": "ninety"
+     },
+     {
+      "fr": "cher",
+      "en": "expensive"
+     },
+     {
+      "fr": "gratuit",
+      "en": "free (no charge)"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Ça fait combien ?",
+      "en": "How much is that?"
+     },
+     {
+      "fr": "Je peux payer par carte ?",
+      "en": "Can I pay by card?"
+     },
+     {
+      "fr": "Vous avez de la monnaie ?",
+      "en": "Do you have change?"
+     },
+     {
+      "fr": "Ça fait quatre-vingt-dix euros.",
+      "en": "That's ninety euros."
+     },
+     {
+      "fr": "Je voudrais le ticket, s'il vous plaît.",
+      "en": "I'd like the receipt, please."
+     },
+     {
+      "fr": "C'est gratuit pour les enfants.",
+      "en": "It's free for children."
+     }
+    ]
+   },
+   {
+    "id": "bakery-and-market",
+    "titel": "At the bakery and the market",
+    "doel": "You can order bread and buy fruit, vegetables and cheese at the market.",
+    "werkwoord": "vouloir",
+    "artikel": {
+     "href": "/daily-life/cost-of-living/",
+     "titel": "What life in France costs"
+    },
+    "uitleg": "At the bakery you rarely need more than one sentence: **Une baguette, s'il vous plaît.** Want it less pale? Ask for *bien cuite*. Prefer it soft? *Pas trop cuite*.\n\nAt the market, quantities matter: *un kilo*, *une livre* (half a kilo), *un morceau* (a piece). With cheese you can point and say *un morceau comme ça* (a piece like this). Stallholders often let you taste: *Je peux goûter ?*\n\n**Je voudrais** (I would like) is the magic phrase: polite, easy and good for every shop.",
+    "tip": "**Une livre** is half a kilo at the market, and **un livre** is a book. Same word, different gender. Welcome to French!",
+    "woorden": [
+     {
+      "fr": "boulangerie",
+      "en": "bakery",
+      "g": "f"
+     },
+     {
+      "fr": "pain",
+      "en": "bread",
+      "g": "m"
+     },
+     {
+      "fr": "baguette",
+      "en": "baguette",
+      "g": "f"
+     },
+     {
+      "fr": "croissant",
+      "en": "croissant",
+      "g": "m"
+     },
+     {
+      "fr": "marché",
+      "en": "market",
+      "g": "m"
+     },
+     {
+      "fr": "fromage",
+      "en": "cheese",
+      "g": "m"
+     },
+     {
+      "fr": "légumes",
+      "en": "vegetables",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "kilo",
+      "en": "kilo",
+      "g": "m"
+     },
+     {
+      "fr": "livre",
+      "en": "pound (half a kilo)",
+      "g": "f"
+     },
+     {
+      "fr": "morceau",
+      "en": "piece",
+      "g": "m"
+     },
+     {
+      "fr": "sac",
+      "en": "bag",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Une baguette bien cuite, s'il vous plaît.",
+      "en": "A well-baked baguette, please."
+     },
+     {
+      "fr": "Je voudrais un kilo de tomates.",
+      "en": "I'd like a kilo of tomatoes."
+     },
+     {
+      "fr": "Un morceau comme ça, c'est parfait.",
+      "en": "A piece like this is perfect."
+     },
+     {
+      "fr": "Je peux goûter ?",
+      "en": "Can I taste?"
+     },
+     {
+      "fr": "Ce sera tout, merci.",
+      "en": "That's all, thank you."
+     },
+     {
+      "fr": "Vous avez un sac ?",
+      "en": "Do you have a bag?"
+     }
+    ]
+   },
+   {
+    "id": "days-and-appointments",
+    "titel": "Days, times and appointments",
+    "doel": "You can make an appointment and understand when someone is coming.",
+    "werkwoord": "pouvoir",
+    "artikel": {
+     "href": "/health/finding-a-gp/",
+     "titel": "Finding a GP"
+    },
+    "uitleg": "In France you make an appointment for almost everything: doctor, bank, préfecture, even the hairdresser. The word is **rendez-vous** (masculine): *prendre rendez-vous* means to book one.\n\nDays of the week have no capital letter: *lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche*. \"On Monday\" is simply *lundi*; \"on Mondays\" is *le lundi*.\n\nTimes are usually given on the 24-hour clock: *à quatorze heures* is 2 pm. **Le matin** is the morning, **l'après-midi** the afternoon. And many offices close between noon and two: *fermé entre midi et deux*.",
+    "tip": "**Demain** is tomorrow, **demain matin** tomorrow morning. Don't confuse **en retard** (late) with *tard* (late in the day): *je suis en retard* = I'm running late.",
+    "woorden": [
+     {
+      "fr": "rendez-vous",
+      "en": "appointment",
+      "g": "m"
+     },
+     {
+      "fr": "heure",
+      "en": "hour, time",
+      "g": "f"
+     },
+     {
+      "fr": "jour",
+      "en": "day",
+      "g": "m"
+     },
+     {
+      "fr": "semaine",
+      "en": "week",
+      "g": "f"
+     },
+     {
+      "fr": "lundi",
+      "en": "Monday",
+      "g": "m"
+     },
+     {
+      "fr": "vendredi",
+      "en": "Friday",
+      "g": "m"
+     },
+     {
+      "fr": "matin",
+      "en": "morning",
+      "g": "m"
+     },
+     {
+      "fr": "après-midi",
+      "en": "afternoon",
+      "g": "m"
+     },
+     {
+      "fr": "demain",
+      "en": "tomorrow"
+     },
+     {
+      "fr": "aujourd'hui",
+      "en": "today"
+     },
+     {
+      "fr": "en retard",
+      "en": "late"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je voudrais prendre rendez-vous.",
+      "en": "I'd like to make an appointment."
+     },
+     {
+      "fr": "Vous pouvez lundi à dix heures ?",
+      "en": "Can you do Monday at ten?"
+     },
+     {
+      "fr": "Le matin, c'est possible ?",
+      "en": "Is the morning possible?"
+     },
+     {
+      "fr": "Je suis en retard, excusez-moi.",
+      "en": "I'm late, I'm sorry."
+     },
+     {
+      "fr": "C'est fermé entre midi et deux.",
+      "en": "It's closed between twelve and two."
+     },
+     {
+      "fr": "À demain !",
+      "en": "See you tomorrow!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "paperwork",
+  "nr": 2,
+  "titel": "Paperwork",
+  "niveau": "A1–A2",
+  "intro": "The words you need at the mairie and the préfecture, at the bank and in letters from French officialdom.",
+  "lessen": [
+   {
+    "id": "at-the-mairie",
+    "titel": "At the mairie",
+    "doel": "You can explain what you need at the town hall and understand the answer.",
+    "werkwoord": "avoir",
+    "artikel": {
+     "href": "/residency/renewing-your-residence-permit/",
+     "titel": "Renewing your residence permit"
+    },
+    "uitleg": "The **mairie** (town hall) is your first stop for many things: registering a birth, planning questions, the bin collection days, enrolling a child at school. In a village the **secrétaire de mairie** often knows everything and everyone.\n\nFor visas and residence cards you go to the **préfecture** (or its local branch, the **sous-préfecture**), usually after booking online.\n\nStart with what you need: *Je viens pour…* (I'm here for…) or *J'ai besoin de…* (I need…). Opening hours are **les horaires d'ouverture**, and in small villages they can be just two mornings a week.",
+    "tip": "**Demander** means to ask, not \"to demand\". *Faire une demande* is simply to apply for something. To demand is *exiger*.",
+    "woorden": [
+     {
+      "fr": "mairie",
+      "en": "town hall",
+      "g": "f"
+     },
+     {
+      "fr": "maire",
+      "en": "mayor",
+      "g": "m"
+     },
+     {
+      "fr": "secrétaire de mairie",
+      "en": "town hall secretary",
+      "g": "f"
+     },
+     {
+      "fr": "préfecture",
+      "en": "prefecture",
+      "g": "f"
+     },
+     {
+      "fr": "guichet",
+      "en": "counter, window",
+      "g": "m"
+     },
+     {
+      "fr": "formulaire",
+      "en": "form",
+      "g": "m"
+     },
+     {
+      "fr": "demande",
+      "en": "application, request",
+      "g": "f"
+     },
+     {
+      "fr": "signature",
+      "en": "signature",
+      "g": "f"
+     },
+     {
+      "fr": "horaires d'ouverture",
+      "en": "opening hours",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "titre de séjour",
+      "en": "residence permit",
+      "g": "m"
+     },
+     {
+      "fr": "récépissé",
+      "en": "receipt (official)",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Bonjour, je viens pour une demande de titre de séjour.",
+      "en": "Hello, I'm here to apply for a residence permit."
+     },
+     {
+      "fr": "J'ai besoin d'un formulaire, s'il vous plaît.",
+      "en": "I need a form, please."
+     },
+     {
+      "fr": "Quels sont les horaires d'ouverture ?",
+      "en": "What are the opening hours?"
+     },
+     {
+      "fr": "Je viens d'arriver dans la commune.",
+      "en": "I've just moved to the area."
+     },
+     {
+      "fr": "Où est-ce que je signe ?",
+      "en": "Where do I sign?"
+     },
+     {
+      "fr": "J'ai rendez-vous à dix heures.",
+      "en": "I have an appointment at ten."
+     }
+    ]
+   },
+   {
+    "id": "documents",
+    "titel": "Documents and supporting papers",
+    "doel": "You know which papers French offices ask for and how to send them.",
+    "werkwoord": "envoyer",
+    "artikel": {
+     "href": "/tax-admin/online-portals-franceconnect/",
+     "titel": "Online portals: FranceConnect"
+    },
+    "uitleg": "French administration runs on **pièces justificatives**: supporting documents. Almost every application asks for an ID document, a **justificatif de domicile** (proof of address, usually a recent electricity or water bill) and often a **RIB** (your bank details slip).\n\nForeign documents like birth certificates usually need a **traduction** by a sworn translator (*traducteur assermenté*). Ask first whether a translation is needed: it costs money and time.\n\n**En cours de validité** means \"still valid\". **Datant de moins de trois mois** means \"less than three months old\", a phrase you'll see constantly.",
+    "tip": "**Actuellement** means *currently*, not \"actually\" (that's *en fait*). And **éventuellement** means *possibly*, not \"eventually\" (that's *finalement*). Both appear in official letters.",
+    "woorden": [
+     {
+      "fr": "pièce d'identité",
+      "en": "ID document",
+      "g": "f"
+     },
+     {
+      "fr": "justificatif de domicile",
+      "en": "proof of address",
+      "g": "m"
+     },
+     {
+      "fr": "pièces justificatives",
+      "en": "supporting documents",
+      "g": "f",
+      "pl": true
+     },
+     {
+      "fr": "RIB",
+      "en": "bank details slip",
+      "g": "m"
+     },
+     {
+      "fr": "acte de naissance",
+      "en": "birth certificate",
+      "g": "m"
+     },
+     {
+      "fr": "copie",
+      "en": "copy",
+      "g": "f"
+     },
+     {
+      "fr": "traduction",
+      "en": "translation",
+      "g": "f"
+     },
+     {
+      "fr": "facture",
+      "en": "bill, invoice",
+      "g": "f"
+     },
+     {
+      "fr": "dossier",
+      "en": "file, application",
+      "g": "m"
+     },
+     {
+      "fr": "photo d'identité",
+      "en": "passport photo",
+      "g": "f"
+     },
+     {
+      "fr": "en cours de validité",
+      "en": "still valid"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Quels documents faut-il fournir ?",
+      "en": "Which documents must I provide?"
+     },
+     {
+      "fr": "Je vous envoie les copies par e-mail.",
+      "en": "I'll email you the copies."
+     },
+     {
+      "fr": "Est-ce qu'une traduction est nécessaire ?",
+      "en": "Is a translation necessary?"
+     },
+     {
+      "fr": "Voici une facture d'électricité comme justificatif de domicile.",
+      "en": "Here's an electricity bill as proof of address."
+     },
+     {
+      "fr": "Mon passeport est en cours de validité.",
+      "en": "My passport is still valid."
+     },
+     {
+      "fr": "Il manque une pièce à mon dossier ?",
+      "en": "Is something missing from my file?"
+     }
+    ]
+   },
+   {
+    "id": "at-the-bank",
+    "titel": "At the bank",
+    "doel": "You can open an account and sort out everyday banking.",
+    "werkwoord": "ouvrir",
+    "artikel": {
+     "href": "/daily-life/opening-a-bank-account/",
+     "titel": "Opening a bank account"
+    },
+    "uitleg": "At a French bank you have a personal adviser, **votre conseiller**. You often need an appointment to see them, even to open an account.\n\nEveryday words: **un virement** is a transfer, **un prélèvement** a direct debit (the way most bills are paid), **un relevé de compte** a statement. Going overdrawn is **être à découvert**, and the bank will charge **des frais**.\n\nCheques still exist in France: some tradesmen and village associations prefer them. Ask for **un chéquier** when you open your account.",
+    "tip": "A **banque** is a bank, but a **banc** is a bench. And **la caution** at a bank is a guarantee or deposit, not a warning.",
+    "woorden": [
+     {
+      "fr": "banque",
+      "en": "bank",
+      "g": "f"
+     },
+     {
+      "fr": "compte",
+      "en": "account",
+      "g": "m"
+     },
+     {
+      "fr": "conseiller",
+      "en": "adviser",
+      "g": "m"
+     },
+     {
+      "fr": "virement",
+      "en": "bank transfer",
+      "g": "m"
+     },
+     {
+      "fr": "prélèvement",
+      "en": "direct debit",
+      "g": "m"
+     },
+     {
+      "fr": "relevé de compte",
+      "en": "bank statement",
+      "g": "m"
+     },
+     {
+      "fr": "découvert",
+      "en": "overdraft",
+      "g": "m"
+     },
+     {
+      "fr": "frais",
+      "en": "charges, fees",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "chéquier",
+      "en": "chequebook",
+      "g": "m"
+     },
+     {
+      "fr": "distributeur",
+      "en": "cash machine",
+      "g": "m"
+     },
+     {
+      "fr": "code",
+      "en": "PIN code",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je voudrais ouvrir un compte.",
+      "en": "I'd like to open an account."
+     },
+     {
+      "fr": "Je voudrais voir mon conseiller.",
+      "en": "I'd like to see my adviser."
+     },
+     {
+      "fr": "Pouvez-vous m'imprimer un RIB ?",
+      "en": "Could you print my bank details slip?"
+     },
+     {
+      "fr": "Je voudrais faire un virement vers l'Angleterre.",
+      "en": "I'd like to make a transfer to England."
+     },
+     {
+      "fr": "Il y a des frais ?",
+      "en": "Are there any charges?"
+     },
+     {
+      "fr": "Ma carte est bloquée.",
+      "en": "My card is blocked."
+     }
+    ]
+   },
+   {
+    "id": "official-letters",
+    "titel": "Letters from the administration",
+    "doel": "You can understand the key words in an official letter and know what to do.",
+    "werkwoord": "recevoir",
+    "artikel": {
+     "href": "/tax-admin/first-french-tax-return/",
+     "titel": "Your first French tax return"
+    },
+    "uitleg": "Official letters follow a pattern. Look first for the **objet** (subject), then the **montant** (amount), the **date limite** (deadline) and the **référence** you must quote.\n\nTwo words to take seriously: **une relance** (a reminder) and **une mise en demeure** (a formal notice: act now). If you disagree with something, you write **une réclamation**.\n\nA registered letter comes **en recommandé avec accusé de réception** (with proof of delivery). If you're not home, the postman leaves **un avis de passage** and you collect it at the post office.",
+    "tip": "**Le délai** is the time allowed, not a \"delay\" (that's *le retard*). *Dans un délai de 30 jours* means within 30 days.",
+    "woorden": [
+     {
+      "fr": "courrier",
+      "en": "letter, mail",
+      "g": "m"
+     },
+     {
+      "fr": "délai",
+      "en": "time limit",
+      "g": "m"
+     },
+     {
+      "fr": "date limite",
+      "en": "deadline",
+      "g": "f"
+     },
+     {
+      "fr": "relance",
+      "en": "reminder",
+      "g": "f"
+     },
+     {
+      "fr": "mise en demeure",
+      "en": "formal notice",
+      "g": "f"
+     },
+     {
+      "fr": "référence",
+      "en": "reference",
+      "g": "f"
+     },
+     {
+      "fr": "numéro fiscal",
+      "en": "tax number",
+      "g": "m"
+     },
+     {
+      "fr": "montant",
+      "en": "amount",
+      "g": "m"
+     },
+     {
+      "fr": "remboursement",
+      "en": "refund",
+      "g": "m"
+     },
+     {
+      "fr": "réclamation",
+      "en": "complaint, appeal",
+      "g": "f"
+     },
+     {
+      "fr": "accusé de réception",
+      "en": "proof of delivery",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "J'ai reçu une lettre des impôts.",
+      "en": "I've received a letter from the tax office."
+     },
+     {
+      "fr": "Quelle est la date limite ?",
+      "en": "What's the deadline?"
+     },
+     {
+      "fr": "Je ne comprends pas ce courrier.",
+      "en": "I don't understand this letter."
+     },
+     {
+      "fr": "Je voudrais faire une réclamation.",
+      "en": "I'd like to make a complaint."
+     },
+     {
+      "fr": "Voici mon numéro fiscal.",
+      "en": "Here's my tax number."
+     },
+     {
+      "fr": "J'ai un avis de passage pour un recommandé.",
+      "en": "I've got a card for a registered letter."
+     }
+    ]
+   },
+   {
+    "id": "phoning-an-office",
+    "titel": "Phoning an office",
+    "doel": "You can get through an automated menu and make yourself understood on the phone.",
+    "werkwoord": "comprendre",
+    "artikel": {
+     "href": "/health/healthcare-puma-carte-vitale/",
+     "titel": "Healthcare and the carte Vitale"
+    },
+    "uitleg": "Phoning a French office usually starts with a machine: *Tapez 1* (press 1), *appuyez sur la touche étoile* (press star), *dièse* (hash/pound). Then: *Veuillez patienter* (please hold).\n\nOnce you have a person, say who you are and why you're calling: *Je vous appelle au sujet de…* (I'm calling about…). Spell your name with the French alphabet and have your reference number ready.\n\nDon't be shy to ask them to slow down: *Pouvez-vous parler plus lentement ?* Most people will.",
+    "tip": "On the phone French numbers come in pairs: 06 12 34 56 78 is *zéro six, douze, trente-quatre…* Practise with our [numbers tool](/learn-french/numbers/). And the French \"e\" sounds like English \"uh\", while \"i\" sounds like English \"ee\": spell carefully!",
+    "woorden": [
+     {
+      "fr": "appel",
+      "en": "call",
+      "g": "m"
+     },
+     {
+      "fr": "numéro",
+      "en": "number",
+      "g": "m"
+     },
+     {
+      "fr": "conseiller",
+      "en": "adviser",
+      "g": "m"
+     },
+     {
+      "fr": "attente",
+      "en": "wait, hold",
+      "g": "f"
+     },
+     {
+      "fr": "touche",
+      "en": "key, button",
+      "g": "f"
+     },
+     {
+      "fr": "étoile",
+      "en": "star (key)",
+      "g": "f"
+     },
+     {
+      "fr": "dièse",
+      "en": "hash, pound (key)",
+      "g": "m"
+     },
+     {
+      "fr": "messagerie",
+      "en": "voicemail",
+      "g": "f"
+     },
+     {
+      "fr": "rappeler",
+      "en": "to call back"
+     },
+     {
+      "fr": "raccrocher",
+      "en": "to hang up"
+     },
+     {
+      "fr": "lentement",
+      "en": "slowly"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je vous appelle au sujet de mon dossier.",
+      "en": "I'm calling about my file."
+     },
+     {
+      "fr": "Pouvez-vous parler plus lentement ?",
+      "en": "Could you speak more slowly?"
+     },
+     {
+      "fr": "Je n'ai pas compris, vous pouvez répéter ?",
+      "en": "I didn't understand, could you repeat that?"
+     },
+     {
+      "fr": "Je vous épelle mon nom.",
+      "en": "Let me spell my name for you."
+     },
+     {
+      "fr": "Vous pouvez me rappeler ?",
+      "en": "Could you call me back?"
+     },
+     {
+      "fr": "Merci, au revoir.",
+      "en": "Thank you, goodbye."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "your-home",
+  "nr": 3,
+  "titel": "Your home",
+  "niveau": "A2",
+  "intro": "Viewing and buying a house, dealing with tradesmen, and what to say when something breaks.",
+  "lessen": [
+   {
+    "id": "viewing-a-house",
+    "titel": "Viewing a house",
+    "doel": "You can ask the right questions when you visit a house for sale or to rent.",
+    "werkwoord": "chercher",
+    "artikel": {
+     "href": "/home/buying-a-house-in-france/",
+     "titel": "Buying a house in France"
+    },
+    "uitleg": "House adverts are full of abbreviations: **T3** or **F3** means three main rooms (two bedrooms plus a living room), **SdB** is the bathroom, **m²** the floor area. **Plain-pied** is single-storey, and **à rafraîchir** means \"needs work\", usually more than you think.\n\nAsk about the things that cost money later: the heating (**le chauffage**), the drains (**tout-à-l'égout** or **fosse septique**), the roof (**la toiture**) and the **taxe foncière**.\n\nThe estate agent is **l'agent immobilier**; their agency is **l'agence**. Many houses are also sold directly by the notaire.",
+    "tip": "A French **cave** is a cellar, a **grenier** an attic, and a **pièce** is a room (any room), not a \"piece\". *Une maison de cinq pièces* has five rooms.",
+    "woorden": [
+     {
+      "fr": "maison",
+      "en": "house",
+      "g": "f"
+     },
+     {
+      "fr": "pièce",
+      "en": "room",
+      "g": "f"
+     },
+     {
+      "fr": "chambre",
+      "en": "bedroom",
+      "g": "f"
+     },
+     {
+      "fr": "terrain",
+      "en": "plot, land",
+      "g": "m"
+     },
+     {
+      "fr": "toiture",
+      "en": "roof",
+      "g": "f"
+     },
+     {
+      "fr": "chauffage",
+      "en": "heating",
+      "g": "m"
+     },
+     {
+      "fr": "fosse septique",
+      "en": "septic tank",
+      "g": "f"
+     },
+     {
+      "fr": "tout-à-l'égout",
+      "en": "mains drainage",
+      "g": "m"
+     },
+     {
+      "fr": "agent immobilier",
+      "en": "estate agent",
+      "g": "m"
+     },
+     {
+      "fr": "visite",
+      "en": "viewing",
+      "g": "f"
+     },
+     {
+      "fr": "travaux",
+      "en": "building work",
+      "g": "m",
+      "pl": true
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Nous cherchons une maison avec un jardin.",
+      "en": "We're looking for a house with a garden."
+     },
+     {
+      "fr": "La maison fait combien de mètres carrés ?",
+      "en": "How many square metres is the house?"
+     },
+     {
+      "fr": "Quel est le mode de chauffage ?",
+      "en": "How is the house heated?"
+     },
+     {
+      "fr": "Est-ce que la maison est raccordée au tout-à-l'égout ?",
+      "en": "Is the house on mains drainage?"
+     },
+     {
+      "fr": "Il y a des travaux à prévoir ?",
+      "en": "Is there work to be done?"
+     },
+     {
+      "fr": "Le prix est négociable ?",
+      "en": "Is the price negotiable?"
+     }
+    ]
+   },
+   {
+    "id": "at-the-notaire",
+    "titel": "At the notaire",
+    "doel": "You understand the main steps and words when buying property.",
+    "werkwoord": "vendre",
+    "artikel": {
+     "href": "/home/buying-a-house-in-france/",
+     "titel": "Buying a house in France"
+    },
+    "uitleg": "In France the sale of a house always goes through a **notaire**, a public official who drafts the deeds and collects the taxes. Buyer and seller can each have their own notaire at no extra cost: the fee is shared.\n\nThe first contract is the **compromis de vente** (or *promesse de vente*). After signing, the buyer has a ten-day cooling-off period, **le délai de rétractation**. A few months later you sign the final deed, **l'acte de vente**, and get the keys.\n\n**Les frais de notaire** (mostly taxes) are about 7 to 8% of the price for an older house.",
+    "tip": "The **notaire** is not a \"notary public\" who just stamps signatures, as in the UK or US: in France it's a lawyer specialised in property, family and inheritance law. Ask your notaire anything, but bring someone if your French isn't strong: the reading of the deed is long!",
+    "woorden": [
+     {
+      "fr": "notaire",
+      "en": "notaire (property lawyer)",
+      "g": "m"
+     },
+     {
+      "fr": "vendeur",
+      "en": "seller",
+      "g": "m"
+     },
+     {
+      "fr": "acheteur",
+      "en": "buyer",
+      "g": "m"
+     },
+     {
+      "fr": "compromis de vente",
+      "en": "preliminary sale contract",
+      "g": "m"
+     },
+     {
+      "fr": "acte de vente",
+      "en": "final deed of sale",
+      "g": "m"
+     },
+     {
+      "fr": "délai de rétractation",
+      "en": "cooling-off period",
+      "g": "m"
+     },
+     {
+      "fr": "frais de notaire",
+      "en": "notaire's fees and taxes",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "prêt",
+      "en": "loan",
+      "g": "m"
+     },
+     {
+      "fr": "acompte",
+      "en": "deposit",
+      "g": "m"
+     },
+     {
+      "fr": "clés",
+      "en": "keys",
+      "g": "f",
+      "pl": true
+     },
+     {
+      "fr": "signature",
+      "en": "signing",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Nous voudrions faire une offre.",
+      "en": "We'd like to make an offer."
+     },
+     {
+      "fr": "Quand peut-on signer le compromis ?",
+      "en": "When can we sign the preliminary contract?"
+     },
+     {
+      "fr": "Les frais de notaire sont de combien ?",
+      "en": "How much are the notaire's fees?"
+     },
+     {
+      "fr": "Le vendeur accepte notre offre.",
+      "en": "The seller accepts our offer."
+     },
+     {
+      "fr": "Est-ce que je peux avoir le projet d'acte en avance ?",
+      "en": "Can I have the draft deed in advance?"
+     },
+     {
+      "fr": "Quand est-ce qu'on a les clés ?",
+      "en": "When do we get the keys?"
+     }
+    ]
+   },
+   {
+    "id": "tradesmen",
+    "titel": "Tradesmen and quotes",
+    "doel": "You can ask for a quote, plan the work and talk to an artisan.",
+    "werkwoord": "faire",
+    "artikel": {
+     "href": "/home/property-surveys-diagnostics/",
+     "titel": "Property surveys and diagnostics"
+    },
+    "uitleg": "In France you always ask for **un devis** (a written quote) before work starts. It's free, it's binding once you sign it, and it's often needed for grants. Get two or three.\n\nFrench builders are **artisans**: the **maçon** (builder, stonework), **plombier** (plumber), **électricien**, **couvreur** (roofer), **menuisier** (carpenter, windows). Check they have the **assurance décennale**, a ten-year guarantee on structural work.\n\nAnd be patient: *Je passe la semaine prochaine* (I'll come by next week) is a promise, not a date.",
+    "tip": "**Faire** covers both \"to do\" and \"to make\": *faire des travaux* (to have work done), *faire un devis* (to draw up a quote), *faire le ménage* (to clean). It's the verb you'll use most with builders.",
+    "woorden": [
+     {
+      "fr": "devis",
+      "en": "quote",
+      "g": "m"
+     },
+     {
+      "fr": "artisan",
+      "en": "tradesman",
+      "g": "m"
+     },
+     {
+      "fr": "maçon",
+      "en": "builder, mason",
+      "g": "m"
+     },
+     {
+      "fr": "plombier",
+      "en": "plumber",
+      "g": "m"
+     },
+     {
+      "fr": "électricien",
+      "en": "electrician",
+      "g": "m"
+     },
+     {
+      "fr": "couvreur",
+      "en": "roofer",
+      "g": "m"
+     },
+     {
+      "fr": "menuisier",
+      "en": "carpenter, joiner",
+      "g": "m"
+     },
+     {
+      "fr": "chantier",
+      "en": "building site, job",
+      "g": "m"
+     },
+     {
+      "fr": "facture",
+      "en": "invoice",
+      "g": "f"
+     },
+     {
+      "fr": "assurance décennale",
+      "en": "ten-year building guarantee",
+      "g": "f"
+     },
+     {
+      "fr": "acompte",
+      "en": "deposit",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Pouvez-vous me faire un devis ?",
+      "en": "Could you give me a quote?"
+     },
+     {
+      "fr": "Quand est-ce que vous pouvez commencer ?",
+      "en": "When can you start?"
+     },
+     {
+      "fr": "Les travaux vont durer combien de temps ?",
+      "en": "How long will the work take?"
+     },
+     {
+      "fr": "Le devis comprend la TVA ?",
+      "en": "Does the quote include VAT?"
+     },
+     {
+      "fr": "Vous avez une assurance décennale ?",
+      "en": "Do you have ten-year building insurance?"
+     },
+     {
+      "fr": "Il faut un acompte ?",
+      "en": "Do you need a deposit?"
+     }
+    ]
+   },
+   {
+    "id": "when-something-breaks",
+    "titel": "When something breaks",
+    "doel": "You can describe a breakdown at home and call for help.",
+    "werkwoord": "falloir",
+    "artikel": {
+     "href": "/home/home-insurance/",
+     "titel": "Home insurance"
+    },
+    "uitleg": "Something always breaks just after you've moved in. The key words: **une fuite** (a leak), **une panne** (a breakdown), **une coupure** (a cut, of power or water). *Ça ne marche plus* (it's stopped working) works for everything.\n\nIf the power goes off in your house only, the **disjoncteur** (circuit breaker) has probably tripped: *ça a disjoncté*. If the whole village is dark, it's a **coupure de courant**.\n\n**Il faut** (you need to, it's necessary) is the most useful construction here: *il faut changer la pièce* (the part needs replacing).",
+    "tip": "**Il faut** never changes: it's always *il*, never *je faut*. *Il me faut un plombier* means \"I need a plumber\". The verb *falloir* is famously odd: it only exists with *il*.",
+    "woorden": [
+     {
+      "fr": "fuite",
+      "en": "leak",
+      "g": "f"
+     },
+     {
+      "fr": "panne",
+      "en": "breakdown",
+      "g": "f"
+     },
+     {
+      "fr": "coupure de courant",
+      "en": "power cut",
+      "g": "f"
+     },
+     {
+      "fr": "disjoncteur",
+      "en": "circuit breaker",
+      "g": "m"
+     },
+     {
+      "fr": "robinet",
+      "en": "tap",
+      "g": "m"
+     },
+     {
+      "fr": "chaudière",
+      "en": "boiler",
+      "g": "f"
+     },
+     {
+      "fr": "chauffe-eau",
+      "en": "water heater",
+      "g": "m"
+     },
+     {
+      "fr": "volet",
+      "en": "shutter",
+      "g": "m"
+     },
+     {
+      "fr": "serrure",
+      "en": "lock",
+      "g": "f"
+     },
+     {
+      "fr": "assurance",
+      "en": "insurance",
+      "g": "f"
+     },
+     {
+      "fr": "urgence",
+      "en": "emergency",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Il y a une fuite d'eau dans la cuisine.",
+      "en": "There's a water leak in the kitchen."
+     },
+     {
+      "fr": "Le chauffage ne marche plus.",
+      "en": "The heating has stopped working."
+     },
+     {
+      "fr": "Il n'y a plus d'eau chaude.",
+      "en": "There's no hot water."
+     },
+     {
+      "fr": "Ça a disjoncté.",
+      "en": "The circuit breaker has tripped."
+     },
+     {
+      "fr": "Il faut changer la pièce ?",
+      "en": "Does the part need replacing?"
+     },
+     {
+      "fr": "C'est urgent, vous pouvez venir aujourd'hui ?",
+      "en": "It's urgent, can you come today?"
+     }
+    ]
+   },
+   {
+    "id": "utilities",
+    "titel": "Electricity, water and internet",
+    "doel": "You can set up and sort out your contracts for energy, water and internet.",
+    "werkwoord": "attendre",
+    "artikel": {
+     "href": "/home/utilities-electricity-water-gas/",
+     "titel": "Utilities: electricity, water and gas"
+    },
+    "uitleg": "When you move in you open contracts in your name: **l'électricité** (often EDF, but there are many suppliers), **l'eau** (through the commune or a water company) and **internet**, called **la box** in French.\n\nHave your **numéro de compteur** (meter number, or PDL for electricity) and the **relevé** (meter reading) ready on moving day. Bills are **factures**, usually paid by **prélèvement** (direct debit), monthly (**mensualisation**) or every two months.\n\nFibre is **la fibre**; the installation is **le raccordement**. And waiting for the technician is a national sport: *on attend le technicien*.",
+    "tip": "**La box** is your internet router, and **un abonnement** is a subscription or contract (not an \"abonnement\" in the English sense). To cancel a contract is **résilier**.",
+    "woorden": [
+     {
+      "fr": "électricité",
+      "en": "electricity",
+      "g": "f"
+     },
+     {
+      "fr": "eau",
+      "en": "water",
+      "g": "f"
+     },
+     {
+      "fr": "compteur",
+      "en": "meter",
+      "g": "m"
+     },
+     {
+      "fr": "relevé",
+      "en": "meter reading",
+      "g": "m"
+     },
+     {
+      "fr": "abonnement",
+      "en": "contract, subscription",
+      "g": "m"
+     },
+     {
+      "fr": "facture",
+      "en": "bill",
+      "g": "f"
+     },
+     {
+      "fr": "box",
+      "en": "internet router",
+      "g": "f"
+     },
+     {
+      "fr": "fibre",
+      "en": "fibre broadband",
+      "g": "f"
+     },
+     {
+      "fr": "raccordement",
+      "en": "connection",
+      "g": "m"
+     },
+     {
+      "fr": "technicien",
+      "en": "engineer, technician",
+      "g": "m"
+     },
+     {
+      "fr": "résilier",
+      "en": "to cancel (a contract)"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je voudrais ouvrir un contrat d'électricité.",
+      "en": "I'd like to open an electricity contract."
+     },
+     {
+      "fr": "Voici le relevé du compteur.",
+      "en": "Here's the meter reading."
+     },
+     {
+      "fr": "J'attends le technicien depuis ce matin.",
+      "en": "I've been waiting for the engineer since this morning."
+     },
+     {
+      "fr": "Internet ne marche plus depuis hier.",
+      "en": "The internet has been down since yesterday."
+     },
+     {
+      "fr": "Je voudrais résilier mon abonnement.",
+      "en": "I'd like to cancel my contract."
+     },
+     {
+      "fr": "Je voudrais payer par prélèvement mensuel.",
+      "en": "I'd like to pay by monthly direct debit."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "health-and-car",
+  "nr": 4,
+  "titel": "Health and getting around",
+  "niveau": "A2",
+  "intro": "The doctor, the pharmacy, the garage, the road and what to say in an emergency.",
+  "lessen": [
+   {
+    "id": "at-the-doctor",
+    "titel": "At the doctor's",
+    "doel": "You can explain what's wrong and understand the doctor's advice.",
+    "werkwoord": "avoir",
+    "artikel": {
+     "href": "/health/finding-a-gp/",
+     "titel": "Finding a GP"
+    },
+    "uitleg": "To say something hurts, French uses **avoir mal à**: *j'ai mal à la tête* (I have a headache), *j'ai mal au dos* (my back hurts), *j'ai mal aux dents* (I have toothache). Note the little words: *à la*, *au*, *aux*.\n\nA fever is **de la fièvre**, a cough **la toux**, and feeling dizzy **avoir des vertiges**. Since when? *Depuis trois jours* (for three days).\n\nAt the end, the doctor gives you **une ordonnance** (prescription) and you pay, often by card. With your **carte Vitale** most of it is reimbursed automatically.",
+    "tip": "In English \"I have been ill for three days\" uses a past tense; French uses the present with **depuis**: *Je suis malade depuis trois jours.* Literally: \"I am ill since three days\".",
+    "woorden": [
+     {
+      "fr": "médecin",
+      "en": "doctor",
+      "g": "m"
+     },
+     {
+      "fr": "médecin traitant",
+      "en": "registered GP",
+      "g": "m"
+     },
+     {
+      "fr": "ordonnance",
+      "en": "prescription",
+      "g": "f"
+     },
+     {
+      "fr": "douleur",
+      "en": "pain",
+      "g": "f"
+     },
+     {
+      "fr": "fièvre",
+      "en": "fever",
+      "g": "f"
+     },
+     {
+      "fr": "toux",
+      "en": "cough",
+      "g": "f"
+     },
+     {
+      "fr": "tête",
+      "en": "head",
+      "g": "f"
+     },
+     {
+      "fr": "dos",
+      "en": "back",
+      "g": "m"
+     },
+     {
+      "fr": "ventre",
+      "en": "stomach",
+      "g": "m"
+     },
+     {
+      "fr": "gorge",
+      "en": "throat",
+      "g": "f"
+     },
+     {
+      "fr": "carte Vitale",
+      "en": "health insurance card",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "J'ai mal à la tête depuis trois jours.",
+      "en": "I've had a headache for three days."
+     },
+     {
+      "fr": "J'ai de la fièvre.",
+      "en": "I have a temperature."
+     },
+     {
+      "fr": "J'ai mal au dos quand je me penche.",
+      "en": "My back hurts when I bend down."
+     },
+     {
+      "fr": "Je suis allergique à la pénicilline.",
+      "en": "I'm allergic to penicillin."
+     },
+     {
+      "fr": "Je prends ces médicaments tous les jours.",
+      "en": "I take these medicines every day."
+     },
+     {
+      "fr": "Est-ce que je dois revenir ?",
+      "en": "Do I need to come back?"
+     }
+    ]
+   },
+   {
+    "id": "at-the-pharmacy",
+    "titel": "At the pharmacy",
+    "doel": "You can get your prescription and ask the pharmacist for advice.",
+    "werkwoord": "devoir",
+    "artikel": {
+     "href": "/health/pharmacies/",
+     "titel": "Pharmacies"
+    },
+    "uitleg": "French pharmacists are trained to give advice, so for small problems you can go straight to the **pharmacie** (green cross). They also check mushrooms you've picked!\n\nWith a prescription you hand over **l'ordonnance** and your **carte Vitale**. They'll often offer **un générique** (generic medicine): accept it, or you may pay more.\n\nInstructions: *un comprimé trois fois par jour* (one tablet three times a day), *à jeun* (on an empty stomach), *pendant les repas* (with meals). At night and on Sundays look for the **pharmacie de garde** (on-duty pharmacy).",
+    "tip": "A **drogue** is an illegal drug, not medicine (that's **un médicament**). And \"chemist\" doesn't help you here: in French a *chimiste* works in a laboratory.",
+    "woorden": [
+     {
+      "fr": "pharmacie",
+      "en": "pharmacy",
+      "g": "f"
+     },
+     {
+      "fr": "pharmacien",
+      "en": "pharmacist",
+      "g": "m"
+     },
+     {
+      "fr": "médicament",
+      "en": "medicine",
+      "g": "m"
+     },
+     {
+      "fr": "comprimé",
+      "en": "tablet",
+      "g": "m"
+     },
+     {
+      "fr": "générique",
+      "en": "generic medicine",
+      "g": "m"
+     },
+     {
+      "fr": "sirop",
+      "en": "syrup",
+      "g": "m"
+     },
+     {
+      "fr": "pommade",
+      "en": "ointment",
+      "g": "f"
+     },
+     {
+      "fr": "pansement",
+      "en": "plaster, dressing",
+      "g": "m"
+     },
+     {
+      "fr": "pharmacie de garde",
+      "en": "on-duty pharmacy",
+      "g": "f"
+     },
+     {
+      "fr": "effet secondaire",
+      "en": "side effect",
+      "g": "m"
+     },
+     {
+      "fr": "à jeun",
+      "en": "on an empty stomach"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "J'ai une ordonnance.",
+      "en": "I have a prescription."
+     },
+     {
+      "fr": "Combien de fois par jour je dois le prendre ?",
+      "en": "How many times a day do I take it?"
+     },
+     {
+      "fr": "Vous avez quelque chose contre la toux ?",
+      "en": "Do you have something for a cough?"
+     },
+     {
+      "fr": "Il y a des effets secondaires ?",
+      "en": "Are there any side effects?"
+     },
+     {
+      "fr": "Quelle est la pharmacie de garde ?",
+      "en": "Which pharmacy is on duty?"
+     },
+     {
+      "fr": "Pouvez-vous vérifier ces champignons ?",
+      "en": "Could you check these mushrooms?"
+     }
+    ]
+   },
+   {
+    "id": "at-the-garage",
+    "titel": "At the garage",
+    "doel": "You can explain a problem with your car and understand the mechanic.",
+    "werkwoord": "conduire",
+    "artikel": {
+     "href": "/transport/importing-a-uk-car/",
+     "titel": "Bringing your UK car to France"
+    },
+    "uitleg": "The **garagiste** (mechanic) will want to know what's wrong: *un bruit bizarre* (a strange noise), *un voyant allumé* (a warning light on), *ça ne démarre pas* (it won't start).\n\nEvery four years for a new car, then every two years, your car must pass the **contrôle technique** (the French MOT). Book it at a **centre de contrôle technique**, not at the garage.\n\nThe parts: **les pneus** (tyres), **les freins** (brakes), **la batterie**, **l'embrayage** (clutch), **les phares** (headlights). A full service is **une révision**; an oil change **une vidange**.",
+    "tip": "**L'essence** is petrol (gas), not \"essence\". Diesel is **le gazole** (or *gasoil*). Putting petrol in a diesel car is common enough that every garage knows the phrase *je me suis trompé de carburant* (I put in the wrong fuel).",
+    "woorden": [
+     {
+      "fr": "garagiste",
+      "en": "mechanic",
+      "g": "m"
+     },
+     {
+      "fr": "voiture",
+      "en": "car",
+      "g": "f"
+     },
+     {
+      "fr": "pneu",
+      "en": "tyre",
+      "g": "m"
+     },
+     {
+      "fr": "frein",
+      "en": "brake",
+      "g": "m"
+     },
+     {
+      "fr": "batterie",
+      "en": "battery",
+      "g": "f"
+     },
+     {
+      "fr": "embrayage",
+      "en": "clutch",
+      "g": "m"
+     },
+     {
+      "fr": "phare",
+      "en": "headlight",
+      "g": "m"
+     },
+     {
+      "fr": "voyant",
+      "en": "warning light",
+      "g": "m"
+     },
+     {
+      "fr": "révision",
+      "en": "service",
+      "g": "f"
+     },
+     {
+      "fr": "vidange",
+      "en": "oil change",
+      "g": "f"
+     },
+     {
+      "fr": "contrôle technique",
+      "en": "roadworthiness test (MOT)",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Ma voiture ne démarre plus.",
+      "en": "My car won't start."
+     },
+     {
+      "fr": "Il y a un bruit bizarre quand je freine.",
+      "en": "There's a strange noise when I brake."
+     },
+     {
+      "fr": "Le voyant moteur est allumé.",
+      "en": "The engine warning light is on."
+     },
+     {
+      "fr": "Pouvez-vous faire la révision ?",
+      "en": "Could you service the car?"
+     },
+     {
+      "fr": "La voiture sera prête quand ?",
+      "en": "When will the car be ready?"
+     },
+     {
+      "fr": "Je me suis trompé de carburant.",
+      "en": "I put in the wrong fuel."
+     }
+    ]
+   },
+   {
+    "id": "on-the-road",
+    "titel": "On the road",
+    "doel": "You understand road signs, fuel stations and tolls.",
+    "werkwoord": "aller",
+    "artikel": {
+     "href": "/transport/exchanging-your-driving-licence/",
+     "titel": "Exchanging your driving licence"
+    },
+    "uitleg": "French road signs use a few words you need to know: **sortie** (exit), **péage** (toll), **toutes directions** (all routes), **rappel** (reminder of the speed limit), **cédez le passage** (give way), **travaux** (roadworks) and **déviation** (diversion).\n\nWatch out for **priorité à droite**: at some junctions without signs, traffic from the right has priority, even onto a bigger road. It still catches out many foreign drivers.\n\nAt a fuel station you often pay at the pump with a card (**carte bancaire 24/24**). On the motorway, the toll lanes with a **t** are for electronic tags only: take a lane with a card or cash symbol.",
+    "tip": "**Aller** is irregular in every language course for a reason: *je vais, tu vas, il va, nous allons, vous allez, ils vont*. \"I'm going to…\" for the future is simply *je vais* + verb: *je vais acheter de l'essence*.",
+    "woorden": [
+     {
+      "fr": "route",
+      "en": "road",
+      "g": "f"
+     },
+     {
+      "fr": "autoroute",
+      "en": "motorway",
+      "g": "f"
+     },
+     {
+      "fr": "péage",
+      "en": "toll",
+      "g": "m"
+     },
+     {
+      "fr": "sortie",
+      "en": "exit",
+      "g": "f"
+     },
+     {
+      "fr": "station-service",
+      "en": "fuel station",
+      "g": "f"
+     },
+     {
+      "fr": "essence",
+      "en": "petrol, gas",
+      "g": "f"
+     },
+     {
+      "fr": "gazole",
+      "en": "diesel",
+      "g": "m"
+     },
+     {
+      "fr": "priorité à droite",
+      "en": "priority to the right",
+      "g": "f"
+     },
+     {
+      "fr": "limitation de vitesse",
+      "en": "speed limit",
+      "g": "f"
+     },
+     {
+      "fr": "radar",
+      "en": "speed camera",
+      "g": "m"
+     },
+     {
+      "fr": "déviation",
+      "en": "diversion",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Je vais à Nîmes par l'autoroute.",
+      "en": "I'm going to Nîmes on the motorway."
+     },
+     {
+      "fr": "C'est quelle sortie pour Alès ?",
+      "en": "Which exit is it for Alès?"
+     },
+     {
+      "fr": "Le plein de gazole, s'il vous plaît.",
+      "en": "Fill it up with diesel, please."
+     },
+     {
+      "fr": "On paie le péage par carte.",
+      "en": "We pay the toll by card."
+     },
+     {
+      "fr": "Attention, priorité à droite !",
+      "en": "Careful, priority to the right!"
+     },
+     {
+      "fr": "Il y a une déviation à cause des travaux.",
+      "en": "There's a diversion because of roadworks."
+     }
+    ]
+   },
+   {
+    "id": "emergencies",
+    "titel": "Emergencies",
+    "doel": "You can call for help and give the essential information.",
+    "werkwoord": "venir",
+    "artikel": {
+     "href": "/sos/emergency-numbers/",
+     "titel": "Emergency numbers"
+    },
+    "uitleg": "In an emergency, call **112** (works everywhere in Europe), **15** for a medical emergency (SAMU), **17** for the police and **18** for the fire brigade (**les pompiers**). In the countryside the pompiers also come for accidents and medical problems.\n\nThe operator will ask: *Qu'est-ce qui se passe ?* (What's happening?) and *Quelle est votre adresse ?* Practise saying your address out loud now, including the name of your commune, before you ever need it.\n\nStay calm, speak slowly, and don't hang up first: *Ne raccrochez pas.*",
+    "tip": "In French, \"Help!\" is **Au secours !** Don't shout *Aidez !*: it doesn't work. And **les pompiers** do much more than fires: they're often the first to arrive for any emergency in rural France.",
+    "woorden": [
+     {
+      "fr": "urgence",
+      "en": "emergency",
+      "g": "f"
+     },
+     {
+      "fr": "secours",
+      "en": "help, rescue",
+      "g": "m"
+     },
+     {
+      "fr": "pompiers",
+      "en": "fire brigade",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "ambulance",
+      "en": "ambulance",
+      "g": "f"
+     },
+     {
+      "fr": "blessé",
+      "en": "injured person",
+      "g": "m"
+     },
+     {
+      "fr": "accident",
+      "en": "accident",
+      "g": "m"
+     },
+     {
+      "fr": "feu",
+      "en": "fire",
+      "g": "m"
+     },
+     {
+      "fr": "malaise",
+      "en": "fainting, collapse",
+      "g": "m"
+     },
+     {
+      "fr": "adresse",
+      "en": "address",
+      "g": "f"
+     },
+     {
+      "fr": "défibrillateur",
+      "en": "defibrillator",
+      "g": "m"
+     },
+     {
+      "fr": "gendarmerie",
+      "en": "police (rural)",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Au secours !",
+      "en": "Help!"
+     },
+     {
+      "fr": "Appelez les pompiers !",
+      "en": "Call the fire brigade!"
+     },
+     {
+      "fr": "Il y a eu un accident.",
+      "en": "There's been an accident."
+     },
+     {
+      "fr": "Quelqu'un a fait un malaise.",
+      "en": "Someone has collapsed."
+     },
+     {
+      "fr": "Mon adresse est 12 rue de l'Église, à Cardet.",
+      "en": "My address is 12 rue de l'Église, in Cardet."
+     },
+     {
+      "fr": "Venez vite, s'il vous plaît !",
+      "en": "Come quickly, please!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "village-life",
+  "nr": 5,
+  "titel": "Village life",
+  "niveau": "A2–B1",
+  "intro": "Neighbours, cafés, the weather, school and local festivals: the French that makes you feel at home.",
+  "lessen": [
+   {
+    "id": "neighbours",
+    "titel": "Getting to know the neighbours",
+    "doel": "You can introduce yourself to the neighbours and keep a conversation going.",
+    "werkwoord": "connaître",
+    "artikel": {
+     "href": "/daily-life/french-etiquette/",
+     "titel": "French etiquette"
+    },
+    "uitleg": "In a French village, people notice the new arrivals. Take the first step: ring the bell, introduce yourselves, and maybe invite the neighbours for **l'apéro**, a drink before dinner, usually around seven.\n\nSmall talk is mostly about the weather, the garden and local news. Ask questions and people open up: *Vous habitez ici depuis longtemps ?* (Have you lived here long?)\n\n**Connaître** means to know a person or a place; **savoir** means to know a fact. *Je connais Paul* but *je sais où il habite*.",
+    "tip": "The **bise** (kiss on the cheek) is how many people greet friends in the south: usually two, sometimes three. Let the other person lead, start on your right... or simply offer a handshake the first time.",
+    "woorden": [
+     {
+      "fr": "voisin",
+      "en": "neighbour",
+      "g": "m"
+     },
+     {
+      "fr": "apéro",
+      "en": "pre-dinner drinks",
+      "g": "m"
+     },
+     {
+      "fr": "bise",
+      "en": "kiss on the cheek",
+      "g": "f"
+     },
+     {
+      "fr": "invitation",
+      "en": "invitation",
+      "g": "f"
+     },
+     {
+      "fr": "jardin",
+      "en": "garden",
+      "g": "m"
+     },
+     {
+      "fr": "chien",
+      "en": "dog",
+      "g": "m"
+     },
+     {
+      "fr": "bruit",
+      "en": "noise",
+      "g": "m"
+     },
+     {
+      "fr": "haie",
+      "en": "hedge",
+      "g": "f"
+     },
+     {
+      "fr": "service",
+      "en": "favour",
+      "g": "m"
+     },
+     {
+      "fr": "gentil",
+      "en": "kind"
+     },
+     {
+      "fr": "sympa",
+      "en": "nice, friendly"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Bonjour, nous sommes vos nouveaux voisins.",
+      "en": "Hello, we're your new neighbours."
+     },
+     {
+      "fr": "Vous voulez passer prendre l'apéro ?",
+      "en": "Would you like to come round for drinks?"
+     },
+     {
+      "fr": "Vous connaissez un bon plombier ?",
+      "en": "Do you know a good plumber?"
+     },
+     {
+      "fr": "Vous habitez ici depuis longtemps ?",
+      "en": "Have you lived here long?"
+     },
+     {
+      "fr": "Merci, c'est très gentil.",
+      "en": "Thank you, that's very kind."
+     },
+     {
+      "fr": "On peut se faire la bise ?",
+      "en": "Shall we greet with a kiss?"
+     }
+    ]
+   },
+   {
+    "id": "cafe-and-restaurant",
+    "titel": "At the café and restaurant",
+    "doel": "You can order, ask for the bill and understand the menu.",
+    "werkwoord": "boire",
+    "artikel": {
+     "href": "/daily-life/cost-of-living/",
+     "titel": "What life in France costs"
+    },
+    "uitleg": "At lunchtime many restaurants offer a **formule** or **menu du jour**: two or three courses at a set price. The **entrée** is the starter (not the main course, as in the US!), the **plat** the main course, and **le dessert** needs no translation.\n\n**Un café** is an espresso. Want milk? Ask for **un crème** or **un café au lait**. **Un demi** is a small draught beer (25 cl). Tap water is free: *une carafe d'eau*.\n\nTo get the bill, catch the waiter's eye and say **L'addition, s'il vous plaît.** Service is included; a small tip is welcome but not expected.",
+    "tip": "**Entrée** = starter in France, but main course in the US. And if you say *je suis plein* to mean \"I'm full\", you've just said something rude (or that you're pregnant, for an animal). Say **j'ai bien mangé** instead.",
+    "woorden": [
+     {
+      "fr": "addition",
+      "en": "bill, check",
+      "g": "f"
+     },
+     {
+      "fr": "menu",
+      "en": "set menu",
+      "g": "m"
+     },
+     {
+      "fr": "entrée",
+      "en": "starter",
+      "g": "f"
+     },
+     {
+      "fr": "plat",
+      "en": "main course",
+      "g": "m"
+     },
+     {
+      "fr": "dessert",
+      "en": "dessert",
+      "g": "m"
+     },
+     {
+      "fr": "carafe d'eau",
+      "en": "jug of tap water",
+      "g": "f"
+     },
+     {
+      "fr": "verre",
+      "en": "glass",
+      "g": "m"
+     },
+     {
+      "fr": "café",
+      "en": "espresso, café",
+      "g": "m"
+     },
+     {
+      "fr": "demi",
+      "en": "small draught beer",
+      "g": "m"
+     },
+     {
+      "fr": "serveur",
+      "en": "waiter",
+      "g": "m"
+     },
+     {
+      "fr": "pourboire",
+      "en": "tip",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Une table pour deux, s'il vous plaît.",
+      "en": "A table for two, please."
+     },
+     {
+      "fr": "Qu'est-ce que vous nous conseillez ?",
+      "en": "What do you recommend?"
+     },
+     {
+      "fr": "Je prends le menu du jour.",
+      "en": "I'll have the set menu."
+     },
+     {
+      "fr": "On boit un verre de rosé ?",
+      "en": "Shall we have a glass of rosé?"
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "en": "The bill, please."
+     },
+     {
+      "fr": "J'ai très bien mangé, merci !",
+      "en": "That was lovely, thank you!"
+     }
+    ]
+   },
+   {
+    "id": "weather",
+    "titel": "Weather and seasons",
+    "doel": "You can talk about the weather, the favourite subject of every village.",
+    "werkwoord": "croire",
+    "artikel": {
+     "href": "/home/home-insurance/",
+     "titel": "Home insurance"
+    },
+    "uitleg": "For the weather French uses **il fait**: *il fait beau* (it's nice), *il fait chaud* (it's hot), *il fait froid* (it's cold). For rain and wind it's different: **il pleut** (it's raining), **il y a du vent** (it's windy).\n\nIn the south you'll hear about **le mistral** (the cold north wind down the Rhône valley), **la canicule** (heatwave) and **les épisodes cévenols**: autumn storms with heavy rain and flash floods. When **Météo-France** puts out an **alerte orange** or **rouge**, take it seriously.\n\n**Croire** (to believe, to think) is handy for forecasts: *je crois qu'il va pleuvoir* (I think it's going to rain).",
+    "tip": "\"It's hot\" is **il fait chaud**, never *il est chaud* (that's about a person, and not in a polite way). And *j'ai chaud* means \"I'm hot\", while *je suis chaud(e)* means something very different!",
+    "woorden": [
+     {
+      "fr": "météo",
+      "en": "weather forecast",
+      "g": "f"
+     },
+     {
+      "fr": "soleil",
+      "en": "sun",
+      "g": "m"
+     },
+     {
+      "fr": "pluie",
+      "en": "rain",
+      "g": "f"
+     },
+     {
+      "fr": "orage",
+      "en": "thunderstorm",
+      "g": "m"
+     },
+     {
+      "fr": "vent",
+      "en": "wind",
+      "g": "m"
+     },
+     {
+      "fr": "chaleur",
+      "en": "heat",
+      "g": "f"
+     },
+     {
+      "fr": "canicule",
+      "en": "heatwave",
+      "g": "f"
+     },
+     {
+      "fr": "neige",
+      "en": "snow",
+      "g": "f"
+     },
+     {
+      "fr": "saison",
+      "en": "season",
+      "g": "f"
+     },
+     {
+      "fr": "été",
+      "en": "summer",
+      "g": "m"
+     },
+     {
+      "fr": "hiver",
+      "en": "winter",
+      "g": "m"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "Il fait beau aujourd'hui !",
+      "en": "It's lovely today!"
+     },
+     {
+      "fr": "Il fait très chaud cet été.",
+      "en": "It's very hot this summer."
+     },
+     {
+      "fr": "Je crois qu'il va pleuvoir.",
+      "en": "I think it's going to rain."
+     },
+     {
+      "fr": "Il y a du mistral, attention.",
+      "en": "The mistral is blowing, be careful."
+     },
+     {
+      "fr": "Il y a une alerte orange pour les orages.",
+      "en": "There's an orange warning for storms."
+     },
+     {
+      "fr": "On a besoin de pluie pour le jardin.",
+      "en": "The garden needs rain."
+     }
+    ]
+   },
+   {
+    "id": "school-and-children",
+    "titel": "School and children",
+    "doel": "You can talk to the school, the teacher and other parents.",
+    "werkwoord": "finir",
+    "artikel": {
+     "href": "/kids-school/enrolling-your-child/",
+     "titel": "Enrolling your child at school"
+    },
+    "uitleg": "French schooling has three stages: **l'école maternelle** (3 to 6), **l'école élémentaire** (6 to 11), then **le collège** (11 to 15) and **le lycée** (15 to 18). The primary teacher is **le maître** or **la maîtresse**; at collège and lycée it's **le professeur**.\n\nLunch at school is **la cantine**; care before and after school is **la garderie** or **le périscolaire**. On Wednesdays many primary schools are closed, and children go to the **centre de loisirs**.\n\nMessages from school often come through an app or a little notebook, **le cahier de liaison**. Sign it when asked!",
+    "tip": "**Le collège** is secondary school for 11 to 15-year-olds, not a college or university. And **les notes** at school are marks (grades), out of 20: 10/20 is a pass, 14/20 is good.",
+    "woorden": [
+     {
+      "fr": "école",
+      "en": "school",
+      "g": "f"
+     },
+     {
+      "fr": "maîtresse",
+      "en": "primary teacher (woman)",
+      "g": "f"
+     },
+     {
+      "fr": "élève",
+      "en": "pupil",
+      "g": "m"
+     },
+     {
+      "fr": "classe",
+      "en": "class",
+      "g": "f"
+     },
+     {
+      "fr": "cantine",
+      "en": "school canteen",
+      "g": "f"
+     },
+     {
+      "fr": "garderie",
+      "en": "before/after-school care",
+      "g": "f"
+     },
+     {
+      "fr": "devoirs",
+      "en": "homework",
+      "g": "m",
+      "pl": true
+     },
+     {
+      "fr": "cartable",
+      "en": "school bag",
+      "g": "m"
+     },
+     {
+      "fr": "récréation",
+      "en": "break, recess",
+      "g": "f"
+     },
+     {
+      "fr": "cahier de liaison",
+      "en": "home-school notebook",
+      "g": "m"
+     },
+     {
+      "fr": "rentrée",
+      "en": "start of the school year",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "L'école finit à quelle heure ?",
+      "en": "What time does school finish?"
+     },
+     {
+      "fr": "Mon fils ne parle pas encore français.",
+      "en": "My son doesn't speak French yet."
+     },
+     {
+      "fr": "Je voudrais inscrire ma fille à la cantine.",
+      "en": "I'd like to sign my daughter up for school lunches."
+     },
+     {
+      "fr": "Il y a une garderie le matin ?",
+      "en": "Is there care before school?"
+     },
+     {
+      "fr": "Est-ce que je peux rencontrer la maîtresse ?",
+      "en": "Could I meet the teacher?"
+     },
+     {
+      "fr": "Les enfants ont beaucoup de devoirs ?",
+      "en": "Do the children get a lot of homework?"
+     }
+    ]
+   },
+   {
+    "id": "festivals-and-clubs",
+    "titel": "Festivals, markets and clubs",
+    "doel": "You can join in local life: festivals, clubs and the village market.",
+    "werkwoord": "sortir",
+    "artikel": {
+     "href": "/daily-life/french-etiquette/",
+     "titel": "French etiquette"
+    },
+    "uitleg": "Summer in a southern village means **la fête votive** or **fête du village**: music, a **bal** (dance), boules competitions and a big shared meal. The **comité des fêtes** organises it, and they're always glad of a helping hand.\n\nJoining an **association** (club) is the best way to meet people and practise French: walking, choir, boules, yoga, local history. At the **forum des associations** in September you can sign up for everything.\n\nOther favourites: **le vide-grenier** (car-boot sale), **le loto** (bingo night, nothing to do with the lottery) and the Christmas **marché de Noël**.",
+    "tip": "**Sortir** means to go out, but *sortir avec quelqu'un* means to date someone. *On sort ce soir ?* to a friend is fine; *tu veux sortir avec moi ?* is asking them out!",
+    "woorden": [
+     {
+      "fr": "fête du village",
+      "en": "village festival",
+      "g": "f"
+     },
+     {
+      "fr": "bal",
+      "en": "dance",
+      "g": "m"
+     },
+     {
+      "fr": "association",
+      "en": "club, association",
+      "g": "f"
+     },
+     {
+      "fr": "bénévole",
+      "en": "volunteer",
+      "g": "m"
+     },
+     {
+      "fr": "boules",
+      "en": "boules, pétanque",
+      "g": "f",
+      "pl": true
+     },
+     {
+      "fr": "vide-grenier",
+      "en": "car-boot sale",
+      "g": "m"
+     },
+     {
+      "fr": "loto",
+      "en": "bingo night",
+      "g": "m"
+     },
+     {
+      "fr": "repas",
+      "en": "meal",
+      "g": "m"
+     },
+     {
+      "fr": "marché de Noël",
+      "en": "Christmas market",
+      "g": "m"
+     },
+     {
+      "fr": "comité des fêtes",
+      "en": "festival committee",
+      "g": "m"
+     },
+     {
+      "fr": "inscription",
+      "en": "registration, sign-up",
+      "g": "f"
+     }
+    ],
+    "zinnen": [
+     {
+      "fr": "C'est quand, la fête du village ?",
+      "en": "When's the village festival?"
+     },
+     {
+      "fr": "Je voudrais m'inscrire à l'association.",
+      "en": "I'd like to join the club."
+     },
+     {
+      "fr": "Vous avez besoin d'aide pour le repas ?",
+      "en": "Do you need a hand with the meal?"
+     },
+     {
+      "fr": "Je peux jouer aux boules avec vous ?",
+      "en": "Can I join in the game of boules?"
+     },
+     {
+      "fr": "On sort ce soir ?",
+      "en": "Shall we go out tonight?"
+     },
+     {
+      "fr": "Merci pour l'invitation, c'était très sympa !",
+      "en": "Thanks for the invitation, it was great!"
+     }
+    ]
+   }
+  ]
+ }
+]

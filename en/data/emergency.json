@@ -1,0 +1,8 @@
+[
+ {"number": "112", "what": "European emergency number, works everywhere, even without a SIM card"},
+ {"number": "15", "what": "SAMU: medical emergencies"},
+ {"number": "17", "what": "Police or gendarmerie"},
+ {"number": "18", "what": "Fire brigade (pompiers): fire, accident, someone in danger"},
+ {"number": "114", "what": "Emergency by text, app or video, for deaf and hard-of-hearing people"},
+ {"number": "196", "what": "Rescue at sea, from the coast"}
+]

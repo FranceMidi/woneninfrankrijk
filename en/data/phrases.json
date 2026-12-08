@@ -1,0 +1,1104 @@
+[
+ {
+  "id": "basics",
+  "title": "The basics",
+  "phrases": [
+   {
+    "fr": "Bonjour, excusez-moi de vous déranger.",
+    "en": "Hello, sorry to bother you."
+   },
+   {
+    "fr": "Pourriez-vous parler plus lentement, s'il vous plaît ?",
+    "en": "Could you speak more slowly, please?"
+   },
+   {
+    "fr": "Je ne suis pas sûr d'avoir bien compris.",
+    "en": "I'm not sure I understood correctly."
+   },
+   {
+    "fr": "Vous pouvez me l'écrire ?",
+    "en": "Could you write it down for me?"
+   },
+   {
+    "fr": "Comment ça s'écrit ?",
+    "en": "How do you spell that?"
+   },
+   {
+    "fr": "Je suis anglais(e) / américain(e), je parle encore mal français.",
+    "en": "I'm English / American, my French isn't good yet."
+   },
+   {
+    "fr": "Merci beaucoup, bonne journée !",
+    "en": "Thank you very much, have a nice day!"
+   },
+   {
+    "fr": "Excusez-moi, je ne parle pas bien français.",
+    "en": "Sorry, I don't speak French well."
+   },
+   {
+    "fr": "Est-ce que quelqu'un parle anglais ?",
+    "en": "Does anyone here speak English?"
+   },
+   {
+    "fr": "Qu'est-ce que ça veut dire ?",
+    "en": "What does that mean?"
+   },
+   {
+    "fr": "Comment dit-on « … » en français ?",
+    "en": "How do you say \"…\" in French?"
+   },
+   {
+    "fr": "Je n'ai pas compris, vous pouvez répéter ?",
+    "en": "I didn't understand, could you repeat that?"
+   },
+   {
+    "fr": "Pas de problème.",
+    "en": "No problem."
+   },
+   {
+    "fr": "Je suis désolé(e).",
+    "en": "I'm sorry."
+   },
+   {
+    "fr": "Avec plaisir !",
+    "en": "With pleasure! / You're welcome!"
+   },
+   {
+    "fr": "Bon appétit !",
+    "en": "Enjoy your meal!"
+   },
+   {
+    "fr": "Bonne soirée, à demain !",
+    "en": "Have a nice evening, see you tomorrow!"
+   }
+  ]
+ },
+ {
+  "id": "prefecture",
+  "title": "Visa, préfecture and residence card",
+  "phrases": [
+   {
+    "fr": "J'ai un visa long séjour valant titre de séjour.",
+    "en": "I have a long-stay visa that counts as a residence permit."
+   },
+   {
+    "fr": "Je voudrais renouveler mon titre de séjour.",
+    "en": "I'd like to renew my residence permit."
+   },
+   {
+    "fr": "Je suis britannique, je réside en France depuis avant 2021.",
+    "en": "I'm British, I've lived in France since before 2021."
+   },
+   {
+    "fr": "Ma carte de séjour expire dans deux mois.",
+    "en": "My residence card expires in two months."
+   },
+   {
+    "fr": "J'ai déposé ma demande, j'attends le récépissé.",
+    "en": "I've submitted my application, I'm waiting for the receipt."
+   },
+   {
+    "fr": "Voici mon numéro étranger.",
+    "en": "Here is my foreign national number."
+   },
+   {
+    "fr": "Quels justificatifs faut-il fournir ?",
+    "en": "Which supporting documents do I need to provide?"
+   },
+   {
+    "fr": "Je n'arrive pas à prendre rendez-vous en ligne.",
+    "en": "I can't manage to book an appointment online."
+   },
+   {
+    "fr": "Est-ce que la carte est prête ?",
+    "en": "Is the card ready?"
+   },
+   {
+    "fr": "Il me faut une traduction certifiée ?",
+    "en": "Do I need a certified translation?"
+   }
+  ]
+ },
+ {
+  "id": "doctor",
+  "title": "At the doctor's",
+  "phrases": [
+   {
+    "fr": "Je voudrais prendre rendez-vous, s'il vous plaît.",
+    "en": "I'd like to make an appointment, please."
+   },
+   {
+    "fr": "Est-ce que le docteur prend de nouveaux patients ?",
+    "en": "Is the doctor taking new patients?"
+   },
+   {
+    "fr": "Voulez-vous être mon médecin traitant ?",
+    "en": "Would you be my registered GP (médecin traitant)?"
+   },
+   {
+    "fr": "J'ai mal à la tête depuis trois jours.",
+    "en": "I've had a headache for three days."
+   },
+   {
+    "fr": "J'ai de la fièvre et je tousse.",
+    "en": "I have a temperature and a cough."
+   },
+   {
+    "fr": "Je suis allergique à la pénicilline.",
+    "en": "I'm allergic to penicillin."
+   },
+   {
+    "fr": "Je prends ce médicament tous les jours.",
+    "en": "I take this medicine every day."
+   },
+   {
+    "fr": "Est-ce que c'est urgent ?",
+    "en": "Is it urgent?"
+   },
+   {
+    "fr": "J'ai mal au ventre depuis ce matin.",
+    "en": "I've had stomach ache since this morning."
+   },
+   {
+    "fr": "J'ai du mal à respirer.",
+    "en": "I'm having trouble breathing."
+   },
+   {
+    "fr": "Je me suis coupé(e) / brûlé(e).",
+    "en": "I've cut / burnt myself."
+   },
+   {
+    "fr": "Je suis enceinte.",
+    "en": "I'm pregnant."
+   },
+   {
+    "fr": "Je suis diabétique.",
+    "en": "I'm diabetic."
+   },
+   {
+    "fr": "Pouvez-vous me faire une ordonnance ?",
+    "en": "Could you write me a prescription?"
+   },
+   {
+    "fr": "Est-ce que je dois revenir ?",
+    "en": "Do I need to come back?"
+   },
+   {
+    "fr": "J'ai besoin d'un certificat médical pour le sport.",
+    "en": "I need a medical certificate for sport."
+   },
+   {
+    "fr": "Pouvez-vous me prescrire une prise de sang ?",
+    "en": "Could you prescribe a blood test?"
+   },
+   {
+    "fr": "Je n'ai pas encore de carte Vitale, voici mon attestation de droits.",
+    "en": "I don't have a carte Vitale yet, here's my certificate of entitlement."
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "title": "At the pharmacy",
+  "phrases": [
+   {
+    "fr": "J'ai une ordonnance.",
+    "en": "I have a prescription."
+   },
+   {
+    "fr": "Avez-vous quelque chose contre le mal de gorge ?",
+    "en": "Do you have something for a sore throat?"
+   },
+   {
+    "fr": "Voici ma carte Vitale.",
+    "en": "Here's my carte Vitale."
+   },
+   {
+    "fr": "Combien de fois par jour faut-il le prendre ?",
+    "en": "How many times a day should I take it?"
+   },
+   {
+    "fr": "Quelle est la pharmacie de garde ce soir ?",
+    "en": "Which pharmacy is on duty tonight?"
+   },
+   {
+    "fr": "Est-ce que ce médicament existe en générique ?",
+    "en": "Is this medicine available as a generic?"
+   },
+   {
+    "fr": "Est-ce qu'il y a des effets secondaires ?",
+    "en": "Are there any side effects?"
+   },
+   {
+    "fr": "C'est pour un enfant de cinq ans.",
+    "en": "It's for a five-year-old child."
+   },
+   {
+    "fr": "Pouvez-vous vérifier ces champignons ?",
+    "en": "Could you check these mushrooms?"
+   },
+   {
+    "fr": "Je voudrais quelque chose contre les piqûres de moustique.",
+    "en": "I'd like something for mosquito bites."
+   }
+  ]
+ },
+ {
+  "id": "mairie",
+  "title": "At the mairie and other counters",
+  "phrases": [
+   {
+    "fr": "Je viens d'emménager dans la commune.",
+    "en": "I've just moved to the area."
+   },
+   {
+    "fr": "Quels documents dois-je apporter ?",
+    "en": "Which documents should I bring?"
+   },
+   {
+    "fr": "Je voudrais inscrire mon enfant à l'école.",
+    "en": "I'd like to enrol my child at school."
+   },
+   {
+    "fr": "Où dois-je envoyer ce formulaire ?",
+    "en": "Where should I send this form?"
+   },
+   {
+    "fr": "J'ai reçu ce courrier, pouvez-vous m'expliquer ?",
+    "en": "I've received this letter, could you explain it to me?"
+   },
+   {
+    "fr": "Quel est le délai ?",
+    "en": "What's the deadline?"
+   },
+   {
+    "fr": "Est-ce que je peux faire la démarche en ligne ?",
+    "en": "Can I do this online?"
+   },
+   {
+    "fr": "Pouvez-vous tamponner ce document, s'il vous plaît ?",
+    "en": "Could you stamp this document, please?"
+   },
+   {
+    "fr": "Je voudrais consulter le plan local d'urbanisme.",
+    "en": "I'd like to look at the local planning map."
+   },
+   {
+    "fr": "Est-ce que j'ai besoin d'une déclaration préalable pour un abri de jardin ?",
+    "en": "Do I need to file a prior declaration for a garden shed?"
+   },
+   {
+    "fr": "Quels sont les jours de ramassage des poubelles ?",
+    "en": "Which days are the bins collected?"
+   },
+   {
+    "fr": "Où se trouve la déchetterie la plus proche ?",
+    "en": "Where's the nearest recycling centre?"
+   },
+   {
+    "fr": "Il me manque un document, est-ce que je peux l'envoyer par e-mail ?",
+    "en": "I'm missing a document, can I send it by email?"
+   }
+  ]
+ },
+ {
+  "id": "house-buying",
+  "title": "Buying a house",
+  "phrases": [
+   {
+    "fr": "Nous cherchons une maison avec trois chambres et un jardin.",
+    "en": "We're looking for a house with three bedrooms and a garden."
+   },
+   {
+    "fr": "Est-ce que la maison est raccordée au tout-à-l'égout ?",
+    "en": "Is the house connected to mains drainage?"
+   },
+   {
+    "fr": "Le rapport SPANC est-il conforme ?",
+    "en": "Is the septic tank (SPANC) report compliant?"
+   },
+   {
+    "fr": "À combien s'élève la taxe foncière ?",
+    "en": "How much is the property tax?"
+   },
+   {
+    "fr": "Les frais de notaire sont compris dans le prix ?",
+    "en": "Are the notaire's fees included in the price?"
+   },
+   {
+    "fr": "Nous voudrions faire une offre.",
+    "en": "We'd like to make an offer."
+   },
+   {
+    "fr": "Quand peut-on signer le compromis de vente ?",
+    "en": "When can we sign the preliminary contract?"
+   },
+   {
+    "fr": "Pouvez-vous nous envoyer les diagnostics ?",
+    "en": "Could you send us the survey reports?"
+   },
+   {
+    "fr": "Est-ce qu'il y a une servitude sur le terrain ?",
+    "en": "Is there an easement on the land?"
+   }
+  ]
+ },
+ {
+  "id": "shop",
+  "title": "Bakery, market and shops",
+  "phrases": [
+   {
+    "fr": "Une baguette bien cuite, s'il vous plaît.",
+    "en": "A well-baked baguette, please."
+   },
+   {
+    "fr": "Je voudrais un kilo de tomates.",
+    "en": "I'd like a kilo of tomatoes."
+   },
+   {
+    "fr": "C'est combien ?",
+    "en": "How much is it?"
+   },
+   {
+    "fr": "Je peux payer par carte ?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "fr": "Vous l'avez dans une autre taille ?",
+    "en": "Do you have it in another size?"
+   },
+   {
+    "fr": "C'est pour offrir, vous pouvez faire un paquet cadeau ?",
+    "en": "It's a present, could you gift-wrap it?"
+   },
+   {
+    "fr": "Je regarde seulement, merci.",
+    "en": "I'm just looking, thanks."
+   },
+   {
+    "fr": "Vous avez des sacs ?",
+    "en": "Do you have bags?"
+   },
+   {
+    "fr": "Est-ce que c'est de la région ?",
+    "en": "Is this local?"
+   },
+   {
+    "fr": "Je peux goûter ?",
+    "en": "Can I taste?"
+   },
+   {
+    "fr": "Mettez-m'en un peu plus, s'il vous plaît.",
+    "en": "A little more, please."
+   },
+   {
+    "fr": "Ce sera tout, merci.",
+    "en": "That's all, thank you."
+   },
+   {
+    "fr": "Vous pouvez me le mettre de côté ?",
+    "en": "Could you put it aside for me?"
+   },
+   {
+    "fr": "Je voudrais échanger cet article.",
+    "en": "I'd like to exchange this item."
+   }
+  ]
+ },
+ {
+  "id": "garage",
+  "title": "Garage and car",
+  "phrases": [
+   {
+    "fr": "Ma voiture ne démarre plus.",
+    "en": "My car won't start."
+   },
+   {
+    "fr": "Il y a un bruit bizarre quand je freine.",
+    "en": "There's a strange noise when I brake."
+   },
+   {
+    "fr": "Pouvez-vous me faire un devis ?",
+    "en": "Could you give me a quote?"
+   },
+   {
+    "fr": "Quand est-ce que la voiture sera prête ?",
+    "en": "When will the car be ready?"
+   },
+   {
+    "fr": "Je dois passer le contrôle technique.",
+    "en": "I need to take the car for its contrôle technique (MOT)."
+   },
+   {
+    "fr": "Le plein, s'il vous plaît.",
+    "en": "Fill it up, please."
+   },
+   {
+    "fr": "J'ai crevé.",
+    "en": "I've got a flat tyre."
+   },
+   {
+    "fr": "Le voyant moteur s'est allumé.",
+    "en": "The engine warning light has come on."
+   },
+   {
+    "fr": "Pouvez-vous faire la vidange ?",
+    "en": "Could you do an oil change?"
+   },
+   {
+    "fr": "Est-ce que la pièce est en stock ?",
+    "en": "Is the part in stock?"
+   },
+   {
+    "fr": "Il faut régler les phares pour la conduite à droite.",
+    "en": "The headlights need adjusting for driving on the right."
+   },
+   {
+    "fr": "Je voudrais louer une voiture pour une semaine.",
+    "en": "I'd like to hire a car for a week."
+   },
+   {
+    "fr": "Où est la borne de recharge la plus proche ?",
+    "en": "Where's the nearest charging point?"
+   },
+   {
+    "fr": "Nous allons remplir un constat amiable.",
+    "en": "We're going to fill in an accident report form."
+   }
+  ]
+ },
+ {
+  "id": "home",
+  "title": "House and tradesmen",
+  "phrases": [
+   {
+    "fr": "Il y a une fuite d'eau dans la salle de bains.",
+    "en": "There's a water leak in the bathroom."
+   },
+   {
+    "fr": "Le chauffage ne marche plus.",
+    "en": "The heating has stopped working."
+   },
+   {
+    "fr": "Quand pouvez-vous passer ?",
+    "en": "When can you come round?"
+   },
+   {
+    "fr": "Les travaux vont durer combien de temps ?",
+    "en": "How long will the work take?"
+   },
+   {
+    "fr": "Le devis comprend la TVA ?",
+    "en": "Does the quote include VAT?"
+   },
+   {
+    "fr": "Il y a une coupure de courant dans le quartier ?",
+    "en": "Is there a power cut in the area?"
+   },
+   {
+    "fr": "Le compteur a disjoncté.",
+    "en": "The circuit breaker has tripped."
+   },
+   {
+    "fr": "Il n'y a plus d'eau chaude.",
+    "en": "There's no hot water."
+   },
+   {
+    "fr": "La fosse septique déborde.",
+    "en": "The septic tank is overflowing."
+   },
+   {
+    "fr": "Pouvez-vous venir ramoner la cheminée ?",
+    "en": "Could you come and sweep the chimney?"
+   },
+   {
+    "fr": "Avez-vous une assurance décennale ?",
+    "en": "Do you have ten-year building insurance (décennale)?"
+   },
+   {
+    "fr": "Il y a des fissures dans le mur.",
+    "en": "There are cracks in the wall."
+   },
+   {
+    "fr": "Combien de stères de bois faut-il pour l'hiver ?",
+    "en": "How many cubic metres of firewood do I need for the winter?"
+   },
+   {
+    "fr": "Le volet est bloqué.",
+    "en": "The shutter is stuck."
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "title": "On the phone",
+  "phrases": [
+   {
+    "fr": "Allô, bonjour, je vous appelle au sujet de…",
+    "en": "Hello, I'm calling about…"
+   },
+   {
+    "fr": "Je voudrais parler à Madame Martin, s'il vous plaît.",
+    "en": "I'd like to speak to Mrs Martin, please."
+   },
+   {
+    "fr": "Pouvez-vous répéter le numéro ?",
+    "en": "Could you repeat the number?"
+   },
+   {
+    "fr": "Je vous rappelle plus tard.",
+    "en": "I'll call you back later."
+   },
+   {
+    "fr": "Pouvez-vous m'envoyer la confirmation par e-mail ?",
+    "en": "Could you email me the confirmation?"
+   },
+   {
+    "fr": "C'est de la part de qui ?",
+    "en": "Who's calling, please?"
+   },
+   {
+    "fr": "Ne quittez pas.",
+    "en": "Please hold."
+   },
+   {
+    "fr": "La ligne est mauvaise, je vous entends mal.",
+    "en": "It's a bad line, I can't hear you well."
+   },
+   {
+    "fr": "Pouvez-vous épeler votre nom ?",
+    "en": "Could you spell your name?"
+   },
+   {
+    "fr": "Je vous laisse mon numéro : zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.",
+    "en": "Here's my number: 06 12 34 56 78."
+   },
+   {
+    "fr": "Je voudrais prendre rendez-vous pour la semaine prochaine.",
+    "en": "I'd like to make an appointment for next week."
+   },
+   {
+    "fr": "Je dois annuler mon rendez-vous.",
+    "en": "I need to cancel my appointment."
+   }
+  ]
+ },
+ {
+  "id": "neighbours",
+  "title": "Neighbours and social life",
+  "phrases": [
+   {
+    "fr": "Bonjour, nous sommes vos nouveaux voisins.",
+    "en": "Hello, we're your new neighbours."
+   },
+   {
+    "fr": "Vous voulez passer prendre l'apéro ?",
+    "en": "Would you like to come round for drinks?"
+   },
+   {
+    "fr": "On se tutoie ?",
+    "en": "Shall we say tu to each other?"
+   },
+   {
+    "fr": "Vous connaissez un bon plombier ?",
+    "en": "Do you know a good plumber?"
+   },
+   {
+    "fr": "Ça vous dérange si on fait un barbecue samedi ?",
+    "en": "Do you mind if we have a barbecue on Saturday?"
+   },
+   {
+    "fr": "Votre chien aboie beaucoup la nuit.",
+    "en": "Your dog barks a lot at night."
+   },
+   {
+    "fr": "Les branches de votre arbre dépassent chez nous.",
+    "en": "Your tree's branches are hanging over our side."
+   },
+   {
+    "fr": "On part en vacances, vous pouvez arroser nos plantes ?",
+    "en": "We're going on holiday, could you water our plants?"
+   },
+   {
+    "fr": "Merci pour votre aide, c'est très gentil.",
+    "en": "Thank you for your help, that's very kind."
+   },
+   {
+    "fr": "Vous habitez ici depuis longtemps ?",
+    "en": "Have you lived here long?"
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "Bank and insurance",
+  "phrases": [
+   {
+    "fr": "Je voudrais ouvrir un compte bancaire.",
+    "en": "I'd like to open a bank account."
+   },
+   {
+    "fr": "Pouvez-vous m'imprimer un RIB ?",
+    "en": "Could you print me a RIB (bank details slip)?"
+   },
+   {
+    "fr": "Je suis citoyen(ne) américain(e), voici mon formulaire W-9.",
+    "en": "I'm a US citizen, here's my W-9 form."
+   },
+   {
+    "fr": "Ma carte a été avalée par le distributeur.",
+    "en": "The cash machine has swallowed my card."
+   },
+   {
+    "fr": "Je voudrais faire opposition sur ma carte.",
+    "en": "I'd like to block my card."
+   },
+   {
+    "fr": "Je voudrais résilier mon contrat.",
+    "en": "I'd like to cancel my contract."
+   },
+   {
+    "fr": "Quelle est la franchise ?",
+    "en": "What's the excess (deductible)?"
+   },
+   {
+    "fr": "Je voudrais déclarer un sinistre.",
+    "en": "I'd like to make a claim."
+   },
+   {
+    "fr": "Pouvez-vous m'envoyer une attestation d'assurance ?",
+    "en": "Could you send me a certificate of insurance?"
+   }
+  ]
+ },
+ {
+  "id": "restaurant",
+  "title": "Restaurant and café",
+  "phrases": [
+   {
+    "fr": "Une table pour quatre, s'il vous plaît.",
+    "en": "A table for four, please."
+   },
+   {
+    "fr": "Je voudrais réserver pour samedi soir.",
+    "en": "I'd like to book for Saturday evening."
+   },
+   {
+    "fr": "Qu'est-ce que vous nous conseillez ?",
+    "en": "What do you recommend?"
+   },
+   {
+    "fr": "Je suis végétarien(ne).",
+    "en": "I'm vegetarian."
+   },
+   {
+    "fr": "Une carafe d'eau, s'il vous plaît.",
+    "en": "A jug of tap water, please."
+   },
+   {
+    "fr": "Un café et un demi, s'il vous plaît.",
+    "en": "An espresso and a small beer, please."
+   },
+   {
+    "fr": "On peut payer séparément ?",
+    "en": "Can we pay separately?"
+   },
+   {
+    "fr": "C'était délicieux !",
+    "en": "That was delicious!"
+   }
+  ]
+ },
+ {
+  "id": "school",
+  "title": "School and children",
+  "phrases": [
+   {
+    "fr": "Mon enfant ne parle pas encore français.",
+    "en": "My child doesn't speak French yet."
+   },
+   {
+    "fr": "À quelle heure finit l'école ?",
+    "en": "What time does school finish?"
+   },
+   {
+    "fr": "Je voudrais inscrire mon fils à la cantine.",
+    "en": "I'd like to sign my son up for school lunches."
+   },
+   {
+    "fr": "Il y a une garderie le matin ?",
+    "en": "Is there before-school care in the morning?"
+   },
+   {
+    "fr": "Ma fille est malade, elle ne viendra pas aujourd'hui.",
+    "en": "My daughter is ill, she won't be coming in today."
+   },
+   {
+    "fr": "Est-ce que je peux rencontrer la maîtresse ?",
+    "en": "Could I meet the teacher?"
+   },
+   {
+    "fr": "Est-ce qu'il y a un soutien en français pour les élèves étrangers ?",
+    "en": "Is there French language support for foreign pupils?"
+   },
+   {
+    "fr": "Il y a une section internationale dans ce collège ?",
+    "en": "Does this school have an international section?"
+   }
+  ]
+ },
+ {
+  "id": "gendarmerie",
+  "title": "Gendarmerie and reporting a crime",
+  "phrases": [
+   {
+    "fr": "Je voudrais porter plainte.",
+    "en": "I'd like to report a crime."
+   },
+   {
+    "fr": "On a cambriolé ma maison.",
+    "en": "My house has been burgled."
+   },
+   {
+    "fr": "La porte a été forcée.",
+    "en": "The door was forced."
+   },
+   {
+    "fr": "On m'a volé mon portefeuille.",
+    "en": "My wallet has been stolen."
+   },
+   {
+    "fr": "Je ne sais pas qui a fait ça.",
+    "en": "I don't know who did it."
+   },
+   {
+    "fr": "J'ai besoin d'un récépissé pour mon assurance.",
+    "en": "I need a receipt for my insurance."
+   },
+   {
+    "fr": "Je pars en vacances du 3 au 17 août.",
+    "en": "I'm away on holiday from 3 to 17 August."
+   },
+   {
+    "fr": "Est-ce que vous pouvez surveiller la maison pendant mon absence ?",
+    "en": "Could you keep an eye on the house while I'm away?"
+   },
+   {
+    "fr": "Il y a du bruit chez mes voisins toute la nuit.",
+    "en": "My neighbours are making noise all night."
+   }
+  ]
+ },
+ {
+  "id": "train",
+  "title": "Train and bus",
+  "phrases": [
+   {
+    "fr": "Un aller simple pour Montpellier, s'il vous plaît.",
+    "en": "A single to Montpellier, please."
+   },
+   {
+    "fr": "Un aller-retour pour Nîmes, s'il vous plaît.",
+    "en": "A return to Nîmes, please."
+   },
+   {
+    "fr": "J'ai la carte Avantage Senior.",
+    "en": "I have the Avantage Senior railcard."
+   },
+   {
+    "fr": "Le train part de quel quai ?",
+    "en": "Which platform does the train leave from?"
+   },
+   {
+    "fr": "Le train a combien de retard ?",
+    "en": "How late is the train?"
+   },
+   {
+    "fr": "Où est-ce que je dois changer ?",
+    "en": "Where do I need to change?"
+   },
+   {
+    "fr": "À quelle heure passe le prochain bus ?",
+    "en": "What time is the next bus?"
+   },
+   {
+    "fr": "Est-ce que ce bus va à Alès ?",
+    "en": "Does this bus go to Alès?"
+   },
+   {
+    "fr": "Il y a une grève demain ?",
+    "en": "Is there a strike tomorrow?"
+   }
+  ]
+ },
+ {
+  "id": "optician",
+  "title": "Eye doctor and optician",
+  "phrases": [
+   {
+    "fr": "Je voudrais un rendez-vous chez l'ophtalmologue.",
+    "en": "I'd like an appointment with the eye specialist."
+   },
+   {
+    "fr": "Je vois mal de près.",
+    "en": "I can't see well close up."
+   },
+   {
+    "fr": "Mes lunettes sont cassées.",
+    "en": "My glasses are broken."
+   },
+   {
+    "fr": "Mon ordonnance date de deux ans.",
+    "en": "My prescription is two years old."
+   },
+   {
+    "fr": "Vous avez des lunettes 100 % Santé ?",
+    "en": "Do you have glasses from the 100% Santé range (fully reimbursed)?"
+   },
+   {
+    "fr": "Je peux avoir un devis ?",
+    "en": "Can I have a quote?"
+   },
+   {
+    "fr": "Combien rembourse ma mutuelle ?",
+    "en": "How much does my top-up insurance reimburse?"
+   }
+  ]
+ },
+ {
+  "id": "accident",
+  "title": "Accidents and breakdowns",
+  "phrases": [
+   {
+    "fr": "On a eu un accrochage.",
+    "en": "We've had a minor collision."
+   },
+   {
+    "fr": "Personne n'est blessé.",
+    "en": "Nobody's hurt."
+   },
+   {
+    "fr": "On remplit un constat amiable ?",
+    "en": "Shall we fill in an accident report form?"
+   },
+   {
+    "fr": "Vous pouvez me montrer votre attestation d'assurance ?",
+    "en": "Can I see your insurance certificate?"
+   },
+   {
+    "fr": "Je ne signe pas, je ne suis pas d'accord.",
+    "en": "I'm not signing, I don't agree."
+   },
+   {
+    "fr": "Ma voiture est en panne sur l'autoroute.",
+    "en": "My car has broken down on the motorway."
+   },
+   {
+    "fr": "Il me faut une dépanneuse.",
+    "en": "I need a tow truck."
+   },
+   {
+    "fr": "Où est ma voiture ? Elle a été enlevée ?",
+    "en": "Where's my car? Has it been towed away?"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "title": "Work and pay",
+  "phrases": [
+   {
+    "fr": "C'est un CDI ou un CDD ?",
+    "en": "Is it a permanent or a fixed-term contract?"
+   },
+   {
+    "fr": "Quelle est la période d'essai ?",
+    "en": "How long is the probation period?"
+   },
+   {
+    "fr": "Le salaire est brut ou net ?",
+    "en": "Is that salary gross or net?"
+   },
+   {
+    "fr": "Je n'ai pas reçu ma fiche de paie.",
+    "en": "I haven't received my payslip."
+   },
+   {
+    "fr": "Je suis en arrêt maladie jusqu'à vendredi.",
+    "en": "I'm on sick leave until Friday."
+   },
+   {
+    "fr": "Je vous envoie l'arrêt de travail aujourd'hui.",
+    "en": "I'll send you the sick note today."
+   },
+   {
+    "fr": "Combien de jours de congé j'ai ?",
+    "en": "How many days' leave do I have?"
+   }
+  ]
+ },
+ {
+  "id": "care",
+  "title": "Physio, therapy and home care",
+  "phrases": [
+   {
+    "fr": "J'ai une ordonnance pour dix séances de kiné.",
+    "en": "I have a prescription for ten physio sessions."
+   },
+   {
+    "fr": "Vous avez de la place cette semaine ?",
+    "en": "Do you have any availability this week?"
+   },
+   {
+    "fr": "Vous participez à Mon soutien psy ?",
+    "en": "Are you part of the Mon soutien psy scheme?"
+   },
+   {
+    "fr": "Mon père n'entend plus bien.",
+    "en": "My father's hearing isn't good any more."
+   },
+   {
+    "fr": "Ma mère a besoin d'aide à la maison.",
+    "en": "My mother needs help at home."
+   },
+   {
+    "fr": "Comment demander l'APA ?",
+    "en": "How do you apply for the APA (care allowance)?"
+   },
+   {
+    "fr": "L'aide à domicile peut venir le matin ?",
+    "en": "Can the home help come in the morning?"
+   }
+  ]
+ },
+ {
+  "id": "village",
+  "title": "In the village",
+  "phrases": [
+   {
+    "fr": "Bonjour, nous venons d'emménager au village.",
+    "en": "Hello, we've just moved to the village."
+   },
+   {
+    "fr": "C'est quand, la fête votive ?",
+    "en": "When's the village festival?"
+   },
+   {
+    "fr": "Vous avez besoin d'aide pour le repas ?",
+    "en": "Do you need a hand with the meal?"
+   },
+   {
+    "fr": "Je peux jouer aux boules avec vous ?",
+    "en": "Can I join in the game of boules?"
+   },
+   {
+    "fr": "On peut se tutoyer ?",
+    "en": "Shall we say tu?"
+   },
+   {
+    "fr": "Merci pour l'invitation, c'était très sympa.",
+    "en": "Thanks for the invitation, it was really nice."
+   },
+   {
+    "fr": "Je voudrais m'inscrire à l'association.",
+    "en": "I'd like to join the club."
+   }
+  ]
+ },
+ {
+  "id": "storm",
+  "title": "Storms and floods",
+  "phrases": [
+   {
+    "fr": "La route est inondée.",
+    "en": "The road is flooded."
+   },
+   {
+    "fr": "Il y a de l'eau dans la maison.",
+    "en": "There's water in the house."
+   },
+   {
+    "fr": "Je voudrais déclarer un sinistre.",
+    "en": "I'd like to report damage to my insurer."
+   },
+   {
+    "fr": "Quand passe l'expert ?",
+    "en": "When is the loss adjuster coming?"
+   },
+   {
+    "fr": "La commune a demandé la reconnaissance de catastrophe naturelle ?",
+    "en": "Has the town applied for natural disaster status?"
+   },
+   {
+    "fr": "Nous n'avons plus d'électricité.",
+    "en": "We have no electricity."
+   },
+   {
+    "fr": "Les écoles sont fermées demain.",
+    "en": "Schools are closed tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "emergency",
+  "title": "Emergencies",
+  "phrases": [
+   {
+    "fr": "Au secours !",
+    "en": "Help!"
+   },
+   {
+    "fr": "Appelez une ambulance !",
+    "en": "Call an ambulance!"
+   },
+   {
+    "fr": "Il y a eu un accident.",
+    "en": "There's been an accident."
+   },
+   {
+    "fr": "Il y a un feu près de la maison.",
+    "en": "There's a fire near the house."
+   },
+   {
+    "fr": "Mon adresse est…",
+    "en": "My address is…"
+   },
+   {
+    "fr": "Quelqu'un a fait un malaise.",
+    "en": "Someone has collapsed."
+   },
+   {
+    "fr": "Appelez les pompiers !",
+    "en": "Call the fire brigade!"
+   },
+   {
+    "fr": "Il ne respire plus.",
+    "en": "He's not breathing."
+   },
+   {
+    "fr": "Où est le défibrillateur ?",
+    "en": "Where's the defibrillator?"
+   },
+   {
+    "fr": "On m'a volé mon sac.",
+    "en": "My bag has been stolen."
+   },
+   {
+    "fr": "J'ai perdu mon passeport.",
+    "en": "I've lost my passport."
+   },
+   {
+    "fr": "Je voudrais porter plainte.",
+    "en": "I'd like to report a crime."
+   },
+   {
+    "fr": "Mon enfant a disparu.",
+    "en": "My child is missing."
+   },
+   {
+    "fr": "Je suis perdu(e), pouvez-vous m'aider ?",
+    "en": "I'm lost, can you help me?"
+   }
+  ]
+ }
+]
