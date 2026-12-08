@@ -229,7 +229,9 @@ nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
 .nb-msg { margin: 10px 0 0; font-weight: 600; color: var(--bleu-deep); min-height: 1.2em; }
 .nb-klaar .nb-velden, .nb-klaar .nb-ok { display: none; }
 .login-ok { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; font-size: 14px; color: var(--ink-soft); }
-.login-ok input { margin-top: 3px; }
+.account-box .login-ok { flex: 1 1 100%; gap: 10px; line-height: 1.45; }
+.account-box .login-ok input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; padding: 0; border-radius: 4px; accent-color: var(--rouge); }
+.nav-account { display: inline-flex; align-items: center; gap: 6px; }
 
 /* Rekentool budget */
 .bud-voorbeelden { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
