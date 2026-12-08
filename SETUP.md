@@ -41,7 +41,7 @@ Zonder deze stap werkt de site gewoon; woorden worden dan alleen op het toestel 
    - Site URL: `https://woneninfrankrijk.fr`
    - Redirect URLs: `https://woneninfrankrijk.fr/mijn-lijst/` en `https://woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` (en eventueel `https://*-woneninfrankrijk.koenraad-178.workers.dev/mijn-lijst/` voor previews)
 5. **Authentication → Emails**: pas de teksten aan naar het Nederlands (optioneel). Voor veel aanmeldingen per dag stel je best een eigen SMTP in (bv. via MailerLite of een andere mailprovider).
-6. **Project Settings → API**: kopieer de *Project URL* en de *anon public* key en zet ze in `static/assets/js/config.js`. De anon key mag publiek staan; de tabel is beschermd met Row Level Security.
+6. **Project Settings → API**: kopieer de *Project URL* en de *publishable* key (of de oudere *anon public* key) en zet ze in `static/assets/js/config.js`. De anon key mag publiek staan; de tabel is beschermd met Row Level Security.
 
 ## 5. Nieuwsbrief via MailerLite
 
