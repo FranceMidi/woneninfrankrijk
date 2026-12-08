@@ -1,0 +1,21 @@
+{
+  "gecontroleerd": "2026-12-08",
+  "nood": [
+    { "nummer": "112", "wat": "Europees noodnummer, werkt overal en ook zonder simkaart" },
+    { "nummer": "15", "wat": "SAMU: medische nood" },
+    { "nummer": "17", "wat": "Politie of gendarmerie" },
+    { "nummer": "18", "wat": "Brandweer (pompiers): brand, ongeval, iemand in gevaar" },
+    { "nummer": "114", "wat": "Nood per sms, app of video, voor doven en slechthorenden" },
+    { "nummer": "196", "wat": "Redding op zee, vanaf de kust" }
+  ],
+  "hulp": [
+    { "nummer": "115", "wat": "Samu social: noodopvang voor daklozen, 24/7" },
+    { "nummer": "119", "wat": "Kind in gevaar (Enfance en danger), 24/7" },
+    { "nummer": "116 000", "wat": "Vermist of ontvoerd kind, 24/7" },
+    { "nummer": "3919", "wat": "Geweld tegen vrouwen, luisterlijn 24/7 (geen noodhulp)" },
+    { "nummer": "3114", "wat": "Zelfmoordpreventie, 24/7" },
+    { "nummer": "3133", "wat": "Mishandeling van ouderen of mensen met een handicap" },
+    { "nummer": "3018", "wat": "Pesten en cyberpesten bij kinderen en jongeren" },
+    { "nummer": "0 800 112 112", "wat": "Hiermee bellen de hulpdiensten je terug: opnemen!" }
+  ]
+}

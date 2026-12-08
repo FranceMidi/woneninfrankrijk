@@ -1,0 +1,302 @@
+[
+ {
+  "id": "basis",
+  "titel": "De basis",
+  "zinnen": [
+   {
+    "fr": "Bonjour, excusez-moi de vous déranger.",
+    "nl": "Goeiedag, sorry dat ik u stoor."
+   },
+   {
+    "fr": "Pourriez-vous parler plus lentement, s'il vous plaît ?",
+    "nl": "Kunt u wat trager spreken, alstublieft?"
+   },
+   {
+    "fr": "Je ne suis pas sûr d'avoir bien compris.",
+    "nl": "Ik weet niet zeker of ik het goed begrepen heb."
+   },
+   {
+    "fr": "Vous pouvez me l'écrire ?",
+    "nl": "Kunt u het voor mij opschrijven?"
+   },
+   {
+    "fr": "Comment ça s'écrit ?",
+    "nl": "Hoe schrijf je dat?"
+   },
+   {
+    "fr": "Je suis belge / néerlandais(e), je parle encore mal français.",
+    "nl": "Ik ben Belg / Nederlander, ik spreek nog niet zo goed Frans."
+   },
+   {
+    "fr": "Merci beaucoup, bonne journée !",
+    "nl": "Hartelijk dank, nog een fijne dag!"
+   }
+  ]
+ },
+ {
+  "id": "dokter",
+  "titel": "Bij de dokter",
+  "zinnen": [
+   {
+    "fr": "Je voudrais prendre rendez-vous, s'il vous plaît.",
+    "nl": "Ik wil graag een afspraak maken, alstublieft."
+   },
+   {
+    "fr": "Est-ce que le docteur prend de nouveaux patients ?",
+    "nl": "Neemt de dokter nog nieuwe patiënten aan?"
+   },
+   {
+    "fr": "Voulez-vous être mon médecin traitant ?",
+    "nl": "Wilt u mijn vaste huisarts worden?"
+   },
+   {
+    "fr": "J'ai mal à la tête depuis trois jours.",
+    "nl": "Ik heb al drie dagen hoofdpijn."
+   },
+   {
+    "fr": "J'ai de la fièvre et je tousse.",
+    "nl": "Ik heb koorts en ik hoest."
+   },
+   {
+    "fr": "Je suis allergique à la pénicilline.",
+    "nl": "Ik ben allergisch voor penicilline."
+   },
+   {
+    "fr": "Je prends ce médicament tous les jours.",
+    "nl": "Ik neem dit geneesmiddel elke dag."
+   },
+   {
+    "fr": "Est-ce que c'est urgent ?",
+    "nl": "Is het dringend?"
+   }
+  ]
+ },
+ {
+  "id": "apotheek",
+  "titel": "In de apotheek",
+  "zinnen": [
+   {
+    "fr": "J'ai une ordonnance.",
+    "nl": "Ik heb een voorschrift."
+   },
+   {
+    "fr": "Avez-vous quelque chose contre le mal de gorge ?",
+    "nl": "Hebt u iets tegen keelpijn?"
+   },
+   {
+    "fr": "Voici ma carte Vitale.",
+    "nl": "Hier is mijn carte Vitale."
+   },
+   {
+    "fr": "Combien de fois par jour faut-il le prendre ?",
+    "nl": "Hoeveel keer per dag moet ik het nemen?"
+   },
+   {
+    "fr": "Quelle est la pharmacie de garde ce soir ?",
+    "nl": "Welke apotheek is vanavond van wacht?"
+   }
+  ]
+ },
+ {
+  "id": "mairie",
+  "titel": "Op de mairie en aan het loket",
+  "zinnen": [
+   {
+    "fr": "Je viens d'emménager dans la commune.",
+    "nl": "Ik ben net in de gemeente komen wonen."
+   },
+   {
+    "fr": "Quels documents dois-je apporter ?",
+    "nl": "Welke documenten moet ik meebrengen?"
+   },
+   {
+    "fr": "Je voudrais inscrire mon enfant à l'école.",
+    "nl": "Ik wil mijn kind inschrijven op school."
+   },
+   {
+    "fr": "Où dois-je envoyer ce formulaire ?",
+    "nl": "Waar moet ik dit formulier naartoe sturen?"
+   },
+   {
+    "fr": "J'ai reçu ce courrier, pouvez-vous m'expliquer ?",
+    "nl": "Ik heb deze brief gekregen, kunt u het mij uitleggen?"
+   },
+   {
+    "fr": "Quel est le délai ?",
+    "nl": "Wat is de termijn?"
+   },
+   {
+    "fr": "Est-ce que je peux faire la démarche en ligne ?",
+    "nl": "Kan ik dit online regelen?"
+   }
+  ]
+ },
+ {
+  "id": "winkel",
+  "titel": "Bakker, markt en winkel",
+  "zinnen": [
+   {
+    "fr": "Une baguette bien cuite, s'il vous plaît.",
+    "nl": "Een goed doorbakken stokbrood, alstublieft."
+   },
+   {
+    "fr": "Je voudrais un kilo de tomates.",
+    "nl": "Ik wil graag een kilo tomaten."
+   },
+   {
+    "fr": "C'est combien ?",
+    "nl": "Hoeveel kost het?"
+   },
+   {
+    "fr": "Je peux payer par carte ?",
+    "nl": "Kan ik met de kaart betalen?"
+   },
+   {
+    "fr": "Vous l'avez dans une autre taille ?",
+    "nl": "Hebt u het in een andere maat?"
+   },
+   {
+    "fr": "C'est pour offrir, vous pouvez faire un paquet cadeau ?",
+    "nl": "Het is om cadeau te doen, kunt u het inpakken?"
+   }
+  ]
+ },
+ {
+  "id": "garage",
+  "titel": "Garage en auto",
+  "zinnen": [
+   {
+    "fr": "Ma voiture ne démarre plus.",
+    "nl": "Mijn auto start niet meer."
+   },
+   {
+    "fr": "Il y a un bruit bizarre quand je freine.",
+    "nl": "Er is een vreemd geluid als ik rem."
+   },
+   {
+    "fr": "Pouvez-vous me faire un devis ?",
+    "nl": "Kunt u mij een offerte maken?"
+   },
+   {
+    "fr": "Quand est-ce que la voiture sera prête ?",
+    "nl": "Wanneer is de auto klaar?"
+   },
+   {
+    "fr": "Je dois passer le contrôle technique.",
+    "nl": "Ik moet naar de autokeuring."
+   },
+   {
+    "fr": "Le plein, s'il vous plaît.",
+    "nl": "Volgooien, alstublieft."
+   }
+  ]
+ },
+ {
+  "id": "huis",
+  "titel": "Huis en vakmannen",
+  "zinnen": [
+   {
+    "fr": "Il y a une fuite d'eau dans la salle de bains.",
+    "nl": "Er is een waterlek in de badkamer."
+   },
+   {
+    "fr": "Le chauffage ne marche plus.",
+    "nl": "De verwarming werkt niet meer."
+   },
+   {
+    "fr": "Quand pouvez-vous passer ?",
+    "nl": "Wanneer kunt u langskomen?"
+   },
+   {
+    "fr": "Les travaux vont durer combien de temps ?",
+    "nl": "Hoelang gaan de werken duren?"
+   },
+   {
+    "fr": "Le devis comprend la TVA ?",
+    "nl": "Is de btw inbegrepen in de offerte?"
+   },
+   {
+    "fr": "Il y a une coupure de courant dans le quartier ?",
+    "nl": "Is er een stroomonderbreking in de wijk?"
+   }
+  ]
+ },
+ {
+  "id": "telefoon",
+  "titel": "Aan de telefoon",
+  "zinnen": [
+   {
+    "fr": "Allô, bonjour, je vous appelle au sujet de…",
+    "nl": "Hallo, goeiedag, ik bel u in verband met…"
+   },
+   {
+    "fr": "Je voudrais parler à Madame Martin, s'il vous plaît.",
+    "nl": "Ik wil graag mevrouw Martin spreken, alstublieft."
+   },
+   {
+    "fr": "Pouvez-vous répéter le numéro ?",
+    "nl": "Kunt u het nummer herhalen?"
+   },
+   {
+    "fr": "Je vous rappelle plus tard.",
+    "nl": "Ik bel u later terug."
+   },
+   {
+    "fr": "Pouvez-vous m'envoyer la confirmation par e-mail ?",
+    "nl": "Kunt u mij de bevestiging per e-mail sturen?"
+   }
+  ]
+ },
+ {
+  "id": "buren",
+  "titel": "Buren en sociaal",
+  "zinnen": [
+   {
+    "fr": "Bonjour, nous sommes vos nouveaux voisins.",
+    "nl": "Goeiedag, wij zijn uw nieuwe buren."
+   },
+   {
+    "fr": "Vous voulez passer prendre l'apéro ?",
+    "nl": "Komt u eens langs voor een aperitief?"
+   },
+   {
+    "fr": "On se tutoie ?",
+    "nl": "Zullen we elkaar tutoyeren (je zeggen)?"
+   },
+   {
+    "fr": "Vous connaissez un bon plombier ?",
+    "nl": "Kent u een goede loodgieter?"
+   }
+  ]
+ },
+ {
+  "id": "nood",
+  "titel": "In nood",
+  "zinnen": [
+   {
+    "fr": "Au secours !",
+    "nl": "Help!"
+   },
+   {
+    "fr": "Appelez une ambulance !",
+    "nl": "Bel een ziekenwagen!"
+   },
+   {
+    "fr": "Il y a eu un accident.",
+    "nl": "Er is een ongeval gebeurd."
+   },
+   {
+    "fr": "Il y a un feu près de la maison.",
+    "nl": "Er is een brand vlak bij het huis."
+   },
+   {
+    "fr": "Mon adresse est…",
+    "nl": "Mijn adres is…"
+   },
+   {
+    "fr": "Quelqu'un a fait un malaise.",
+    "nl": "Iemand is onwel geworden."
+   }
+  ]
+ }
+]
