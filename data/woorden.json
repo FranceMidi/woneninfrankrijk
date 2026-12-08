@@ -5470,5 +5470,33 @@
   "nl": "vous zeggen",
   "cat": "Mensen en dagelijks leven",
   "ex": "Je vouvoie encore mes voisins."
+ },
+ {
+  "fr": "revenu fiscal de référence",
+  "g": "m",
+  "nl": "referentie-inkomen",
+  "cat": "Administratie",
+  "ex": "Le revenu fiscal de référence figure sur l'avis."
+ },
+ {
+  "fr": "compte à l'étranger",
+  "g": "m",
+  "nl": "buitenlandse rekening",
+  "cat": "Administratie",
+  "ex": "Il faut déclarer les comptes à l'étranger."
+ },
+ {
+  "fr": "assurance scolaire",
+  "g": "f",
+  "nl": "schoolverzekering",
+  "cat": "Werk en school",
+  "ex": "L'école demande l'attestation d'assurance scolaire."
+ },
+ {
+  "fr": "sortie scolaire",
+  "g": "f",
+  "nl": "schooluitstap",
+  "cat": "Werk en school",
+  "ex": "La sortie scolaire est jeudi."
  }
 ]
