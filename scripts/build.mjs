@@ -56,7 +56,11 @@ const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "
 const DEELKAARTEN = [];
 function ogBeeld(canonical, title, description, crumbs) {
   const naam = canonical === "/" ? "algemeen" : canonical.replace(/^\/|\/$/g, "") || "algemeen";
-  if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, cat: crumbs.length > 1 ? crumbs[0].name : "", title: title || "Praktische gids over wonen en leven in Frankrijk", sub: canonical === "/" ? "Administratie, huis, zorg, vervoer, werk en SOS, plus woordenboek en taaltools. Van Koen en Bieke uit de Gard." : crumbs.length > 1 ? "" : description });
+  // links = terracotta kolom (categorie), title = grote titel rechts
+  const kaart = canonical === "/"
+    ? { cat: "Wonen in Frankrijk", title: "Het Franse dagelijkse leven helder uitgelegd" }
+    : crumbs.length > 1 ? { cat: crumbs[0].name, title } : { cat: title, title: description };
+  if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, ...kaart });
   const bestaat = fs.existsSync(path.join(ROOT, "static/og", `${naam}.png`));
   return `/og/${bestaat ? naam : "algemeen"}.png`;
 }
