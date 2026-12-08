@@ -18,14 +18,17 @@ const CATEGORIES = [
   { slug: "vervoer", name: "Vervoer", icon: "🚗", intro: "Rijbewijs, inschrijving van je auto en de contrôle technique." },
   { slug: "werk", name: "Werk", icon: "💼", intro: "Werk zoeken in Frankrijk of je eigen zaak starten." },
   { slug: "onderwijs", name: "Onderwijs", icon: "🎒", intro: "Het Franse schoolsysteem en hoe je je kind inschrijft." },
+  { slug: "gemeente", name: "Gemeente", icon: "🏛️", intro: "Bouwvergunningen, verkiezingen en wat je op de mairie regelt." },
+  { slug: "dieren-natuur", name: "Dieren & natuur", icon: "🐾", intro: "Huisdieren, de jacht, paddenstoelen en de natuur rond je huis." },
   { slug: "sos", name: "SOS", icon: "🚨", intro: "Noodnummers en wat je doet als het misloopt." },
 ];
 
 const TOOLS = [
-  { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Frans–Nederlands, met le of la en je eigen woordenlijst." },
+  { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Bijna 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
   { href: "/taal/zinnen/", name: "Praktijkzinnen", icon: "💬", text: "Kant-en-klare zinnen voor de dokter, de mairie, de garage…" },
   { href: "/taal/werkwoorden/", name: "Werkwoorden", icon: "🔤", text: "De belangrijkste werkwoorden vervoegd in vier tijden." },
   { href: "/taal/le-la/", name: "Le of la?", icon: "🎯", text: "Oefen het geslacht van Franse woorden met een snelle quiz." },
+  { href: "/taal/getallen-en-tijd/", name: "Getallen, klok en telefoon", icon: "🕒", text: "Soixante-dix, quatre-vingts, het uur en telefoonnummers: oefen met je oren." },
 ];
 
 // ---------- helpers ----------
@@ -284,9 +287,10 @@ for (const cat of CATEGORIES) {
 
 write("taal/index.html", taalIndex());
 const tools = [
-  { slug: "woordenboek", title: "Woordenboek Frans–Nederlands", description: "Zoek Franse woorden voor het dagelijkse leven, met lidwoord (le/la) en voorbeeldzin.", intro: "Woorden die je echt nodig hebt in Frankrijk, met het juiste lidwoord. Zoek in het Frans of in het Nederlands. Klik op ☆ om een woord te bewaren.", mount: `<div id="woordenboek" class="tool-app"><noscript>Zet JavaScript aan om het woordenboek te gebruiken.</noscript></div>`, script: "/assets/js/woordenboek.js" },
+  { slug: "woordenboek", title: "Woordenboek Frans–Nederlands", description: "Zoek Franse woorden voor het dagelijkse leven, met lidwoord (le/la) en voorbeeldzin.", intro: "Bijna 800 woorden die je echt nodig hebt in Frankrijk, met het juiste lidwoord. Zoek in het Frans of in het Nederlands. Klik op ☆ om een woord te bewaren.", mount: `<div id="woordenboek" class="tool-app"><noscript>Zet JavaScript aan om het woordenboek te gebruiken.</noscript></div>`, script: "/assets/js/woordenboek.js" },
   { slug: "zinnen", title: "Praktijkzinnen", description: "Kant-en-klare Franse zinnen voor de dokter, de mairie, de bakker, de garage en de telefoon.", intro: "Zinnen die je zo kunt gebruiken, per situatie. Klik op 🔊 om ze te horen (je browser leest ze voor).", mount: `<div id="zinnen" class="tool-app"></div>`, script: "/assets/js/zinnen.js" },
   { slug: "werkwoorden", title: "Franse werkwoorden", description: "De belangrijkste Franse werkwoorden vervoegd in présent, passé composé, imparfait en futur simple.", intro: "De werkwoorden die je elke dag gebruikt, vervoegd in de vier tijden die je het meest nodig hebt.", mount: `<div id="werkwoorden" class="tool-app"></div>`, script: "/assets/js/werkwoorden.js" },
+  { slug: "getallen-en-tijd", title: "Getallen, klokkijken en telefoonnummers", description: "Oefen Franse getallen, het uur en telefoonnummers, met uitspraak.", intro: "De getallen zijn voor Belgen en Nederlanders een struikelblok, zeker aan de telefoon. Oefen hier met lezen en luisteren.", mount: `<div id="getallen" class="tool-app"></div>`, script: "/assets/js/getallen.js" },
   { slug: "le-la", title: "Le of la? De quiz", description: "Oefen het geslacht van Franse zelfstandige naamwoorden met een korte quiz.", intro: "Het geslacht van een Frans woord moet je gewoon kennen. Tien woorden per ronde, kies le of la.", mount: `<div id="lela" class="tool-app"></div>`, script: "/assets/js/lela.js" },
 ];
 for (const t of tools) {

@@ -818,5 +818,867 @@
    "partirez",
    "partiront"
   ]
+ },
+ {
+  "inf": "connaître",
+  "nl": "kennen",
+  "noot": "onregelmatig: kennen van mensen en plaatsen (savoir = weten)",
+  "vb": {
+   "fr": "Vous connaissez un bon garage ?",
+   "nl": "Kent u een goede garage?"
+  },
+  "present": [
+   "connais",
+   "connais",
+   "connaît",
+   "connaissons",
+   "connaissez",
+   "connaissent"
+  ],
+  "passe_compose": [
+   "ai connu",
+   "as connu",
+   "a connu",
+   "avons connu",
+   "avez connu",
+   "ont connu"
+  ],
+  "imparfait": [
+   "connaissais",
+   "connaissais",
+   "connaissait",
+   "connaissions",
+   "connaissiez",
+   "connaissaient"
+  ],
+  "futur": [
+   "connaîtrai",
+   "connaîtras",
+   "connaîtra",
+   "connaîtrons",
+   "connaîtrez",
+   "connaîtront"
+  ]
+ },
+ {
+  "inf": "comprendre",
+  "nl": "begrijpen",
+  "noot": "vervoegd zoals prendre",
+  "vb": {
+   "fr": "Je ne comprends pas ce courrier.",
+   "nl": "Ik begrijp deze brief niet."
+  },
+  "present": [
+   "comprends",
+   "comprends",
+   "comprend",
+   "comprenons",
+   "comprenez",
+   "comprennent"
+  ],
+  "passe_compose": [
+   "ai compris",
+   "as compris",
+   "a compris",
+   "avons compris",
+   "avez compris",
+   "ont compris"
+  ],
+  "imparfait": [
+   "comprenais",
+   "comprenais",
+   "comprenait",
+   "comprenions",
+   "compreniez",
+   "comprenaient"
+  ],
+  "futur": [
+   "comprendrai",
+   "comprendras",
+   "comprendra",
+   "comprendrons",
+   "comprendrez",
+   "comprendront"
+  ]
+ },
+ {
+  "inf": "écrire",
+  "nl": "schrijven",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "Pouvez-vous l'écrire ?",
+   "nl": "Kunt u het opschrijven?"
+  },
+  "present": [
+   "écris",
+   "écris",
+   "écrit",
+   "écrivons",
+   "écrivez",
+   "écrivent"
+  ],
+  "passe_compose": [
+   "ai écrit",
+   "as écrit",
+   "a écrit",
+   "avons écrit",
+   "avez écrit",
+   "ont écrit"
+  ],
+  "imparfait": [
+   "écrivais",
+   "écrivais",
+   "écrivait",
+   "écrivions",
+   "écriviez",
+   "écrivaient"
+  ],
+  "futur": [
+   "écrirai",
+   "écriras",
+   "écrira",
+   "écrirons",
+   "écrirez",
+   "écriront"
+  ]
+ },
+ {
+  "inf": "lire",
+  "nl": "lezen",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "Je lis le journal tous les matins.",
+   "nl": "Ik lees elke ochtend de krant."
+  },
+  "present": [
+   "lis",
+   "lis",
+   "lit",
+   "lisons",
+   "lisez",
+   "lisent"
+  ],
+  "passe_compose": [
+   "ai lu",
+   "as lu",
+   "a lu",
+   "avons lu",
+   "avez lu",
+   "ont lu"
+  ],
+  "imparfait": [
+   "lisais",
+   "lisais",
+   "lisait",
+   "lisions",
+   "lisiez",
+   "lisaient"
+  ],
+  "futur": [
+   "lirai",
+   "liras",
+   "lira",
+   "lirons",
+   "lirez",
+   "liront"
+  ]
+ },
+ {
+  "inf": "boire",
+  "nl": "drinken",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "On boit un verre ?",
+   "nl": "Drinken we iets?"
+  },
+  "present": [
+   "bois",
+   "bois",
+   "boit",
+   "buvons",
+   "buvez",
+   "boivent"
+  ],
+  "passe_compose": [
+   "ai bu",
+   "as bu",
+   "a bu",
+   "avons bu",
+   "avez bu",
+   "ont bu"
+  ],
+  "imparfait": [
+   "buvais",
+   "buvais",
+   "buvait",
+   "buvions",
+   "buviez",
+   "buvaient"
+  ],
+  "futur": [
+   "boirai",
+   "boiras",
+   "boira",
+   "boirons",
+   "boirez",
+   "boiront"
+  ]
+ },
+ {
+  "inf": "ouvrir",
+  "nl": "openen",
+  "noot": "op -ir maar vervoegd als een -er-werkwoord in de présent",
+  "vb": {
+   "fr": "La mairie ouvre à neuf heures.",
+   "nl": "Het gemeentehuis gaat open om negen uur."
+  },
+  "present": [
+   "ouvre",
+   "ouvres",
+   "ouvre",
+   "ouvrons",
+   "ouvrez",
+   "ouvrent"
+  ],
+  "passe_compose": [
+   "ai ouvert",
+   "as ouvert",
+   "a ouvert",
+   "avons ouvert",
+   "avez ouvert",
+   "ont ouvert"
+  ],
+  "imparfait": [
+   "ouvrais",
+   "ouvrais",
+   "ouvrait",
+   "ouvrions",
+   "ouvriez",
+   "ouvraient"
+  ],
+  "futur": [
+   "ouvrirai",
+   "ouvriras",
+   "ouvrira",
+   "ouvrirons",
+   "ouvrirez",
+   "ouvriront"
+  ]
+ },
+ {
+  "inf": "recevoir",
+  "nl": "ontvangen",
+  "noot": "onregelmatig: ç voor o en u",
+  "vb": {
+   "fr": "J'ai reçu un avis de passage.",
+   "nl": "Ik heb een afwezigheidsbericht ontvangen."
+  },
+  "present": [
+   "reçois",
+   "reçois",
+   "reçoit",
+   "recevons",
+   "recevez",
+   "reçoivent"
+  ],
+  "passe_compose": [
+   "ai reçu",
+   "as reçu",
+   "a reçu",
+   "avons reçu",
+   "avez reçu",
+   "ont reçu"
+  ],
+  "imparfait": [
+   "recevais",
+   "recevais",
+   "recevait",
+   "recevions",
+   "receviez",
+   "recevaient"
+  ],
+  "futur": [
+   "recevrai",
+   "recevras",
+   "recevra",
+   "recevrons",
+   "recevrez",
+   "recevront"
+  ]
+ },
+ {
+  "inf": "envoyer",
+  "nl": "sturen",
+  "noot": "onregelmatige futur: j'enverrai",
+  "vb": {
+   "fr": "Je vous envoie le document par e-mail.",
+   "nl": "Ik stuur u het document per e-mail."
+  },
+  "present": [
+   "envoie",
+   "envoies",
+   "envoie",
+   "envoyons",
+   "envoyez",
+   "envoient"
+  ],
+  "passe_compose": [
+   "ai envoyé",
+   "as envoyé",
+   "a envoyé",
+   "avons envoyé",
+   "avez envoyé",
+   "ont envoyé"
+  ],
+  "imparfait": [
+   "envoyais",
+   "envoyais",
+   "envoyait",
+   "envoyions",
+   "envoyiez",
+   "envoyaient"
+  ],
+  "futur": [
+   "enverrai",
+   "enverras",
+   "enverra",
+   "enverrons",
+   "enverrez",
+   "enverront"
+  ]
+ },
+ {
+  "inf": "attendre",
+  "nl": "wachten",
+  "noot": "regelmatig op -re",
+  "vb": {
+   "fr": "J'attends le plombier depuis ce matin.",
+   "nl": "Ik wacht al sinds vanochtend op de loodgieter."
+  },
+  "present": [
+   "attends",
+   "attends",
+   "attend",
+   "attendons",
+   "attendez",
+   "attendent"
+  ],
+  "passe_compose": [
+   "ai attendu",
+   "as attendu",
+   "a attendu",
+   "avons attendu",
+   "avez attendu",
+   "ont attendu"
+  ],
+  "imparfait": [
+   "attendais",
+   "attendais",
+   "attendait",
+   "attendions",
+   "attendiez",
+   "attendaient"
+  ],
+  "futur": [
+   "attendrai",
+   "attendras",
+   "attendra",
+   "attendrons",
+   "attendrez",
+   "attendront"
+  ]
+ },
+ {
+  "inf": "vendre",
+  "nl": "verkopen",
+  "noot": "regelmatig op -re",
+  "vb": {
+   "fr": "Nous vendons notre voiture.",
+   "nl": "We verkopen onze auto."
+  },
+  "present": [
+   "vends",
+   "vends",
+   "vend",
+   "vendons",
+   "vendez",
+   "vendent"
+  ],
+  "passe_compose": [
+   "ai vendu",
+   "as vendu",
+   "a vendu",
+   "avons vendu",
+   "avez vendu",
+   "ont vendu"
+  ],
+  "imparfait": [
+   "vendais",
+   "vendais",
+   "vendait",
+   "vendions",
+   "vendiez",
+   "vendaient"
+  ],
+  "futur": [
+   "vendrai",
+   "vendras",
+   "vendra",
+   "vendrons",
+   "vendrez",
+   "vendront"
+  ]
+ },
+ {
+  "inf": "sortir",
+  "nl": "buitengaan",
+  "noot": "onregelmatig, passé composé met être",
+  "vb": {
+   "fr": "On sort ce soir ?",
+   "nl": "Gaan we vanavond uit?"
+  },
+  "present": [
+   "sors",
+   "sors",
+   "sort",
+   "sortons",
+   "sortez",
+   "sortent"
+  ],
+  "passe_compose": [
+   "suis sorti(e)",
+   "es sorti(e)",
+   "est sorti(e)",
+   "sommes sorti(e)s",
+   "êtes sorti(e)(s)",
+   "sont sorti(e)s"
+  ],
+  "imparfait": [
+   "sortais",
+   "sortais",
+   "sortait",
+   "sortions",
+   "sortiez",
+   "sortaient"
+  ],
+  "futur": [
+   "sortirai",
+   "sortiras",
+   "sortira",
+   "sortirons",
+   "sortirez",
+   "sortiront"
+  ]
+ },
+ {
+  "inf": "conduire",
+  "nl": "(een auto) besturen",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "Je conduis avec un permis belge.",
+   "nl": "Ik rijd met een Belgisch rijbewijs."
+  },
+  "present": [
+   "conduis",
+   "conduis",
+   "conduit",
+   "conduisons",
+   "conduisez",
+   "conduisent"
+  ],
+  "passe_compose": [
+   "ai conduit",
+   "as conduit",
+   "a conduit",
+   "avons conduit",
+   "avez conduit",
+   "ont conduit"
+  ],
+  "imparfait": [
+   "conduisais",
+   "conduisais",
+   "conduisait",
+   "conduisions",
+   "conduisiez",
+   "conduisaient"
+  ],
+  "futur": [
+   "conduirai",
+   "conduiras",
+   "conduira",
+   "conduirons",
+   "conduirez",
+   "conduiront"
+  ]
+ },
+ {
+  "inf": "croire",
+  "nl": "geloven, denken",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "Je crois que c'est fermé le lundi.",
+   "nl": "Ik denk dat het op maandag gesloten is."
+  },
+  "present": [
+   "crois",
+   "crois",
+   "croit",
+   "croyons",
+   "croyez",
+   "croient"
+  ],
+  "passe_compose": [
+   "ai cru",
+   "as cru",
+   "a cru",
+   "avons cru",
+   "avez cru",
+   "ont cru"
+  ],
+  "imparfait": [
+   "croyais",
+   "croyais",
+   "croyait",
+   "croyions",
+   "croyiez",
+   "croyaient"
+  ],
+  "futur": [
+   "croirai",
+   "croiras",
+   "croira",
+   "croirons",
+   "croirez",
+   "croiront"
+  ]
+ },
+ {
+  "inf": "vivre",
+  "nl": "leven, wonen",
+  "noot": "onregelmatig",
+  "vb": {
+   "fr": "Nous vivons dans le Gard depuis 2016.",
+   "nl": "We wonen sinds 2016 in de Gard."
+  },
+  "present": [
+   "vis",
+   "vis",
+   "vit",
+   "vivons",
+   "vivez",
+   "vivent"
+  ],
+  "passe_compose": [
+   "ai vécu",
+   "as vécu",
+   "a vécu",
+   "avons vécu",
+   "avez vécu",
+   "ont vécu"
+  ],
+  "imparfait": [
+   "vivais",
+   "vivais",
+   "vivait",
+   "vivions",
+   "viviez",
+   "vivaient"
+  ],
+  "futur": [
+   "vivrai",
+   "vivras",
+   "vivra",
+   "vivrons",
+   "vivrez",
+   "vivront"
+  ]
+ },
+ {
+  "inf": "habiter",
+  "nl": "wonen",
+  "noot": "regelmatig op -er",
+  "vb": {
+   "fr": "J'habite à Cardet.",
+   "nl": "Ik woon in Cardet."
+  },
+  "present": [
+   "habite",
+   "habites",
+   "habite",
+   "habitons",
+   "habitez",
+   "habitent"
+  ],
+  "passe_compose": [
+   "ai habité",
+   "as habité",
+   "a habité",
+   "avons habité",
+   "avez habité",
+   "ont habité"
+  ],
+  "imparfait": [
+   "habitais",
+   "habitais",
+   "habitait",
+   "habitions",
+   "habitiez",
+   "habitaient"
+  ],
+  "futur": [
+   "habiterai",
+   "habiteras",
+   "habitera",
+   "habiterons",
+   "habiterez",
+   "habiteront"
+  ]
+ },
+ {
+  "inf": "travailler",
+  "nl": "werken",
+  "noot": "regelmatig op -er",
+  "vb": {
+   "fr": "Je travaille à mon compte.",
+   "nl": "Ik werk als zelfstandige."
+  },
+  "present": [
+   "travaille",
+   "travailles",
+   "travaille",
+   "travaillons",
+   "travaillez",
+   "travaillent"
+  ],
+  "passe_compose": [
+   "ai travaillé",
+   "as travaillé",
+   "a travaillé",
+   "avons travaillé",
+   "avez travaillé",
+   "ont travaillé"
+  ],
+  "imparfait": [
+   "travaillais",
+   "travaillais",
+   "travaillait",
+   "travaillions",
+   "travailliez",
+   "travaillaient"
+  ],
+  "futur": [
+   "travaillerai",
+   "travailleras",
+   "travaillera",
+   "travaillerons",
+   "travaillerez",
+   "travailleront"
+  ]
+ },
+ {
+  "inf": "chercher",
+  "nl": "zoeken",
+  "noot": "regelmatig op -er",
+  "vb": {
+   "fr": "Je cherche la boulangerie.",
+   "nl": "Ik zoek de bakkerij."
+  },
+  "present": [
+   "cherche",
+   "cherches",
+   "cherche",
+   "cherchons",
+   "cherchez",
+   "cherchent"
+  ],
+  "passe_compose": [
+   "ai cherché",
+   "as cherché",
+   "a cherché",
+   "avons cherché",
+   "avez cherché",
+   "ont cherché"
+  ],
+  "imparfait": [
+   "cherchais",
+   "cherchais",
+   "cherchait",
+   "cherchions",
+   "cherchiez",
+   "cherchaient"
+  ],
+  "futur": [
+   "chercherai",
+   "chercheras",
+   "cherchera",
+   "chercherons",
+   "chercherez",
+   "chercheront"
+  ]
+ },
+ {
+  "inf": "trouver",
+  "nl": "vinden",
+  "noot": "regelmatig op -er",
+  "vb": {
+   "fr": "Je ne trouve pas mes clés.",
+   "nl": "Ik vind mijn sleutels niet."
+  },
+  "present": [
+   "trouve",
+   "trouves",
+   "trouve",
+   "trouvons",
+   "trouvez",
+   "trouvent"
+  ],
+  "passe_compose": [
+   "ai trouvé",
+   "as trouvé",
+   "a trouvé",
+   "avons trouvé",
+   "avez trouvé",
+   "ont trouvé"
+  ],
+  "imparfait": [
+   "trouvais",
+   "trouvais",
+   "trouvait",
+   "trouvions",
+   "trouviez",
+   "trouvaient"
+  ],
+  "futur": [
+   "trouverai",
+   "trouveras",
+   "trouvera",
+   "trouverons",
+   "trouverez",
+   "trouveront"
+  ]
+ },
+ {
+  "inf": "commencer",
+  "nl": "beginnen",
+  "noot": "op -cer: nous commençons (met ç)",
+  "vb": {
+   "fr": "Les travaux commencent lundi.",
+   "nl": "De werken beginnen maandag."
+  },
+  "present": [
+   "commence",
+   "commences",
+   "commence",
+   "commençons",
+   "commencez",
+   "commencent"
+  ],
+  "passe_compose": [
+   "ai commencé",
+   "as commencé",
+   "a commencé",
+   "avons commencé",
+   "avez commencé",
+   "ont commencé"
+  ],
+  "imparfait": [
+   "commençais",
+   "commençais",
+   "commençait",
+   "commencions",
+   "commenciez",
+   "commençaient"
+  ],
+  "futur": [
+   "commencerai",
+   "commenceras",
+   "commencera",
+   "commencerons",
+   "commencerez",
+   "commenceront"
+  ]
+ },
+ {
+  "inf": "se lever",
+  "nl": "opstaan",
+  "noot": "wederkerend, passé composé met être",
+  "vb": {
+   "fr": "Je me lève à sept heures.",
+   "nl": "Ik sta om zeven uur op."
+  },
+  "present": [
+   "me lève",
+   "te lèves",
+   "se lève",
+   "nous levons",
+   "vous levez",
+   "se lèvent"
+  ],
+  "passe_compose": [
+   "me suis levé(e)",
+   "t'es levé(e)",
+   "s'est levé(e)",
+   "nous sommes levé(e)s",
+   "vous êtes levé(e)(s)",
+   "se sont levé(e)s"
+  ],
+  "imparfait": [
+   "me levais",
+   "te levais",
+   "se levait",
+   "nous levions",
+   "vous leviez",
+   "se levaient"
+  ],
+  "futur": [
+   "me lèverai",
+   "te lèveras",
+   "se lèvera",
+   "nous lèverons",
+   "vous lèverez",
+   "se lèveront"
+  ]
+ },
+ {
+  "inf": "falloir",
+  "nl": "moeten (onpersoonlijk: il faut)",
+  "noot": "alleen met « il »: il faut = het is nodig, men moet",
+  "vb": {
+   "fr": "Il faut prendre rendez-vous.",
+   "nl": "Je moet een afspraak maken."
+  },
+  "present": [
+   "-",
+   "-",
+   "faut",
+   "-",
+   "-",
+   "-"
+  ],
+  "passe_compose": [
+   "-",
+   "-",
+   "a fallu",
+   "-",
+   "-",
+   "-"
+  ],
+  "imparfait": [
+   "-",
+   "-",
+   "fallait",
+   "-",
+   "-",
+   "-"
+  ],
+  "futur": [
+   "-",
+   "-",
+   "faudra",
+   "-",
+   "-",
+   "-"
+  ],
+  "impersoneel": true
  }
 ]
