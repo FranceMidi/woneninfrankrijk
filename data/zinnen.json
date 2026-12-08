@@ -872,6 +872,74 @@
   ]
  },
  {
+  "id": "dorp",
+  "titel": "In het dorp",
+  "zinnen": [
+   {
+    "fr": "Bonjour, nous venons d'emménager au village.",
+    "nl": "Goeiedag, we zijn net in het dorp komen wonen."
+   },
+   {
+    "fr": "C'est quand, la fête votive ?",
+    "nl": "Wanneer is het dorpsfeest?"
+   },
+   {
+    "fr": "Vous avez besoin d'aide pour le repas ?",
+    "nl": "Hebt u hulp nodig voor de maaltijd?"
+   },
+   {
+    "fr": "Je peux jouer aux boules avec vous ?",
+    "nl": "Mag ik meespelen met petanque?"
+   },
+   {
+    "fr": "On peut se tutoyer ?",
+    "nl": "Zullen we tu zeggen?"
+   },
+   {
+    "fr": "Merci pour l'invitation, c'était très sympa.",
+    "nl": "Bedankt voor de uitnodiging, het was heel gezellig."
+   },
+   {
+    "fr": "Je voudrais m'inscrire à l'association.",
+    "nl": "Ik wil lid worden van de vereniging."
+   }
+  ]
+ },
+ {
+  "id": "onweer",
+  "titel": "Onweer en overstroming",
+  "zinnen": [
+   {
+    "fr": "La route est inondée.",
+    "nl": "De weg staat onder water."
+   },
+   {
+    "fr": "Il y a de l'eau dans la maison.",
+    "nl": "Er staat water in huis."
+   },
+   {
+    "fr": "Je voudrais déclarer un sinistre.",
+    "nl": "Ik wil schade aangeven."
+   },
+   {
+    "fr": "Quand passe l'expert ?",
+    "nl": "Wanneer komt de expert langs?"
+   },
+   {
+    "fr": "La commune a demandé la reconnaissance de catastrophe naturelle ?",
+    "nl": "Heeft de gemeente de erkenning als natuurramp aangevraagd?"
+   },
+   {
+    "fr": "Nous n'avons plus d'électricité.",
+    "nl": "We hebben geen stroom meer."
+   },
+   {
+    "fr": "Les écoles sont fermées demain.",
+    "nl": "De scholen zijn morgen dicht."
+   }
+  ]
+ },
+ {
   "id": "nood",
   "titel": "In nood",
   "zinnen": [
