@@ -766,6 +766,112 @@
   ]
  },
  {
+  "id": "ongeval",
+  "titel": "Aanrijding en pech",
+  "zinnen": [
+   {
+    "fr": "On a eu un accrochage.",
+    "nl": "We hebben een kleine aanrijding gehad."
+   },
+   {
+    "fr": "Personne n'est blessé.",
+    "nl": "Niemand is gewond."
+   },
+   {
+    "fr": "On remplit un constat amiable ?",
+    "nl": "Vullen we een aanrijdingsformulier in?"
+   },
+   {
+    "fr": "Vous pouvez me montrer votre attestation d'assurance ?",
+    "nl": "Mag ik uw verzekeringsbewijs zien?"
+   },
+   {
+    "fr": "Je ne signe pas, je ne suis pas d'accord.",
+    "nl": "Ik teken niet, ik ben het niet eens."
+   },
+   {
+    "fr": "Ma voiture est en panne sur l'autoroute.",
+    "nl": "Mijn auto staat stil op de snelweg."
+   },
+   {
+    "fr": "Il me faut une dépanneuse.",
+    "nl": "Ik heb een takelwagen nodig."
+   },
+   {
+    "fr": "Où est ma voiture ? Elle a été enlevée ?",
+    "nl": "Waar is mijn auto? Is hij weggesleept?"
+   }
+  ]
+ },
+ {
+  "id": "werk",
+  "titel": "Werk en loon",
+  "zinnen": [
+   {
+    "fr": "C'est un CDI ou un CDD ?",
+    "nl": "Is het een vast contract of een tijdelijk?"
+   },
+   {
+    "fr": "Quelle est la période d'essai ?",
+    "nl": "Hoe lang is de proefperiode?"
+   },
+   {
+    "fr": "Le salaire est brut ou net ?",
+    "nl": "Is het loon bruto of netto?"
+   },
+   {
+    "fr": "Je n'ai pas reçu ma fiche de paie.",
+    "nl": "Ik heb mijn loonstrook niet gekregen."
+   },
+   {
+    "fr": "Je suis en arrêt maladie jusqu'à vendredi.",
+    "nl": "Ik ben ziek thuis tot vrijdag."
+   },
+   {
+    "fr": "Je vous envoie l'arrêt de travail aujourd'hui.",
+    "nl": "Ik stuur u vandaag het ziektebriefje."
+   },
+   {
+    "fr": "Combien de jours de congé j'ai ?",
+    "nl": "Hoeveel vakantiedagen heb ik?"
+   }
+  ]
+ },
+ {
+  "id": "zorg",
+  "titel": "Kiné, psy en thuiszorg",
+  "zinnen": [
+   {
+    "fr": "J'ai une ordonnance pour dix séances de kiné.",
+    "nl": "Ik heb een voorschrift voor tien beurten kiné."
+   },
+   {
+    "fr": "Vous avez de la place cette semaine ?",
+    "nl": "Hebt u deze week nog plaats?"
+   },
+   {
+    "fr": "Vous participez à Mon soutien psy ?",
+    "nl": "Doet u mee aan Mon soutien psy?"
+   },
+   {
+    "fr": "Mon père n'entend plus bien.",
+    "nl": "Mijn vader hoort niet goed meer."
+   },
+   {
+    "fr": "Ma mère a besoin d'aide à la maison.",
+    "nl": "Mijn moeder heeft hulp nodig thuis."
+   },
+   {
+    "fr": "Comment demander l'APA ?",
+    "nl": "Hoe vraag je de APA aan?"
+   },
+   {
+    "fr": "L'aide à domicile peut venir le matin ?",
+    "nl": "Kan de thuishulp 's morgens komen?"
+   }
+  ]
+ },
+ {
   "id": "nood",
   "titel": "In nood",
   "zinnen": [
