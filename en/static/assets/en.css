@@ -1,0 +1,5 @@
+/* Extra styles for midifrance.com (English site), on top of site.css */
+.en-tip { margin: 24px 0; padding: 16px 20px; background: var(--ciel); border-left: 4px solid var(--bleu); border-radius: 0 10px 10px 0; }
+.en-tip .box-title { margin: 0 0 6px; }
+.en-tip p:last-child { margin-bottom: 0; }
+.nav .links .nav-leerpad { white-space: nowrap; }

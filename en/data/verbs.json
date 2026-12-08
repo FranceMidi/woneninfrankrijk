@@ -1,0 +1,1684 @@
+[
+ {
+  "inf": "être",
+  "en": "to be",
+  "noot": "irregular, the most important verb",
+  "vb": {
+   "fr": "Nous sommes en France depuis 2016.",
+   "en": "We've been in France since 2016."
+  },
+  "present": [
+   "suis",
+   "es",
+   "est",
+   "sommes",
+   "êtes",
+   "sont"
+  ],
+  "passe_compose": [
+   "ai été",
+   "as été",
+   "a été",
+   "avons été",
+   "avez été",
+   "ont été"
+  ],
+  "imparfait": [
+   "étais",
+   "étais",
+   "était",
+   "étions",
+   "étiez",
+   "étaient"
+  ],
+  "futur": [
+   "serai",
+   "seras",
+   "sera",
+   "serons",
+   "serez",
+   "seront"
+  ]
+ },
+ {
+  "inf": "avoir",
+  "en": "to have",
+  "noot": "irregular, also the helper verb for the passé composé",
+  "vb": {
+   "fr": "J'ai rendez-vous chez le médecin.",
+   "en": "I have a doctor's appointment."
+  },
+  "present": [
+   "ai",
+   "as",
+   "a",
+   "avons",
+   "avez",
+   "ont"
+  ],
+  "passe_compose": [
+   "ai eu",
+   "as eu",
+   "a eu",
+   "avons eu",
+   "avez eu",
+   "ont eu"
+  ],
+  "imparfait": [
+   "avais",
+   "avais",
+   "avait",
+   "avions",
+   "aviez",
+   "avaient"
+  ],
+  "futur": [
+   "aurai",
+   "auras",
+   "aura",
+   "aurons",
+   "aurez",
+   "auront"
+  ]
+ },
+ {
+  "inf": "aller",
+  "en": "to go",
+  "noot": "irregular, passé composé with être",
+  "vb": {
+   "fr": "Je vais au marché demain.",
+   "en": "I'm going to the market tomorrow."
+  },
+  "present": [
+   "vais",
+   "vas",
+   "va",
+   "allons",
+   "allez",
+   "vont"
+  ],
+  "passe_compose": [
+   "suis allé(e)",
+   "es allé(e)",
+   "est allé(e)",
+   "sommes allé(e)s",
+   "êtes allé(e)(s)",
+   "sont allé(e)s"
+  ],
+  "imparfait": [
+   "allais",
+   "allais",
+   "allait",
+   "allions",
+   "alliez",
+   "allaient"
+  ],
+  "futur": [
+   "irai",
+   "iras",
+   "ira",
+   "irons",
+   "irez",
+   "iront"
+  ]
+ },
+ {
+  "inf": "faire",
+  "en": "to do, to make",
+  "noot": "irregular; also for weather: il fait chaud",
+  "vb": {
+   "fr": "Il fait chaud aujourd'hui.",
+   "en": "It's hot today."
+  },
+  "present": [
+   "fais",
+   "fais",
+   "fait",
+   "faisons",
+   "faites",
+   "font"
+  ],
+  "passe_compose": [
+   "ai fait",
+   "as fait",
+   "a fait",
+   "avons fait",
+   "avez fait",
+   "ont fait"
+  ],
+  "imparfait": [
+   "faisais",
+   "faisais",
+   "faisait",
+   "faisions",
+   "faisiez",
+   "faisaient"
+  ],
+  "futur": [
+   "ferai",
+   "feras",
+   "fera",
+   "ferons",
+   "ferez",
+   "feront"
+  ]
+ },
+ {
+  "inf": "pouvoir",
+  "en": "can, to be able to, may",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Pouvez-vous m'aider ?",
+   "en": "Can you help me?"
+  },
+  "present": [
+   "peux",
+   "peux",
+   "peut",
+   "pouvons",
+   "pouvez",
+   "peuvent"
+  ],
+  "passe_compose": [
+   "ai pu",
+   "as pu",
+   "a pu",
+   "avons pu",
+   "avez pu",
+   "ont pu"
+  ],
+  "imparfait": [
+   "pouvais",
+   "pouvais",
+   "pouvait",
+   "pouvions",
+   "pouviez",
+   "pouvaient"
+  ],
+  "futur": [
+   "pourrai",
+   "pourras",
+   "pourra",
+   "pourrons",
+   "pourrez",
+   "pourront"
+  ]
+ },
+ {
+  "inf": "vouloir",
+  "en": "to want",
+  "noot": "irregular; polite form: je voudrais (I would like)",
+  "vb": {
+   "fr": "Je voudrais un rendez-vous.",
+   "en": "I'd like an appointment."
+  },
+  "present": [
+   "veux",
+   "veux",
+   "veut",
+   "voulons",
+   "voulez",
+   "veulent"
+  ],
+  "passe_compose": [
+   "ai voulu",
+   "as voulu",
+   "a voulu",
+   "avons voulu",
+   "avez voulu",
+   "ont voulu"
+  ],
+  "imparfait": [
+   "voulais",
+   "voulais",
+   "voulait",
+   "voulions",
+   "vouliez",
+   "voulaient"
+  ],
+  "futur": [
+   "voudrai",
+   "voudras",
+   "voudra",
+   "voudrons",
+   "voudrez",
+   "voudront"
+  ]
+ },
+ {
+  "inf": "devoir",
+  "en": "must, to have to",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je dois passer à la mairie.",
+   "en": "I have to go to the town hall."
+  },
+  "present": [
+   "dois",
+   "dois",
+   "doit",
+   "devons",
+   "devez",
+   "doivent"
+  ],
+  "passe_compose": [
+   "ai dû",
+   "as dû",
+   "a dû",
+   "avons dû",
+   "avez dû",
+   "ont dû"
+  ],
+  "imparfait": [
+   "devais",
+   "devais",
+   "devait",
+   "devions",
+   "deviez",
+   "devaient"
+  ],
+  "futur": [
+   "devrai",
+   "devras",
+   "devra",
+   "devrons",
+   "devrez",
+   "devront"
+  ]
+ },
+ {
+  "inf": "venir",
+  "en": "to come",
+  "noot": "irregular, passé composé with être",
+  "vb": {
+   "fr": "Nous venons d'Angleterre.",
+   "en": "We come from England."
+  },
+  "present": [
+   "viens",
+   "viens",
+   "vient",
+   "venons",
+   "venez",
+   "viennent"
+  ],
+  "passe_compose": [
+   "suis venu(e)",
+   "es venu(e)",
+   "est venu(e)",
+   "sommes venu(e)s",
+   "êtes venu(e)(s)",
+   "sont venu(e)s"
+  ],
+  "imparfait": [
+   "venais",
+   "venais",
+   "venait",
+   "venions",
+   "veniez",
+   "venaient"
+  ],
+  "futur": [
+   "viendrai",
+   "viendras",
+   "viendra",
+   "viendrons",
+   "viendrez",
+   "viendront"
+  ]
+ },
+ {
+  "inf": "prendre",
+  "en": "to take",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je prends le train pour Nîmes.",
+   "en": "I'm taking the train to Nîmes."
+  },
+  "present": [
+   "prends",
+   "prends",
+   "prend",
+   "prenons",
+   "prenez",
+   "prennent"
+  ],
+  "passe_compose": [
+   "ai pris",
+   "as pris",
+   "a pris",
+   "avons pris",
+   "avez pris",
+   "ont pris"
+  ],
+  "imparfait": [
+   "prenais",
+   "prenais",
+   "prenait",
+   "prenions",
+   "preniez",
+   "prenaient"
+  ],
+  "futur": [
+   "prendrai",
+   "prendras",
+   "prendra",
+   "prendrons",
+   "prendrez",
+   "prendront"
+  ]
+ },
+ {
+  "inf": "dire",
+  "en": "to say, to tell",
+  "noot": "irregular; watch out: vous dites",
+  "vb": {
+   "fr": "Qu'est-ce que vous dites ?",
+   "en": "What are you saying?"
+  },
+  "present": [
+   "dis",
+   "dis",
+   "dit",
+   "disons",
+   "dites",
+   "disent"
+  ],
+  "passe_compose": [
+   "ai dit",
+   "as dit",
+   "a dit",
+   "avons dit",
+   "avez dit",
+   "ont dit"
+  ],
+  "imparfait": [
+   "disais",
+   "disais",
+   "disait",
+   "disions",
+   "disiez",
+   "disaient"
+  ],
+  "futur": [
+   "dirai",
+   "diras",
+   "dira",
+   "dirons",
+   "direz",
+   "diront"
+  ]
+ },
+ {
+  "inf": "savoir",
+  "en": "to know (a fact), to know how to",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je ne sais pas.",
+   "en": "I don't know."
+  },
+  "present": [
+   "sais",
+   "sais",
+   "sait",
+   "savons",
+   "savez",
+   "savent"
+  ],
+  "passe_compose": [
+   "ai su",
+   "as su",
+   "a su",
+   "avons su",
+   "avez su",
+   "ont su"
+  ],
+  "imparfait": [
+   "savais",
+   "savais",
+   "savait",
+   "savions",
+   "saviez",
+   "savaient"
+  ],
+  "futur": [
+   "saurai",
+   "sauras",
+   "saura",
+   "saurons",
+   "saurez",
+   "sauront"
+  ]
+ },
+ {
+  "inf": "voir",
+  "en": "to see",
+  "noot": "irregular",
+  "vb": {
+   "fr": "On se voit demain ?",
+   "en": "See you tomorrow?"
+  },
+  "present": [
+   "vois",
+   "vois",
+   "voit",
+   "voyons",
+   "voyez",
+   "voient"
+  ],
+  "passe_compose": [
+   "ai vu",
+   "as vu",
+   "a vu",
+   "avons vu",
+   "avez vu",
+   "ont vu"
+  ],
+  "imparfait": [
+   "voyais",
+   "voyais",
+   "voyait",
+   "voyions",
+   "voyiez",
+   "voyaient"
+  ],
+  "futur": [
+   "verrai",
+   "verras",
+   "verra",
+   "verrons",
+   "verrez",
+   "verront"
+  ]
+ },
+ {
+  "inf": "mettre",
+  "en": "to put, to put on",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Mettez votre signature ici.",
+   "en": "Sign here."
+  },
+  "present": [
+   "mets",
+   "mets",
+   "met",
+   "mettons",
+   "mettez",
+   "mettent"
+  ],
+  "passe_compose": [
+   "ai mis",
+   "as mis",
+   "a mis",
+   "avons mis",
+   "avez mis",
+   "ont mis"
+  ],
+  "imparfait": [
+   "mettais",
+   "mettais",
+   "mettait",
+   "mettions",
+   "mettiez",
+   "mettaient"
+  ],
+  "futur": [
+   "mettrai",
+   "mettras",
+   "mettra",
+   "mettrons",
+   "mettrez",
+   "mettront"
+  ]
+ },
+ {
+  "inf": "parler",
+  "en": "to speak",
+  "noot": "regular -er verb: the model for most verbs",
+  "vb": {
+   "fr": "Vous parlez anglais ?",
+   "en": "Do you speak English?"
+  },
+  "present": [
+   "parle",
+   "parles",
+   "parle",
+   "parlons",
+   "parlez",
+   "parlent"
+  ],
+  "passe_compose": [
+   "ai parlé",
+   "as parlé",
+   "a parlé",
+   "avons parlé",
+   "avez parlé",
+   "ont parlé"
+  ],
+  "imparfait": [
+   "parlais",
+   "parlais",
+   "parlait",
+   "parlions",
+   "parliez",
+   "parlaient"
+  ],
+  "futur": [
+   "parlerai",
+   "parleras",
+   "parlera",
+   "parlerons",
+   "parlerez",
+   "parleront"
+  ]
+ },
+ {
+  "inf": "manger",
+  "en": "to eat",
+  "noot": "-ger verb: nous mangeons (keeps the e)",
+  "vb": {
+   "fr": "On mange à midi et demi.",
+   "en": "We eat at half past twelve."
+  },
+  "present": [
+   "mange",
+   "manges",
+   "mange",
+   "mangeons",
+   "mangez",
+   "mangent"
+  ],
+  "passe_compose": [
+   "ai mangé",
+   "as mangé",
+   "a mangé",
+   "avons mangé",
+   "avez mangé",
+   "ont mangé"
+  ],
+  "imparfait": [
+   "mangeais",
+   "mangeais",
+   "mangeait",
+   "mangions",
+   "mangiez",
+   "mangeaient"
+  ],
+  "futur": [
+   "mangerai",
+   "mangeras",
+   "mangera",
+   "mangerons",
+   "mangerez",
+   "mangeront"
+  ]
+ },
+ {
+  "inf": "acheter",
+  "en": "to buy",
+  "noot": "-eter verb with è",
+  "vb": {
+   "fr": "Nous avons acheté une maison.",
+   "en": "We've bought a house."
+  },
+  "present": [
+   "achète",
+   "achètes",
+   "achète",
+   "achetons",
+   "achetez",
+   "achètent"
+  ],
+  "passe_compose": [
+   "ai acheté",
+   "as acheté",
+   "a acheté",
+   "avons acheté",
+   "avez acheté",
+   "ont acheté"
+  ],
+  "imparfait": [
+   "achetais",
+   "achetais",
+   "achetait",
+   "achetions",
+   "achetiez",
+   "achetaient"
+  ],
+  "futur": [
+   "achèterai",
+   "achèteras",
+   "achètera",
+   "achèterons",
+   "achèterez",
+   "achèteront"
+  ]
+ },
+ {
+  "inf": "appeler",
+  "en": "to call, to phone",
+  "noot": "double l: j'appelle, nous appelons",
+  "vb": {
+   "fr": "Je vous appelle demain.",
+   "en": "I'll call you tomorrow."
+  },
+  "present": [
+   "appelle",
+   "appelles",
+   "appelle",
+   "appelons",
+   "appelez",
+   "appellent"
+  ],
+  "passe_compose": [
+   "ai appelé",
+   "as appelé",
+   "a appelé",
+   "avons appelé",
+   "avez appelé",
+   "ont appelé"
+  ],
+  "imparfait": [
+   "appelais",
+   "appelais",
+   "appelait",
+   "appelions",
+   "appeliez",
+   "appelaient"
+  ],
+  "futur": [
+   "appellerai",
+   "appelleras",
+   "appellera",
+   "appellerons",
+   "appellerez",
+   "appelleront"
+  ]
+ },
+ {
+  "inf": "payer",
+  "en": "to pay",
+  "noot": "y becomes i (je paie) or stays y (je paye): both are correct",
+  "vb": {
+   "fr": "Je peux payer par carte ?",
+   "en": "Can I pay by card?"
+  },
+  "present": [
+   "paie",
+   "paies",
+   "paie",
+   "payons",
+   "payez",
+   "paient"
+  ],
+  "passe_compose": [
+   "ai payé",
+   "as payé",
+   "a payé",
+   "avons payé",
+   "avez payé",
+   "ont payé"
+  ],
+  "imparfait": [
+   "payais",
+   "payais",
+   "payait",
+   "payions",
+   "payiez",
+   "payaient"
+  ],
+  "futur": [
+   "paierai",
+   "paieras",
+   "paiera",
+   "paierons",
+   "paierez",
+   "paieront"
+  ]
+ },
+ {
+  "inf": "finir",
+  "en": "to finish",
+  "noot": "regular -ir verb (with -iss-)",
+  "vb": {
+   "fr": "Le travail finit à 17 heures.",
+   "en": "Work finishes at 5 pm."
+  },
+  "present": [
+   "finis",
+   "finis",
+   "finit",
+   "finissons",
+   "finissez",
+   "finissent"
+  ],
+  "passe_compose": [
+   "ai fini",
+   "as fini",
+   "a fini",
+   "avons fini",
+   "avez fini",
+   "ont fini"
+  ],
+  "imparfait": [
+   "finissais",
+   "finissais",
+   "finissait",
+   "finissions",
+   "finissiez",
+   "finissaient"
+  ],
+  "futur": [
+   "finirai",
+   "finiras",
+   "finira",
+   "finirons",
+   "finirez",
+   "finiront"
+  ]
+ },
+ {
+  "inf": "partir",
+  "en": "to leave",
+  "noot": "irregular, passé composé with être",
+  "vb": {
+   "fr": "Nous partons en vacances.",
+   "en": "We're going on holiday."
+  },
+  "present": [
+   "pars",
+   "pars",
+   "part",
+   "partons",
+   "partez",
+   "partent"
+  ],
+  "passe_compose": [
+   "suis parti(e)",
+   "es parti(e)",
+   "est parti(e)",
+   "sommes parti(e)s",
+   "êtes parti(e)(s)",
+   "sont parti(e)s"
+  ],
+  "imparfait": [
+   "partais",
+   "partais",
+   "partait",
+   "partions",
+   "partiez",
+   "partaient"
+  ],
+  "futur": [
+   "partirai",
+   "partiras",
+   "partira",
+   "partirons",
+   "partirez",
+   "partiront"
+  ]
+ },
+ {
+  "inf": "connaître",
+  "en": "to know (people, places)",
+  "noot": "irregular: knowing people and places (savoir = knowing facts)",
+  "vb": {
+   "fr": "Vous connaissez un bon garage ?",
+   "en": "Do you know a good garage?"
+  },
+  "present": [
+   "connais",
+   "connais",
+   "connaît",
+   "connaissons",
+   "connaissez",
+   "connaissent"
+  ],
+  "passe_compose": [
+   "ai connu",
+   "as connu",
+   "a connu",
+   "avons connu",
+   "avez connu",
+   "ont connu"
+  ],
+  "imparfait": [
+   "connaissais",
+   "connaissais",
+   "connaissait",
+   "connaissions",
+   "connaissiez",
+   "connaissaient"
+  ],
+  "futur": [
+   "connaîtrai",
+   "connaîtras",
+   "connaîtra",
+   "connaîtrons",
+   "connaîtrez",
+   "connaîtront"
+  ]
+ },
+ {
+  "inf": "comprendre",
+  "en": "to understand",
+  "noot": "conjugated like prendre",
+  "vb": {
+   "fr": "Je ne comprends pas ce courrier.",
+   "en": "I don't understand this letter."
+  },
+  "present": [
+   "comprends",
+   "comprends",
+   "comprend",
+   "comprenons",
+   "comprenez",
+   "comprennent"
+  ],
+  "passe_compose": [
+   "ai compris",
+   "as compris",
+   "a compris",
+   "avons compris",
+   "avez compris",
+   "ont compris"
+  ],
+  "imparfait": [
+   "comprenais",
+   "comprenais",
+   "comprenait",
+   "comprenions",
+   "compreniez",
+   "comprenaient"
+  ],
+  "futur": [
+   "comprendrai",
+   "comprendras",
+   "comprendra",
+   "comprendrons",
+   "comprendrez",
+   "comprendront"
+  ]
+ },
+ {
+  "inf": "écrire",
+  "en": "to write",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Pouvez-vous l'écrire ?",
+   "en": "Could you write it down?"
+  },
+  "present": [
+   "écris",
+   "écris",
+   "écrit",
+   "écrivons",
+   "écrivez",
+   "écrivent"
+  ],
+  "passe_compose": [
+   "ai écrit",
+   "as écrit",
+   "a écrit",
+   "avons écrit",
+   "avez écrit",
+   "ont écrit"
+  ],
+  "imparfait": [
+   "écrivais",
+   "écrivais",
+   "écrivait",
+   "écrivions",
+   "écriviez",
+   "écrivaient"
+  ],
+  "futur": [
+   "écrirai",
+   "écriras",
+   "écrira",
+   "écrirons",
+   "écrirez",
+   "écriront"
+  ]
+ },
+ {
+  "inf": "lire",
+  "en": "to read",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je lis le journal tous les matins.",
+   "en": "I read the paper every morning."
+  },
+  "present": [
+   "lis",
+   "lis",
+   "lit",
+   "lisons",
+   "lisez",
+   "lisent"
+  ],
+  "passe_compose": [
+   "ai lu",
+   "as lu",
+   "a lu",
+   "avons lu",
+   "avez lu",
+   "ont lu"
+  ],
+  "imparfait": [
+   "lisais",
+   "lisais",
+   "lisait",
+   "lisions",
+   "lisiez",
+   "lisaient"
+  ],
+  "futur": [
+   "lirai",
+   "liras",
+   "lira",
+   "lirons",
+   "lirez",
+   "liront"
+  ]
+ },
+ {
+  "inf": "boire",
+  "en": "to drink",
+  "noot": "irregular",
+  "vb": {
+   "fr": "On boit un verre ?",
+   "en": "Shall we have a drink?"
+  },
+  "present": [
+   "bois",
+   "bois",
+   "boit",
+   "buvons",
+   "buvez",
+   "boivent"
+  ],
+  "passe_compose": [
+   "ai bu",
+   "as bu",
+   "a bu",
+   "avons bu",
+   "avez bu",
+   "ont bu"
+  ],
+  "imparfait": [
+   "buvais",
+   "buvais",
+   "buvait",
+   "buvions",
+   "buviez",
+   "buvaient"
+  ],
+  "futur": [
+   "boirai",
+   "boiras",
+   "boira",
+   "boirons",
+   "boirez",
+   "boiront"
+  ]
+ },
+ {
+  "inf": "ouvrir",
+  "en": "to open",
+  "noot": "ends in -ir but conjugated like an -er verb in the present",
+  "vb": {
+   "fr": "La mairie ouvre à neuf heures.",
+   "en": "The town hall opens at nine."
+  },
+  "present": [
+   "ouvre",
+   "ouvres",
+   "ouvre",
+   "ouvrons",
+   "ouvrez",
+   "ouvrent"
+  ],
+  "passe_compose": [
+   "ai ouvert",
+   "as ouvert",
+   "a ouvert",
+   "avons ouvert",
+   "avez ouvert",
+   "ont ouvert"
+  ],
+  "imparfait": [
+   "ouvrais",
+   "ouvrais",
+   "ouvrait",
+   "ouvrions",
+   "ouvriez",
+   "ouvraient"
+  ],
+  "futur": [
+   "ouvrirai",
+   "ouvriras",
+   "ouvrira",
+   "ouvrirons",
+   "ouvrirez",
+   "ouvriront"
+  ]
+ },
+ {
+  "inf": "recevoir",
+  "en": "to receive",
+  "noot": "irregular: ç before o and u",
+  "vb": {
+   "fr": "J'ai reçu un avis de passage.",
+   "en": "I've received a \"sorry we missed you\" card."
+  },
+  "present": [
+   "reçois",
+   "reçois",
+   "reçoit",
+   "recevons",
+   "recevez",
+   "reçoivent"
+  ],
+  "passe_compose": [
+   "ai reçu",
+   "as reçu",
+   "a reçu",
+   "avons reçu",
+   "avez reçu",
+   "ont reçu"
+  ],
+  "imparfait": [
+   "recevais",
+   "recevais",
+   "recevait",
+   "recevions",
+   "receviez",
+   "recevaient"
+  ],
+  "futur": [
+   "recevrai",
+   "recevras",
+   "recevra",
+   "recevrons",
+   "recevrez",
+   "recevront"
+  ]
+ },
+ {
+  "inf": "envoyer",
+  "en": "to send",
+  "noot": "irregular future: j'enverrai",
+  "vb": {
+   "fr": "Je vous envoie le document par e-mail.",
+   "en": "I'll email you the document."
+  },
+  "present": [
+   "envoie",
+   "envoies",
+   "envoie",
+   "envoyons",
+   "envoyez",
+   "envoient"
+  ],
+  "passe_compose": [
+   "ai envoyé",
+   "as envoyé",
+   "a envoyé",
+   "avons envoyé",
+   "avez envoyé",
+   "ont envoyé"
+  ],
+  "imparfait": [
+   "envoyais",
+   "envoyais",
+   "envoyait",
+   "envoyions",
+   "envoyiez",
+   "envoyaient"
+  ],
+  "futur": [
+   "enverrai",
+   "enverras",
+   "enverra",
+   "enverrons",
+   "enverrez",
+   "enverront"
+  ]
+ },
+ {
+  "inf": "attendre",
+  "en": "to wait",
+  "noot": "regular -re verb",
+  "vb": {
+   "fr": "J'attends le plombier depuis ce matin.",
+   "en": "I've been waiting for the plumber since this morning."
+  },
+  "present": [
+   "attends",
+   "attends",
+   "attend",
+   "attendons",
+   "attendez",
+   "attendent"
+  ],
+  "passe_compose": [
+   "ai attendu",
+   "as attendu",
+   "a attendu",
+   "avons attendu",
+   "avez attendu",
+   "ont attendu"
+  ],
+  "imparfait": [
+   "attendais",
+   "attendais",
+   "attendait",
+   "attendions",
+   "attendiez",
+   "attendaient"
+  ],
+  "futur": [
+   "attendrai",
+   "attendras",
+   "attendra",
+   "attendrons",
+   "attendrez",
+   "attendront"
+  ]
+ },
+ {
+  "inf": "vendre",
+  "en": "to sell",
+  "noot": "regular -re verb",
+  "vb": {
+   "fr": "Nous vendons notre voiture.",
+   "en": "We're selling our car."
+  },
+  "present": [
+   "vends",
+   "vends",
+   "vend",
+   "vendons",
+   "vendez",
+   "vendent"
+  ],
+  "passe_compose": [
+   "ai vendu",
+   "as vendu",
+   "a vendu",
+   "avons vendu",
+   "avez vendu",
+   "ont vendu"
+  ],
+  "imparfait": [
+   "vendais",
+   "vendais",
+   "vendait",
+   "vendions",
+   "vendiez",
+   "vendaient"
+  ],
+  "futur": [
+   "vendrai",
+   "vendras",
+   "vendra",
+   "vendrons",
+   "vendrez",
+   "vendront"
+  ]
+ },
+ {
+  "inf": "sortir",
+  "en": "to go out",
+  "noot": "irregular, passé composé with être",
+  "vb": {
+   "fr": "On sort ce soir ?",
+   "en": "Shall we go out tonight?"
+  },
+  "present": [
+   "sors",
+   "sors",
+   "sort",
+   "sortons",
+   "sortez",
+   "sortent"
+  ],
+  "passe_compose": [
+   "suis sorti(e)",
+   "es sorti(e)",
+   "est sorti(e)",
+   "sommes sorti(e)s",
+   "êtes sorti(e)(s)",
+   "sont sorti(e)s"
+  ],
+  "imparfait": [
+   "sortais",
+   "sortais",
+   "sortait",
+   "sortions",
+   "sortiez",
+   "sortaient"
+  ],
+  "futur": [
+   "sortirai",
+   "sortiras",
+   "sortira",
+   "sortirons",
+   "sortirez",
+   "sortiront"
+  ]
+ },
+ {
+  "inf": "conduire",
+  "en": "to drive",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je conduis avec un permis britannique.",
+   "en": "I drive on a British licence."
+  },
+  "present": [
+   "conduis",
+   "conduis",
+   "conduit",
+   "conduisons",
+   "conduisez",
+   "conduisent"
+  ],
+  "passe_compose": [
+   "ai conduit",
+   "as conduit",
+   "a conduit",
+   "avons conduit",
+   "avez conduit",
+   "ont conduit"
+  ],
+  "imparfait": [
+   "conduisais",
+   "conduisais",
+   "conduisait",
+   "conduisions",
+   "conduisiez",
+   "conduisaient"
+  ],
+  "futur": [
+   "conduirai",
+   "conduiras",
+   "conduira",
+   "conduirons",
+   "conduirez",
+   "conduiront"
+  ]
+ },
+ {
+  "inf": "croire",
+  "en": "to believe, to think",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Je crois que c'est fermé le lundi.",
+   "en": "I think it's closed on Mondays."
+  },
+  "present": [
+   "crois",
+   "crois",
+   "croit",
+   "croyons",
+   "croyez",
+   "croient"
+  ],
+  "passe_compose": [
+   "ai cru",
+   "as cru",
+   "a cru",
+   "avons cru",
+   "avez cru",
+   "ont cru"
+  ],
+  "imparfait": [
+   "croyais",
+   "croyais",
+   "croyait",
+   "croyions",
+   "croyiez",
+   "croyaient"
+  ],
+  "futur": [
+   "croirai",
+   "croiras",
+   "croira",
+   "croirons",
+   "croirez",
+   "croiront"
+  ]
+ },
+ {
+  "inf": "vivre",
+  "en": "to live",
+  "noot": "irregular",
+  "vb": {
+   "fr": "Nous vivons dans le Gard depuis 2016.",
+   "en": "We've lived in the Gard since 2016."
+  },
+  "present": [
+   "vis",
+   "vis",
+   "vit",
+   "vivons",
+   "vivez",
+   "vivent"
+  ],
+  "passe_compose": [
+   "ai vécu",
+   "as vécu",
+   "a vécu",
+   "avons vécu",
+   "avez vécu",
+   "ont vécu"
+  ],
+  "imparfait": [
+   "vivais",
+   "vivais",
+   "vivait",
+   "vivions",
+   "viviez",
+   "vivaient"
+  ],
+  "futur": [
+   "vivrai",
+   "vivras",
+   "vivra",
+   "vivrons",
+   "vivrez",
+   "vivront"
+  ]
+ },
+ {
+  "inf": "habiter",
+  "en": "to live (somewhere)",
+  "noot": "regular -er verb",
+  "vb": {
+   "fr": "J'habite à Cardet.",
+   "en": "I live in Cardet."
+  },
+  "present": [
+   "habite",
+   "habites",
+   "habite",
+   "habitons",
+   "habitez",
+   "habitent"
+  ],
+  "passe_compose": [
+   "ai habité",
+   "as habité",
+   "a habité",
+   "avons habité",
+   "avez habité",
+   "ont habité"
+  ],
+  "imparfait": [
+   "habitais",
+   "habitais",
+   "habitait",
+   "habitions",
+   "habitiez",
+   "habitaient"
+  ],
+  "futur": [
+   "habiterai",
+   "habiteras",
+   "habitera",
+   "habiterons",
+   "habiterez",
+   "habiteront"
+  ]
+ },
+ {
+  "inf": "travailler",
+  "en": "to work",
+  "noot": "regular -er verb",
+  "vb": {
+   "fr": "Je travaille à mon compte.",
+   "en": "I'm self-employed."
+  },
+  "present": [
+   "travaille",
+   "travailles",
+   "travaille",
+   "travaillons",
+   "travaillez",
+   "travaillent"
+  ],
+  "passe_compose": [
+   "ai travaillé",
+   "as travaillé",
+   "a travaillé",
+   "avons travaillé",
+   "avez travaillé",
+   "ont travaillé"
+  ],
+  "imparfait": [
+   "travaillais",
+   "travaillais",
+   "travaillait",
+   "travaillions",
+   "travailliez",
+   "travaillaient"
+  ],
+  "futur": [
+   "travaillerai",
+   "travailleras",
+   "travaillera",
+   "travaillerons",
+   "travaillerez",
+   "travailleront"
+  ]
+ },
+ {
+  "inf": "chercher",
+  "en": "to look for",
+  "noot": "regular -er verb",
+  "vb": {
+   "fr": "Je cherche la boulangerie.",
+   "en": "I'm looking for the bakery."
+  },
+  "present": [
+   "cherche",
+   "cherches",
+   "cherche",
+   "cherchons",
+   "cherchez",
+   "cherchent"
+  ],
+  "passe_compose": [
+   "ai cherché",
+   "as cherché",
+   "a cherché",
+   "avons cherché",
+   "avez cherché",
+   "ont cherché"
+  ],
+  "imparfait": [
+   "cherchais",
+   "cherchais",
+   "cherchait",
+   "cherchions",
+   "cherchiez",
+   "cherchaient"
+  ],
+  "futur": [
+   "chercherai",
+   "chercheras",
+   "cherchera",
+   "chercherons",
+   "chercherez",
+   "chercheront"
+  ]
+ },
+ {
+  "inf": "trouver",
+  "en": "to find",
+  "noot": "regular -er verb",
+  "vb": {
+   "fr": "Je ne trouve pas mes clés.",
+   "en": "I can't find my keys."
+  },
+  "present": [
+   "trouve",
+   "trouves",
+   "trouve",
+   "trouvons",
+   "trouvez",
+   "trouvent"
+  ],
+  "passe_compose": [
+   "ai trouvé",
+   "as trouvé",
+   "a trouvé",
+   "avons trouvé",
+   "avez trouvé",
+   "ont trouvé"
+  ],
+  "imparfait": [
+   "trouvais",
+   "trouvais",
+   "trouvait",
+   "trouvions",
+   "trouviez",
+   "trouvaient"
+  ],
+  "futur": [
+   "trouverai",
+   "trouveras",
+   "trouvera",
+   "trouverons",
+   "trouverez",
+   "trouveront"
+  ]
+ },
+ {
+  "inf": "commencer",
+  "en": "to begin, to start",
+  "noot": "-cer verb: nous commençons (with ç)",
+  "vb": {
+   "fr": "Les travaux commencent lundi.",
+   "en": "The work starts on Monday."
+  },
+  "present": [
+   "commence",
+   "commences",
+   "commence",
+   "commençons",
+   "commencez",
+   "commencent"
+  ],
+  "passe_compose": [
+   "ai commencé",
+   "as commencé",
+   "a commencé",
+   "avons commencé",
+   "avez commencé",
+   "ont commencé"
+  ],
+  "imparfait": [
+   "commençais",
+   "commençais",
+   "commençait",
+   "commencions",
+   "commenciez",
+   "commençaient"
+  ],
+  "futur": [
+   "commencerai",
+   "commenceras",
+   "commencera",
+   "commencerons",
+   "commencerez",
+   "commenceront"
+  ]
+ },
+ {
+  "inf": "se lever",
+  "en": "to get up",
+  "noot": "reflexive, passé composé with être",
+  "vb": {
+   "fr": "Je me lève à sept heures.",
+   "en": "I get up at seven."
+  },
+  "present": [
+   "me lève",
+   "te lèves",
+   "se lève",
+   "nous levons",
+   "vous levez",
+   "se lèvent"
+  ],
+  "passe_compose": [
+   "me suis levé(e)",
+   "t'es levé(e)",
+   "s'est levé(e)",
+   "nous sommes levé(e)s",
+   "vous êtes levé(e)(s)",
+   "se sont levé(e)s"
+  ],
+  "imparfait": [
+   "me levais",
+   "te levais",
+   "se levait",
+   "nous levions",
+   "vous leviez",
+   "se levaient"
+  ],
+  "futur": [
+   "me lèverai",
+   "te lèveras",
+   "se lèvera",
+   "nous lèverons",
+   "vous lèverez",
+   "se lèveront"
+  ]
+ },
+ {
+  "inf": "falloir",
+  "en": "must, to be necessary (il faut)",
+  "noot": "only with « il »: il faut = it is necessary, you have to",
+  "vb": {
+   "fr": "Il faut prendre rendez-vous.",
+   "en": "You need to make an appointment."
+  },
+  "present": [
+   "-",
+   "-",
+   "faut",
+   "-",
+   "-",
+   "-"
+  ],
+  "passe_compose": [
+   "-",
+   "-",
+   "a fallu",
+   "-",
+   "-",
+   "-"
+  ],
+  "imparfait": [
+   "-",
+   "-",
+   "fallait",
+   "-",
+   "-",
+   "-"
+  ],
+  "futur": [
+   "-",
+   "-",
+   "faudra",
+   "-",
+   "-",
+   "-"
+  ],
+  "impersoneel": true
+ }
+]

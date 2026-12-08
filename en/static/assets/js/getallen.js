@@ -1,0 +1,116 @@
+import { esc, speak } from "./store.js";
+const el = document.getElementById("getallen");
+
+// Getal naar Franse woorden (huidige schrijfwijze met koppeltekens, regels van 1990).
+const U = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze", "treize", "quatorze", "quinze", "seize", "dix-sept", "dix-huit", "dix-neuf"];
+const T = { 2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante" };
+function below100(n) {
+  if (n < 20) return U[n];
+  if (n < 70) {
+    const t = Math.floor(n / 10), u = n % 10;
+    return T[t] + (u === 0 ? "" : u === 1 ? "-et-un" : "-" + U[u]);
+  }
+  if (n < 80) return n === 71 ? "soixante-et-onze" : "soixante-" + U[n - 60];
+  if (n === 80) return "quatre-vingts";
+  return "quatre-vingt-" + U[n - 80];
+}
+function below1000(n) {
+  if (n < 100) return below100(n);
+  const h = Math.floor(n / 100), r = n % 100;
+  const head = h === 1 ? "cent" : U[h] + "-cent" + (r === 0 ? "s" : "");
+  return r === 0 ? head : head + "-" + below100(r);
+}
+export function nombre(n) {
+  if (n < 1000) return below1000(n);
+  if (n < 1000000) {
+    const th = Math.floor(n / 1000), r = n % 1000;
+    let head = th === 1 ? "mille" : below1000(th).replace(/s$/, "") + "-mille";
+    return r === 0 ? head : head + "-" + below1000(r);
+  }
+  const m = Math.floor(n / 1000000), r = n % 1000000;
+  const head = (m === 1 ? "un million" : below1000(m) + " millions");
+  return r === 0 ? head : head + " " + nombre(r);
+}
+
+// Klok
+const HOURS = (h) => (h === 0 ? "minuit" : h === 12 ? "midi" : nombre(h) + (h === 1 ? " heure" : " heures"));
+function formeel(h, m) { return `${h === 0 ? "zéro heure" : nombre(h) + (h === 1 ? " heure" : " heures")}${m ? " " + nombre(m) : ""}`; }
+function informeel(h, m) {
+  let hh = h % 12, next = (h + 1) % 12;
+  const name = (x, real) => (real === 0 ? "minuit" : real === 12 ? "midi" : nombre(x === 0 ? 12 : x) + (x === 1 ? " heure" : " heures"));
+  if (m === 0) return name(hh, h);
+  if (m === 15) return name(hh, h) + " et quart";
+  if (m === 30) return name(hh, h) + (h === 0 || h === 12 ? " et demi" : " et demie");
+  if (m === 45) return name(next, (h + 1) % 24) + " moins le quart";
+  if (m < 30) return name(hh, h) + " " + nombre(m);
+  return name(next, (h + 1) % 24) + " moins " + nombre(60 - m);
+}
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const pad = (n) => String(n).padStart(2, "0");
+
+el.innerHTML = `
+<section class="phrase-group">
+  <h2>Numbers</h2>
+  <p class="legend">Type a number and see (and hear) how to say it in French. Watch out for 70 (soixante-dix, "sixty-ten"), 80 (quatre-vingts, "four-twenties") and 90 (quatre-vingt-dix, "four-twenties-ten"). In Belgium and Switzerland they say septante and nonante, but not in France.</p>
+  <div class="tool-bar"><label class="sr" for="nr">Number</label><input id="nr" type="search" inputmode="numeric" placeholder="For example 1975 or 96" autocomplete="off"></div>
+  <p class="quiz-word" id="nr-out" style="font-size:30px" lang="fr" aria-live="polite"></p>
+  <div class="quiz" style="text-align:left;max-width:none;margin-top:18px">
+    <p class="eyebrow">Practice: which number do you hear?</p>
+    <div class="tool-bar" style="margin-top:12px"><button class="btn btn-rouge btn-small" type="button" data-nr-play>🔊 Play a number</button><input id="nr-guess" type="search" inputmode="numeric" placeholder="Type the number" style="flex:0 1 200px"><button class="btn btn-line btn-small" type="button" data-nr-check>Check</button></div>
+    <p class="quiz-feedback" id="nr-fb" aria-live="polite"></p>
+  </div>
+</section>
+<section class="phrase-group">
+  <h2>Telling the time</h2>
+  <p class="legend">In official situations (trains, appointments, the radio) the French use the 24-hour clock. In everyday life you often hear the 12-hour form, with <em>et quart</em> (quarter past), <em>et demie</em> (half past) and <em>moins le quart</em> (quarter to).</p>
+  <div class="quiz" style="max-width:none">
+    <p class="quiz-word" id="klok-cijfers">--:--</p>
+    <p class="phrase-fr" id="klok-formeel" lang="fr"></p>
+    <p class="phrase-nl" id="klok-informeel" lang="fr"></p>
+    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-klok>New time</button><button class="btn btn-line btn-small" type="button" data-klok-say>🔊 Listen</button></div>
+  </div>
+</section>
+<section class="phrase-group">
+  <h2>Phone numbers</h2>
+  <p class="legend">A French number has 10 digits and is read out in pairs: 06 12 34 56 78 is <em>zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit</em>. Mobile numbers start with 06 or 07.</p>
+  <div class="quiz" style="max-width:none">
+    <p class="quiz-word" id="tel-cijfers"></p>
+    <p class="phrase-fr" id="tel-woorden" lang="fr"></p>
+    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-tel>New number</button><button class="btn btn-line btn-small" type="button" data-tel-say>🔊 Listen</button></div>
+  </div>
+</section>`;
+
+const $ = (s) => el.querySelector(s);
+$("#nr").addEventListener("input", (e) => {
+  const n = parseInt(e.target.value.replace(/\D/g, ""), 10);
+  $("#nr-out").textContent = Number.isFinite(n) && n < 1e9 ? nombre(n) : "";
+});
+let secret = null;
+let klok = null, tel = null;
+function newKlok() {
+  const h = rnd(0, 23), m = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55][rnd(0, 11)];
+  klok = { h, m };
+  $("#klok-cijfers").textContent = `${pad(h)}:${pad(m)}`;
+  $("#klok-formeel").textContent = "Formal: " + formeel(h, m);
+  $("#klok-informeel").textContent = "Everyday: " + informeel(h, m) + (h >= 12 ? " (de l'après-midi / du soir)" : h > 0 ? " (du matin)" : "");
+}
+function newTel() {
+  const parts = ["0" + [6, 7, 1, 4][rnd(0, 3)], pad(rnd(0, 99)), pad(rnd(0, 99)), pad(rnd(0, 99)), pad(rnd(0, 99))];
+  tel = parts;
+  $("#tel-cijfers").textContent = parts.join(" ");
+  $("#tel-woorden").textContent = ["zéro " + nombre(+parts[0][1]), ...parts.slice(1).map((p) => (p[0] === "0" ? "zéro " + nombre(+p[1]) : nombre(+p)))].join(", ");
+}
+el.addEventListener("click", (e) => {
+  if (e.target.closest("[data-nr-play]")) { secret = rnd(0, 1) ? rnd(60, 99) : rnd(100, 2030); speak(nombre(secret)); $("#nr-fb").textContent = ""; $("#nr-guess").value = ""; $("#nr-guess").focus(); }
+  if (e.target.closest("[data-nr-check]")) {
+    if (secret === null) return;
+    const g = parseInt($("#nr-guess").value, 10), fb = $("#nr-fb"), ok = g === secret;
+    fb.className = "quiz-feedback " + (ok ? "ok" : "ko");
+    fb.textContent = ok ? `Correct! ${secret} = ${nombre(secret)}` : `It was ${secret}: ${nombre(secret)}`;
+  }
+  if (e.target.closest("[data-klok]")) newKlok();
+  if (e.target.closest("[data-klok-say]")) speak(informeel(klok.h, klok.m));
+  if (e.target.closest("[data-tel]")) newTel();
+  if (e.target.closest("[data-tel-say]")) speak($("#tel-woorden").textContent);
+});
+newKlok(); newTel();

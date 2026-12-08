@@ -1,0 +1,22 @@
+{
+  // Cloudflare Worker for midifrance.com (English sister site). Same repo, same Worker code
+  // (worker/index.js), but its own build (npm run build:en → dist-en/) and its own settings.
+  // In Cloudflare: Workers & Pages → Create → Import a repository → this repo, with
+  //   Build command:  npm run build:en
+  //   Deploy command: npx wrangler deploy --config wrangler.en.jsonc
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "midifrance",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  // MAILERLITE_GROUP_ID = group "Midi France (EN)". MAILERLITE_API_KEY is a secret set in the dashboard.
+  "keep_vars": true,
+  "vars": { "HOOFDDOMEIN": "midifrance.com", "TAAL": "en", "MAILERLITE_GROUP_ID": "206326174532503495" },
+  "assets": {
+    "directory": "./dist-en",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": true
+  },
+  "observability": { "enabled": true }
+}

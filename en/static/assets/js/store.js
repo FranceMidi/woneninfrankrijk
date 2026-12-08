@@ -1,0 +1,75 @@
+// Saved words: always local (localStorage), synced with Supabase when you're logged in.
+// Shared Supabase project with woneninfrankrijk.fr: the column "nl" holds the translation, here in English.
+const KEY = "mf-words";
+const cfg = window.WIF_CONFIG || {};
+export const supabaseEnabled = Boolean(cfg.supabaseUrl && cfg.supabaseAnonKey);
+
+let clientPromise = null;
+export function getClient() {
+  if (!supabaseEnabled) return Promise.resolve(null);
+  if (!clientPromise) {
+    clientPromise = import("https://esm.sh/@supabase/supabase-js@2").then(({ createClient }) =>
+      createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: true, detectSessionInUrl: true } })
+    );
+  }
+  return clientPromise;
+}
+
+export async function getUser() {
+  const sb = await getClient();
+  if (!sb) return null;
+  const { data } = await sb.auth.getSession();
+  return data.session?.user ?? null;
+}
+
+const readLocal = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
+const writeLocal = (list) => localStorage.setItem(KEY, JSON.stringify(list));
+
+export async function listWords() {
+  const user = await getUser();
+  if (!user) return readLocal();
+  const sb = await getClient();
+  const { data, error } = await sb.from("saved_words").select("fr, nl, gender, created_at").order("created_at", { ascending: false });
+  if (error) { console.warn(error); return readLocal(); }
+  const list = data.map(({ nl, ...r }) => ({ ...r, en: nl }));
+  writeLocal(list);
+  return list;
+}
+
+export function isSavedLocal(fr) { return readLocal().some((w) => w.fr === fr); }
+
+export async function toggleWord(word) {
+  const list = readLocal();
+  const exists = list.some((w) => w.fr === word.fr);
+  const next = exists ? list.filter((w) => w.fr !== word.fr) : [{ fr: word.fr, en: word.en, gender: word.g || null, created_at: new Date().toISOString() }, ...list];
+  writeLocal(next);
+  const user = await getUser();
+  if (user) {
+    const sb = await getClient();
+    if (exists) await sb.from("saved_words").delete().eq("fr", word.fr);
+    else await sb.from("saved_words").upsert({ fr: word.fr, nl: word.en, gender: word.g || null }, { onConflict: "user_id,fr" });
+  }
+  return !exists;
+}
+
+// After logging in: take locally saved words into the account.
+export async function syncLocalToAccount() {
+  const user = await getUser();
+  if (!user) return;
+  const local = readLocal();
+  if (!local.length) return;
+  const sb = await getClient();
+  await sb.from("saved_words").upsert(local.map(({ fr, en, gender }) => ({ fr, nl: en, gender })), { onConflict: "user_id,fr" });
+}
+
+export function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "fr-FR";
+  u.rate = 0.9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+export const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+export const norm = (s = "") => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
