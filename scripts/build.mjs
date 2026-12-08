@@ -118,10 +118,11 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/over/">Over deze gids</a> <a href="${FM}/privacy.html">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
+  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
 </footer>
 <script src="/assets/js/config.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/account.js?v=${BUILD_ID}"></script>
+<script type="module" src="/assets/js/nieuwsbrief.js?v=${BUILD_ID}"></script>
 ${scripts.map((s) => `<script type="module" src="${s}?v=${BUILD_ID}"></script>`).join("\n")}
 </body>
 </html>`;
@@ -149,6 +150,24 @@ function loadArticles() {
   return out.sort((a, b) => (a.volgorde ?? 99) - (b.volgorde ?? 99) || a.title.localeCompare(b.title, "nl"));
 }
 
+// Nieuwsbriefblok (MailerLite via /api/nieuwsbrief). Toestemmingsvakje nooit vooraf aangevinkt.
+function nieuwsbrief(bron, { titel = "Blijf op de hoogte", tekst = "Ongeveer één keer per maand: nieuwe gidsen, Franse regels die veranderen en praktische tips van Koen en Bieke uit de Gard. Af en toe ook een aanbod van France Midi." } = {}) {
+  const id = "nb-" + Math.random().toString(36).slice(2, 7);
+  return `<section class="nb" aria-labelledby="${id}-t"><div class="nb-in">
+  <div class="nb-tekst"><p class="eyebrow">Nieuwsbrief</p><h2 id="${id}-t">${titel}</h2><p>${tekst}</p></div>
+  <form class="nb-form" data-nieuwsbrief="${esc(bron)}" novalidate>
+    <div class="nb-velden">
+      <label class="sr" for="${id}-n">Voornaam</label><input id="${id}-n" name="naam" type="text" autocomplete="given-name" placeholder="Voornaam">
+      <label class="sr" for="${id}-e">E-mailadres</label><input id="${id}-e" name="email" type="email" required autocomplete="email" placeholder="jij@voorbeeld.be">
+      <input class="nb-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-rouge" type="submit">Inschrijven</button>
+    </div>
+    <label class="nb-ok"><input type="checkbox" name="toestemming" required><span>Ja, stuur me de nieuwsbrief van Wonen in Frankrijk en France Midi, met tips en af en toe een aanbod. Uitschrijven kan met één klik onderaan elke mail. Lees ons <a href="/privacy/">privacybeleid</a>.</span></label>
+    <p class="nb-msg" aria-live="polite"></p>
+  </form>
+</div></section>`;
+}
+
 function articlePage(a, siblings) {
   const fm = (a.francemidi || [])
     .map((l) => `<li><a href="${l.url.startsWith("http") ? l.url : FM + l.url}">${esc(l.titel)}</a></li>`)
@@ -172,7 +191,8 @@ function articlePage(a, siblings) {
       ${more ? `<div class="box"><p class="box-title">Meer over ${a.cat.name.toLowerCase()}</p><ul>${more}</ul></div>` : ""}
     </aside>
   </div>
-</article>`;
+</article>
+<div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/" + a.slug)}</div>`;
   return layout({
     title: a.title,
     description: a.description,
@@ -238,6 +258,8 @@ function homePage(articles) {
   <div class="head"><p class="eyebrow">Frans leren</p><h2>Taaltools voor elke dag</h2><p>Geen schoolfrans, maar de woorden en zinnen die je echt nodig hebt bij de bakker, de dokter en de notaris. Bewaar woorden in je eigen lijst.</p></div>
   <div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div>
 </div></section>
+
+<section class="block"><div class="wrap">${nieuwsbrief("home")}</div></section>
 
 <section class="block"><div class="wrap fm-band">
   <div>
@@ -325,6 +347,42 @@ write("over/index.html", layout({
 <p>We zijn geen advocaten, notarissen of belastingadviseurs. Voor jouw persoonlijke situatie is de officiële bron, of een professional, altijd beslissend.</p>
 </div></article>`,
 }));
+
+write("nieuwsbrief/index.html", layout({
+  title: "Nieuwsbrief",
+  description: "Schrijf je in op de nieuwsbrief van Wonen in Frankrijk: nieuwe gidsen, regelwijzigingen en tips uit de Gard.",
+  canonical: "/nieuwsbrief/",
+  crumbs: [{ name: "Nieuwsbrief" }],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">✉️ Nieuwsbrief</p><h1>De nieuwsbrief van Wonen in Frankrijk</h1><p class="lead">Franse regels veranderen voortdurend. Wij volgen ze op en sturen je ongeveer één keer per maand wat je moet weten, in gewone taal.</p></div></section>
+<section class="block"><div class="wrap">${nieuwsbrief("nieuwsbrief-pagina", { titel: "Schrijf je gratis in" })}</div></section>`,
+}));
+urls.push("/nieuwsbrief/");
+
+write("privacy/index.html", layout({
+  title: "Privacy",
+  description: "Welke gegevens Wonen in Frankrijk bewaart, waarom, en hoe je ze laat wissen.",
+  canonical: "/privacy/",
+  crumbs: [{ name: "Privacy" }],
+  body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Privacy</p><h1>Privacybeleid</h1><p class="lead">Wonen in Frankrijk is een gids van France Midi. We verzamelen zo weinig mogelijk gegevens, en nooit zonder dat je het weet.</p></header><div class="prose narrow">
+<h2>Wie is verantwoordelijk?</h2>
+<p>France Midi (Koen en Bieke), Cardet, Gard. De wettelijke gegevens staan in de <a href="${FM}/mentions-legales.html">mentions légales</a> van France Midi. Vragen over je gegevens: <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>.</p>
+<h2>Nieuwsbrief</h2>
+<ul>
+<li><b>Wat:</b> je e-mailadres, je voornaam als je die invult, de pagina waar je je inschreef, het tijdstip en je IP-adres als bewijs van je toestemming.</li>
+<li><b>Waarom:</b> om je de nieuwsbrief van Wonen in Frankrijk en France Midi te sturen, met tips en af en toe een aanbod van onze diensten. De rechtsgrond is je <b>toestemming</b>: je vinkt zelf het vakje aan.</li>
+<li><b>Waar:</b> bij MailerLite, onze verzenddienst, een bedrijf gevestigd in de Europese Unie. We verkopen of delen je adres met niemand anders.</li>
+<li><b>Hoe lang:</b> tot je je uitschrijft. Daarna wissen we je gegevens, behalve wat we wettelijk moeten bewaren als bewijs van je eerdere toestemming.</li>
+<li><b>Uitschrijven:</b> met één klik onderaan elke mail, of met een mailtje aan ons.</li>
+</ul>
+<h2>Je woordenlijst en account</h2>
+<p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres en je woordenlijst bij Supabase, om je lijst op al je toestellen te tonen. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
+<h2>Bezoekersstatistieken en cookies</h2>
+<p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden.</p>
+<h2>Je rechten</h2>
+<p>Je kan je gegevens altijd inkijken, laten verbeteren of wissen, en je toestemming intrekken. Mail ons op <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>. Ben je niet tevreden over ons antwoord, dan kan je klacht indienen bij de CNIL (cnil.fr).</p>
+</div></article>`,
+}));
+urls.push("/privacy/");
 
 // Zoekindex + zoekpagina
 write("zoek-index.json", JSON.stringify(articles.map((a) => ({ t: a.title, d: a.description, u: `/${a.cat.slug}/${a.slug}/`, c: a.cat.name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));

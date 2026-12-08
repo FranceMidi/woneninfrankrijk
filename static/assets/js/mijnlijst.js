@@ -12,7 +12,8 @@ async function renderAccount() {
     return;
   }
   box.innerHTML = `<p><b>Je lijst op al je toestellen?</b> Vul je e-mailadres in, je krijgt een link om je aan te melden. Geen wachtwoord nodig.</p>
-    <form data-login><label class="sr" for="mail">E-mailadres</label><input id="mail" type="email" required placeholder="jij@voorbeeld.be"><button class="btn btn-rouge btn-small" type="submit">Stuur me een link</button></form><p class="login-msg" aria-live="polite"></p>`;
+    <form data-login><label class="sr" for="mail">E-mailadres</label><input id="mail" type="email" required placeholder="jij@voorbeeld.be"><button class="btn btn-rouge btn-small" type="submit">Stuur me een link</button>
+    <label class="login-ok"><input type="checkbox" id="nb-optin"><span>Stuur me ook de nieuwsbrief van Wonen in Frankrijk en France Midi (tips en af en toe een aanbod). Uitschrijven kan altijd. <a href="/privacy/">Privacy</a></span></label></form><p class="login-msg" aria-live="polite"></p>`;
 }
 
 box.addEventListener("submit", async (e) => {
@@ -20,6 +21,10 @@ box.addEventListener("submit", async (e) => {
   const sb = await getClient(), mail = box.querySelector("#mail").value, msg = box.querySelector(".login-msg");
   const { error } = await sb.auth.signInWithOtp({ email: mail, options: { emailRedirectTo: location.origin + "/mijn-lijst/" } });
   msg.textContent = error ? "Dat lukte niet: " + error.message : "Kijk in je mailbox en klik op de link.";
+  // Nieuwsbrief alleen als het (niet vooraf aangevinkte) vakje bewust is aangevinkt.
+  if (!error && box.querySelector("#nb-optin")?.checked) {
+    fetch("/api/nieuwsbrief", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: mail, toestemming: true, bron: "account" }) }).catch(() => {});
+  }
 });
 box.addEventListener("click", async (e) => {
   if (e.target.closest("[data-logout]")) { const sb = await getClient(); await sb.auth.signOut(); renderAccount(); renderList(); }

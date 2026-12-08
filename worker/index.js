@@ -1,0 +1,54 @@
+// Cloudflare Worker: serveert de statische site (dist/) en één API-route
+// voor de nieuwsbrief. Inschrijvingen gaan naar MailerLite.
+//
+// Nodige instellingen in Cloudflare (Worker → Settings → Variables and Secrets):
+//   MAILERLITE_API_KEY   (secret)  API-token uit MailerLite → Integrations → API
+//   MAILERLITE_GROUP_ID  (tekst)   ID van de groep "Wonen in Frankrijk"
+//
+// Zonder die instellingen antwoordt de route met 503 en toont het formulier
+// een nette foutmelding.
+
+const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
+const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+async function inschrijven(request, env) {
+  if (request.method !== "POST") return reply(405, { ok: false, fout: "Alleen POST" });
+  const origin = request.headers.get("origin");
+  if (origin && new URL(origin).host !== new URL(request.url).host) return reply(403, { ok: false, fout: "Andere site" });
+
+  let data;
+  try { data = await request.json(); } catch { return reply(400, { ok: false, fout: "Ongeldige aanvraag" }); }
+
+  const email = String(data.email || "").trim().toLowerCase();
+  const naam = String(data.naam || "").trim().slice(0, 80);
+  const bron = String(data.bron || "").trim().slice(0, 120);
+  if (data.website) return reply(200, { ok: true }); // honeypot: bots vullen dit veld in
+  if (!EMAIL_RE.test(email) || email.length > 200) return reply(400, { ok: false, fout: "Dat e-mailadres lijkt niet te kloppen." });
+  if (data.toestemming !== true) return reply(400, { ok: false, fout: "Vink het vakje aan om je in te schrijven." });
+
+  if (!env.MAILERLITE_API_KEY || !env.MAILERLITE_GROUP_ID) return reply(503, { ok: false, fout: "Inschrijven lukt nog niet. Probeer het later opnieuw." });
+
+  const body = {
+    email,
+    groups: [String(env.MAILERLITE_GROUP_ID)],
+    ip_address: request.headers.get("cf-connecting-ip") || undefined,
+    fields: { ...(naam ? { name: naam } : {}), ...(bron ? { bron } : {}) },
+  };
+  const res = await fetch("https://connect.mailerlite.com/api/subscribers", {
+    method: "POST",
+    headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${env.MAILERLITE_API_KEY}` },
+    body: JSON.stringify(body),
+  });
+  if (res.status === 200 || res.status === 201) return reply(200, { ok: true });
+  console.log("MailerLite", res.status, (await res.text()).slice(0, 300));
+  return reply(502, { ok: false, fout: "Er ging iets mis. Probeer het later opnieuw." });
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
+    return env.ASSETS.fetch(request);
+  },
+};
