@@ -4691,5 +4691,319 @@
   "g": null,
   "nl": "vriendelijk, lief",
   "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "climatiseur",
+  "g": "m",
+  "nl": "airco-toestel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "ventilateur",
+  "g": "m",
+  "nl": "ventilator",
+  "cat": "Huis"
+ },
+ {
+  "fr": "moustiquaire",
+  "g": "f",
+  "nl": "muggennet, horre",
+  "cat": "Huis"
+ },
+ {
+  "fr": "diagnostic",
+  "g": "m",
+  "nl": "keuring, diagnose",
+  "cat": "Huis"
+ },
+ {
+  "fr": "étiquette énergie",
+  "g": "f",
+  "nl": "energielabel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "relevé",
+  "g": "m",
+  "nl": "meterstand, uittreksel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "alarme",
+  "g": "f",
+  "nl": "alarm",
+  "cat": "Huis"
+ },
+ {
+  "fr": "syndic",
+  "g": "m",
+  "nl": "syndicus",
+  "cat": "Huis"
+ },
+ {
+  "fr": "copropriété",
+  "g": "f",
+  "nl": "appartementsgebouw met mede-eigendom",
+  "cat": "Huis"
+ },
+ {
+  "fr": "débroussaillage",
+  "g": "m",
+  "nl": "kreupelhout weghalen",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "broyeur",
+  "g": "m",
+  "nl": "versnipperaar",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "paillage",
+  "g": "m",
+  "nl": "mulch, bodembedekking",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "taille-haie",
+  "g": "m",
+  "nl": "heggenschaar",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "arrosage",
+  "g": "m",
+  "nl": "besproeiing",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "récupérateur d'eau",
+  "g": "m",
+  "nl": "regenton",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "déchets verts",
+  "g": "m",
+  "nl": "tuinafval",
+  "cat": "Tuin en gereedschap",
+  "pl": true
+ },
+ {
+  "fr": "changement d'adresse",
+  "g": "m",
+  "nl": "adreswijziging",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "nationalité",
+  "g": "f",
+  "nl": "nationaliteit",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "naturalisation",
+  "g": "f",
+  "nl": "naturalisatie",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "récépissé",
+  "g": "m",
+  "nl": "ontvangstbewijs",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "chéquier",
+  "g": "m",
+  "nl": "chequeboekje",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "demandeur d'emploi",
+  "g": "m",
+  "nl": "werkzoekende",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "allocation",
+  "g": "f",
+  "nl": "uitkering",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "ophtalmologue",
+  "g": "m",
+  "nl": "oogarts",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "monture",
+  "g": "f",
+  "nl": "montuur",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "échographie",
+  "g": "f",
+  "nl": "echografie",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "dépassement d'honoraires",
+  "g": "m",
+  "nl": "ereloonsupplement",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "démangeaison",
+  "g": "f",
+  "nl": "jeuk",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "centre antipoison",
+  "g": "m",
+  "nl": "antigifcentrum",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "retrait de permis",
+  "g": "m",
+  "nl": "intrekking van het rijbewijs",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "casque",
+  "g": "m",
+  "nl": "helm",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "trottinette",
+  "g": "f",
+  "nl": "step",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "grève",
+  "g": "f",
+  "nl": "staking",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "centre de loisirs",
+  "g": "m",
+  "nl": "speelpleinwerking, vrijetijdscentrum",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "assistante maternelle",
+  "g": "f",
+  "nl": "onthaalmoeder",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "moustique tigre",
+  "g": "m",
+  "nl": "tijgermug",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "chenille",
+  "g": "f",
+  "nl": "rups",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "nid",
+  "g": "m",
+  "nl": "nest",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "échange",
+  "g": "m",
+  "nl": "ruil",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "fontaine",
+  "g": "f",
+  "nl": "fontein",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "bal",
+  "g": "m",
+  "nl": "dansfeest",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "baptême",
+  "g": "m",
+  "nl": "doop",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "enterrement",
+  "g": "m",
+  "nl": "begrafenis",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "fermeture",
+  "g": "f",
+  "nl": "sluiting",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "ouverture",
+  "g": "f",
+  "nl": "opening",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "supérette",
+  "g": "f",
+  "nl": "kleine supermarkt",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "chêne vert",
+  "g": "m",
+  "nl": "steeneik",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "pin",
+  "g": "m",
+  "nl": "pijnboom",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "lézard",
+  "g": "m",
+  "nl": "hagedis",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "ruisseau",
+  "g": "m",
+  "nl": "beek",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "gué",
+  "g": "m",
+  "nl": "doorwaadbare plaats",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "vendanges",
+  "g": "f",
+  "nl": "wijnoogst",
+  "cat": "Natuur en dieren",
+  "pl": true
  }
 ]
