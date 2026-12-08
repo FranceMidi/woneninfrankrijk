@@ -1311,5 +1311,3385 @@
   "g": "m",
   "nl": "gsm",
   "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "grenier",
+  "g": "m",
+  "nl": "zolder",
+  "cat": "Huis"
+ },
+ {
+  "fr": "cave",
+  "g": "f",
+  "nl": "kelder",
+  "cat": "Huis"
+ },
+ {
+  "fr": "escalier",
+  "g": "m",
+  "nl": "trap",
+  "cat": "Huis"
+ },
+ {
+  "fr": "couloir",
+  "g": "m",
+  "nl": "gang",
+  "cat": "Huis"
+ },
+ {
+  "fr": "entrée",
+  "g": "f",
+  "nl": "inkom, hal; voorgerecht",
+  "cat": "Huis"
+ },
+ {
+  "fr": "buanderie",
+  "g": "f",
+  "nl": "wasplaats",
+  "cat": "Huis"
+ },
+ {
+  "fr": "terrasse",
+  "g": "f",
+  "nl": "terras",
+  "cat": "Huis"
+ },
+ {
+  "fr": "balcon",
+  "g": "m",
+  "nl": "balkon",
+  "cat": "Huis"
+ },
+ {
+  "fr": "toilettes",
+  "g": "f",
+  "nl": "wc",
+  "cat": "Huis",
+  "pl": true
+ },
+ {
+  "fr": "lavabo",
+  "g": "m",
+  "nl": "wastafel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "douche",
+  "g": "f",
+  "nl": "douche",
+  "cat": "Huis"
+ },
+ {
+  "fr": "baignoire",
+  "g": "f",
+  "nl": "bad (kuip)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "carrelage",
+  "g": "m",
+  "nl": "tegels, tegelvloer",
+  "cat": "Huis"
+ },
+ {
+  "fr": "parquet",
+  "g": "m",
+  "nl": "parket",
+  "cat": "Huis"
+ },
+ {
+  "fr": "tuile",
+  "g": "f",
+  "nl": "dakpan",
+  "cat": "Huis"
+ },
+ {
+  "fr": "gouttière",
+  "g": "f",
+  "nl": "dakgoot",
+  "cat": "Huis"
+ },
+ {
+  "fr": "isolation",
+  "g": "f",
+  "nl": "isolatie",
+  "cat": "Huis"
+ },
+ {
+  "fr": "humidité",
+  "g": "f",
+  "nl": "vochtigheid",
+  "cat": "Huis"
+ },
+ {
+  "fr": "moisissure",
+  "g": "f",
+  "nl": "schimmel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "fissure",
+  "g": "f",
+  "nl": "barst",
+  "cat": "Huis"
+ },
+ {
+  "fr": "serrure",
+  "g": "f",
+  "nl": "slot",
+  "cat": "Huis"
+ },
+ {
+  "fr": "interrupteur",
+  "g": "m",
+  "nl": "lichtschakelaar",
+  "cat": "Huis"
+ },
+ {
+  "fr": "ampoule",
+  "g": "f",
+  "nl": "lamp (peertje)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "disjoncteur",
+  "g": "m",
+  "nl": "zekering, stroomonderbreker",
+  "cat": "Huis"
+ },
+ {
+  "fr": "tableau électrique",
+  "g": "m",
+  "nl": "zekeringkast",
+  "cat": "Huis"
+ },
+ {
+  "fr": "radiateur",
+  "g": "m",
+  "nl": "radiator",
+  "cat": "Huis"
+ },
+ {
+  "fr": "climatisation",
+  "g": "f",
+  "nl": "airco",
+  "cat": "Huis"
+ },
+ {
+  "fr": "pompe à chaleur",
+  "g": "f",
+  "nl": "warmtepomp",
+  "cat": "Huis"
+ },
+ {
+  "fr": "panneau solaire",
+  "g": "m",
+  "nl": "zonnepaneel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "ballon d'eau chaude",
+  "g": "m",
+  "nl": "boiler",
+  "cat": "Huis"
+ },
+ {
+  "fr": "citerne",
+  "g": "f",
+  "nl": "tank (gas, water)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "puits",
+  "g": "m",
+  "nl": "put (water)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "forage",
+  "g": "m",
+  "nl": "boorput",
+  "cat": "Huis"
+ },
+ {
+  "fr": "portail",
+  "g": "m",
+  "nl": "poort",
+  "cat": "Huis"
+ },
+ {
+  "fr": "clôture",
+  "g": "f",
+  "nl": "afsluiting, omheining",
+  "cat": "Huis"
+ },
+ {
+  "fr": "haie",
+  "g": "f",
+  "nl": "haag",
+  "cat": "Huis",
+  "hAspire": true
+ },
+ {
+  "fr": "muret",
+  "g": "m",
+  "nl": "muurtje",
+  "cat": "Huis"
+ },
+ {
+  "fr": "allée",
+  "g": "f",
+  "nl": "oprit, tuinpad",
+  "cat": "Huis"
+ },
+ {
+  "fr": "boîte aux lettres",
+  "g": "f",
+  "nl": "brievenbus",
+  "cat": "Huis"
+ },
+ {
+  "fr": "sonnette",
+  "g": "f",
+  "nl": "deurbel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "interphone",
+  "g": "m",
+  "nl": "parlofoon",
+  "cat": "Huis"
+ },
+ {
+  "fr": "meuble",
+  "g": "m",
+  "nl": "meubel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "armoire",
+  "g": "f",
+  "nl": "kast (kleren)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "placard",
+  "g": "m",
+  "nl": "inbouwkast",
+  "cat": "Huis"
+ },
+ {
+  "fr": "lit",
+  "g": "m",
+  "nl": "bed",
+  "cat": "Huis"
+ },
+ {
+  "fr": "canapé",
+  "g": "m",
+  "nl": "zetel, bank",
+  "cat": "Huis"
+ },
+ {
+  "fr": "table",
+  "g": "f",
+  "nl": "tafel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "chaise",
+  "g": "f",
+  "nl": "stoel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "étagère",
+  "g": "f",
+  "nl": "rek, plank",
+  "cat": "Huis"
+ },
+ {
+  "fr": "tapis",
+  "g": "m",
+  "nl": "tapijt",
+  "cat": "Huis"
+ },
+ {
+  "fr": "rideau",
+  "g": "m",
+  "nl": "gordijn",
+  "cat": "Huis"
+ },
+ {
+  "fr": "miroir",
+  "g": "m",
+  "nl": "spiegel",
+  "cat": "Huis"
+ },
+ {
+  "fr": "lampe",
+  "g": "f",
+  "nl": "lamp",
+  "cat": "Huis"
+ },
+ {
+  "fr": "couverture",
+  "g": "f",
+  "nl": "deken",
+  "cat": "Huis"
+ },
+ {
+  "fr": "oreiller",
+  "g": "m",
+  "nl": "hoofdkussen",
+  "cat": "Huis"
+ },
+ {
+  "fr": "drap",
+  "g": "m",
+  "nl": "laken",
+  "cat": "Huis"
+ },
+ {
+  "fr": "déménagement",
+  "g": "m",
+  "nl": "verhuizing",
+  "cat": "Huis"
+ },
+ {
+  "fr": "carton",
+  "g": "m",
+  "nl": "doos (karton)",
+  "cat": "Huis"
+ },
+ {
+  "fr": "agence immobilière",
+  "g": "f",
+  "nl": "immokantoor",
+  "cat": "Huis"
+ },
+ {
+  "fr": "loyer charges comprises",
+  "g": "m",
+  "nl": "huur inclusief kosten",
+  "cat": "Huis"
+ },
+ {
+  "fr": "colocation",
+  "g": "f",
+  "nl": "samenhuizen",
+  "cat": "Huis"
+ },
+ {
+  "fr": "four",
+  "g": "m",
+  "nl": "oven",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "micro-ondes",
+  "g": "m",
+  "nl": "microgolfoven",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "réfrigérateur",
+  "g": "m",
+  "nl": "koelkast",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "frigo",
+  "g": "m",
+  "nl": "frigo",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "congélateur",
+  "g": "m",
+  "nl": "diepvries",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "lave-vaisselle",
+  "g": "m",
+  "nl": "vaatwasser",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "lave-linge",
+  "g": "m",
+  "nl": "wasmachine",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "sèche-linge",
+  "g": "m",
+  "nl": "droogkast",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "plaque de cuisson",
+  "g": "f",
+  "nl": "kookplaat",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "hotte",
+  "g": "f",
+  "nl": "dampkap",
+  "cat": "Keuken en huishouden",
+  "hAspire": true
+ },
+ {
+  "fr": "casserole",
+  "g": "f",
+  "nl": "kookpot",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "poêle",
+  "g": "f",
+  "nl": "pan (bakpan)",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "assiette",
+  "g": "f",
+  "nl": "bord",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "verre",
+  "g": "m",
+  "nl": "glas",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "tasse",
+  "g": "f",
+  "nl": "kop",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "bol",
+  "g": "m",
+  "nl": "kom",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "couteau",
+  "g": "m",
+  "nl": "mes",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "fourchette",
+  "g": "f",
+  "nl": "vork",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "cuillère",
+  "g": "f",
+  "nl": "lepel",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "nappe",
+  "g": "f",
+  "nl": "tafellaken",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "serviette",
+  "g": "f",
+  "nl": "servet; handdoek",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "éponge",
+  "g": "f",
+  "nl": "spons",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "balai",
+  "g": "m",
+  "nl": "borstel, bezem",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "aspirateur",
+  "g": "m",
+  "nl": "stofzuiger",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "seau",
+  "g": "m",
+  "nl": "emmer",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "lessive",
+  "g": "f",
+  "nl": "waspoeder, de was",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "fer à repasser",
+  "g": "m",
+  "nl": "strijkijzer",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "poubelle jaune",
+  "g": "f",
+  "nl": "gele afvalbak",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "sac-poubelle",
+  "g": "m",
+  "nl": "vuilniszak",
+  "cat": "Keuken en huishouden"
+ },
+ {
+  "fr": "pelouse",
+  "g": "f",
+  "nl": "gazon",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "tondeuse",
+  "g": "f",
+  "nl": "grasmaaier",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "arrosoir",
+  "g": "m",
+  "nl": "gieter",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "tuyau d'arrosage",
+  "g": "m",
+  "nl": "tuinslang",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "potager",
+  "g": "m",
+  "nl": "moestuin",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "graine",
+  "g": "f",
+  "nl": "zaadje",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "arbre",
+  "g": "m",
+  "nl": "boom",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "fleur",
+  "g": "f",
+  "nl": "bloem",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "feuille",
+  "g": "f",
+  "nl": "blad",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "branche",
+  "g": "f",
+  "nl": "tak",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "racine",
+  "g": "f",
+  "nl": "wortel (plant)",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "terre",
+  "g": "f",
+  "nl": "aarde; grond",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "pierre",
+  "g": "f",
+  "nl": "steen",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "bois",
+  "g": "m",
+  "nl": "hout; bos",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "bûche",
+  "g": "f",
+  "nl": "houtblok",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "débroussailleuse",
+  "g": "f",
+  "nl": "bosmaaier",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "tronçonneuse",
+  "g": "f",
+  "nl": "kettingzaag",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "sécateur",
+  "g": "m",
+  "nl": "snoeischaar",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "pelle",
+  "g": "f",
+  "nl": "schop",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "râteau",
+  "g": "m",
+  "nl": "hark",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "brouette",
+  "g": "f",
+  "nl": "kruiwagen",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "échelle",
+  "g": "f",
+  "nl": "ladder",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "marteau",
+  "g": "m",
+  "nl": "hamer",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "clou",
+  "g": "m",
+  "nl": "nagel",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "vis",
+  "g": "f",
+  "nl": "schroef",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "tournevis",
+  "g": "m",
+  "nl": "schroevendraaier",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "perceuse",
+  "g": "f",
+  "nl": "boormachine",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "scie",
+  "g": "f",
+  "nl": "zaag",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "pince",
+  "g": "f",
+  "nl": "tang",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "clé à molette",
+  "g": "f",
+  "nl": "Engelse sleutel",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "colle",
+  "g": "f",
+  "nl": "lijm",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "peinture",
+  "g": "f",
+  "nl": "verf",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "pinceau",
+  "g": "m",
+  "nl": "penseel",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "rouleau",
+  "g": "m",
+  "nl": "verfrol",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "mètre",
+  "g": "m",
+  "nl": "meter, rolmeter",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "ciment",
+  "g": "m",
+  "nl": "cement",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "sable",
+  "g": "m",
+  "nl": "zand",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "brique",
+  "g": "f",
+  "nl": "baksteen",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "parpaing",
+  "g": "m",
+  "nl": "betonblok",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "quincaillerie",
+  "g": "f",
+  "nl": "ijzerwinkel",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "magasin de bricolage",
+  "g": "m",
+  "nl": "doe-het-zelfzaak",
+  "cat": "Tuin en gereedschap"
+ },
+ {
+  "fr": "administration",
+  "g": "f",
+  "nl": "administratie",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "démarche",
+  "g": "f",
+  "nl": "stap, procedure",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "attestation",
+  "g": "f",
+  "nl": "attest",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "certificat",
+  "g": "m",
+  "nl": "certificaat",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "photocopie",
+  "g": "f",
+  "nl": "fotokopie",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "copie",
+  "g": "f",
+  "nl": "kopie",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "original",
+  "g": "m",
+  "nl": "origineel",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "tampon",
+  "g": "m",
+  "nl": "stempel",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "numéro fiscal",
+  "g": "m",
+  "nl": "fiscaal nummer",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "numéro de sécurité sociale",
+  "g": "m",
+  "nl": "rijksregisternummer (Fr. sociaal nummer)",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "revenu",
+  "g": "m",
+  "nl": "inkomen",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "taxe foncière",
+  "g": "f",
+  "nl": "onroerende voorheffing",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "taxe d'habitation",
+  "g": "f",
+  "nl": "woonbelasting",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "TVA",
+  "g": "f",
+  "nl": "btw",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "facture d'électricité",
+  "g": "f",
+  "nl": "elektriciteitsfactuur",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "relevé de compte",
+  "g": "m",
+  "nl": "rekeninguittreksel",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "RIB",
+  "g": "m",
+  "nl": "bankgegevens (IBAN-document)",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "carte bancaire",
+  "g": "f",
+  "nl": "bankkaart",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "distributeur",
+  "g": "m",
+  "nl": "geldautomaat",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "code secret",
+  "g": "m",
+  "nl": "pincode",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "espèces",
+  "g": "f",
+  "nl": "cash",
+  "cat": "Administratie",
+  "pl": true
+ },
+ {
+  "fr": "somme",
+  "g": "f",
+  "nl": "bedrag",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "remboursement anticipé",
+  "g": "m",
+  "nl": "vervroegde terugbetaling",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "prêt",
+  "g": "m",
+  "nl": "lening",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "crédit",
+  "g": "m",
+  "nl": "krediet",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "intérêts",
+  "g": "m",
+  "nl": "interest",
+  "cat": "Administratie",
+  "pl": true
+ },
+ {
+  "fr": "épargne",
+  "g": "f",
+  "nl": "spaargeld",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "assurance vie",
+  "g": "f",
+  "nl": "levensverzekering",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "succession",
+  "g": "f",
+  "nl": "erfenis",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "héritier",
+  "g": "m",
+  "nl": "erfgenaam",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "testament",
+  "g": "m",
+  "nl": "testament",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "donation",
+  "g": "f",
+  "nl": "schenking",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "contrat de mariage",
+  "g": "m",
+  "nl": "huwelijkscontract",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "PACS",
+  "g": "m",
+  "nl": "wettelijk samenwonen (geregistreerd partnerschap)",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "mariage",
+  "g": "m",
+  "nl": "huwelijk",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "divorce",
+  "g": "m",
+  "nl": "echtscheiding",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "naissance",
+  "g": "f",
+  "nl": "geboorte",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "décès",
+  "g": "m",
+  "nl": "overlijden",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "obsèques",
+  "g": "f",
+  "nl": "begrafenis",
+  "cat": "Administratie",
+  "pl": true
+ },
+ {
+  "fr": "cimetière",
+  "g": "m",
+  "nl": "kerkhof",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "maire",
+  "g": "m",
+  "nl": "burgemeester",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "conseil municipal",
+  "g": "m",
+  "nl": "gemeenteraad",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "élection",
+  "g": "f",
+  "nl": "verkiezing",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "bureau de vote",
+  "g": "m",
+  "nl": "stembureau",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "liste électorale",
+  "g": "f",
+  "nl": "kiezerslijst",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "permis de construire",
+  "g": "m",
+  "nl": "bouwvergunning",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "déclaration préalable",
+  "g": "f",
+  "nl": "voorafgaande melding (kleine werken)",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "cadastre",
+  "g": "m",
+  "nl": "kadaster",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "parcelle",
+  "g": "f",
+  "nl": "perceel",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "gendarmerie",
+  "g": "f",
+  "nl": "gendarmerie (politie op het platteland)",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "commissariat",
+  "g": "m",
+  "nl": "politiebureau",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "plainte",
+  "g": "f",
+  "nl": "klacht, aangifte",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "procuration",
+  "g": "f",
+  "nl": "volmacht",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "consulat",
+  "g": "m",
+  "nl": "consulaat",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "ambassade",
+  "g": "f",
+  "nl": "ambassade",
+  "cat": "Administratie"
+ },
+ {
+  "fr": "corps",
+  "g": "m",
+  "nl": "lichaam",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "bras",
+  "g": "m",
+  "nl": "arm",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "main",
+  "g": "f",
+  "nl": "hand",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "doigt",
+  "g": "m",
+  "nl": "vinger",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "jambe",
+  "g": "f",
+  "nl": "been",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "genou",
+  "g": "m",
+  "nl": "knie",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "pied",
+  "g": "m",
+  "nl": "voet",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "cheville",
+  "g": "f",
+  "nl": "enkel",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "épaule",
+  "g": "f",
+  "nl": "schouder",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "cou",
+  "g": "m",
+  "nl": "nek",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "oreille",
+  "g": "f",
+  "nl": "oor",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "œil",
+  "g": "m",
+  "nl": "oog",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "nez",
+  "g": "m",
+  "nl": "neus",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "bouche",
+  "g": "f",
+  "nl": "mond",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "peau",
+  "g": "f",
+  "nl": "huid",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "cœur",
+  "g": "m",
+  "nl": "hart",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "poumon",
+  "g": "m",
+  "nl": "long",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "estomac",
+  "g": "m",
+  "nl": "maag",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "foie",
+  "g": "m",
+  "nl": "lever",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "rein",
+  "g": "m",
+  "nl": "nier",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "os",
+  "g": "m",
+  "nl": "bot",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "sang",
+  "g": "m",
+  "nl": "bloed",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "blessure",
+  "g": "f",
+  "nl": "wonde, kwetsuur",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "brûlure",
+  "g": "f",
+  "nl": "brandwonde",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "coupure",
+  "g": "f",
+  "nl": "snijwonde",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "entorse",
+  "g": "f",
+  "nl": "verstuiking",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "fracture",
+  "g": "f",
+  "nl": "breuk",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "allergie",
+  "g": "f",
+  "nl": "allergie",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "diabète",
+  "g": "m",
+  "nl": "suikerziekte",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "tension",
+  "g": "f",
+  "nl": "bloeddruk",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "nausée",
+  "g": "f",
+  "nl": "misselijkheid",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "vertige",
+  "g": "m",
+  "nl": "duizeligheid",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "malaise",
+  "g": "m",
+  "nl": "onwel worden",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "diarrhée",
+  "g": "f",
+  "nl": "diarree",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "constipation",
+  "g": "f",
+  "nl": "constipatie",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "insomnie",
+  "g": "f",
+  "nl": "slapeloosheid",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "comprimé",
+  "g": "m",
+  "nl": "tablet, pil",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "sirop",
+  "g": "m",
+  "nl": "siroop",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "pommade",
+  "g": "f",
+  "nl": "zalf",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "pansement",
+  "g": "m",
+  "nl": "verband, pleister",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "seringue",
+  "g": "f",
+  "nl": "spuit",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "thermomètre",
+  "g": "m",
+  "nl": "thermometer",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "lunettes",
+  "g": "f",
+  "nl": "bril",
+  "cat": "Gezondheid",
+  "pl": true
+ },
+ {
+  "fr": "lentilles",
+  "g": "f",
+  "nl": "contactlenzen",
+  "cat": "Gezondheid",
+  "pl": true
+ },
+ {
+  "fr": "opticien",
+  "g": "m",
+  "nl": "opticien",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "pédiatre",
+  "g": "m",
+  "nl": "kinderarts",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "gynécologue",
+  "g": "m",
+  "nl": "gynaecoloog",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "sage-femme",
+  "g": "f",
+  "nl": "vroedvrouw",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "kinésithérapeute",
+  "g": "m",
+  "nl": "kinesitherapeut",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "radiologue",
+  "g": "m",
+  "nl": "radioloog",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "laboratoire",
+  "g": "m",
+  "nl": "labo",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "ambulance",
+  "g": "f",
+  "nl": "ziekenwagen",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "pompier",
+  "g": "m",
+  "nl": "brandweerman",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "santé",
+  "g": "f",
+  "nl": "gezondheid",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "grossesse",
+  "g": "f",
+  "nl": "zwangerschap",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "accouchement",
+  "g": "m",
+  "nl": "bevalling",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "bébé",
+  "g": "m",
+  "nl": "baby",
+  "cat": "Gezondheid"
+ },
+ {
+  "fr": "épicerie",
+  "g": "f",
+  "nl": "kruidenierszaak",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pâtisserie",
+  "g": "f",
+  "nl": "banketbakkerij",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "charcuterie",
+  "g": "f",
+  "nl": "vleeswaren(winkel)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "fromagerie",
+  "g": "f",
+  "nl": "kaaswinkel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "poissonnerie",
+  "g": "f",
+  "nl": "viswinkel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "caviste",
+  "g": "m",
+  "nl": "wijnhandelaar",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "tabac",
+  "g": "m",
+  "nl": "tabakswinkel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "librairie",
+  "g": "f",
+  "nl": "boekhandel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "quincaillier",
+  "g": "m",
+  "nl": "ijzerhandelaar",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "rayon",
+  "g": "m",
+  "nl": "afdeling (winkel)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "chariot",
+  "g": "m",
+  "nl": "winkelkar",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "panier",
+  "g": "m",
+  "nl": "mand",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "promotion",
+  "g": "f",
+  "nl": "promotie",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "soldes",
+  "g": "m",
+  "nl": "koopjes",
+  "cat": "Winkel en eten",
+  "pl": true
+ },
+ {
+  "fr": "ticket de caisse",
+  "g": "m",
+  "nl": "kasticket",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "carte de fidélité",
+  "g": "f",
+  "nl": "klantenkaart",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "kilo",
+  "g": "m",
+  "nl": "kilo",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "livre",
+  "g": "f",
+  "nl": "pond (500 g); ook: le livre = het boek",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "tranche",
+  "g": "f",
+  "nl": "sneetje, plak",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "morceau",
+  "g": "m",
+  "nl": "stuk",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "bouteille",
+  "g": "f",
+  "nl": "fles",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "boîte",
+  "g": "f",
+  "nl": "doos, blik",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pot",
+  "g": "m",
+  "nl": "pot",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "paquet",
+  "g": "m",
+  "nl": "pak",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "jambon",
+  "g": "m",
+  "nl": "ham",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "saucisson",
+  "g": "m",
+  "nl": "droge worst",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "poulet",
+  "g": "m",
+  "nl": "kip",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "bœuf",
+  "g": "m",
+  "nl": "rundvlees",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "porc",
+  "g": "m",
+  "nl": "varkensvlees",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "agneau",
+  "g": "m",
+  "nl": "lam(svlees)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "canard",
+  "g": "m",
+  "nl": "eend",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "crevette",
+  "g": "f",
+  "nl": "garnaal",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "huître",
+  "g": "f",
+  "nl": "oester",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "moule",
+  "g": "f",
+  "nl": "mossel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "légume",
+  "g": "m",
+  "nl": "groente",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "fruit",
+  "g": "m",
+  "nl": "vrucht",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "salade",
+  "g": "f",
+  "nl": "sla; salade",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "carotte",
+  "g": "f",
+  "nl": "wortel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "oignon",
+  "g": "m",
+  "nl": "ui",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "ail",
+  "g": "m",
+  "nl": "look",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "poireau",
+  "g": "m",
+  "nl": "prei",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "courgette",
+  "g": "f",
+  "nl": "courgette",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "aubergine",
+  "g": "f",
+  "nl": "aubergine",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "poivron",
+  "g": "m",
+  "nl": "paprika",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "haricot",
+  "g": "m",
+  "nl": "boon",
+  "cat": "Winkel en eten",
+  "hAspire": true
+ },
+ {
+  "fr": "champignon",
+  "g": "m",
+  "nl": "paddenstoel, champignon",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pomme",
+  "g": "f",
+  "nl": "appel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "poire",
+  "g": "f",
+  "nl": "peer",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "raisin",
+  "g": "m",
+  "nl": "druif",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "citron",
+  "g": "m",
+  "nl": "citroen",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "orange",
+  "g": "f",
+  "nl": "sinaasappel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "abricot",
+  "g": "m",
+  "nl": "abrikoos",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "cerise",
+  "g": "f",
+  "nl": "kers",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "figue",
+  "g": "f",
+  "nl": "vijg",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "melon",
+  "g": "m",
+  "nl": "meloen",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pastèque",
+  "g": "f",
+  "nl": "watermeloen",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "riz",
+  "g": "m",
+  "nl": "rijst",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pâtes",
+  "g": "f",
+  "nl": "pasta",
+  "cat": "Winkel en eten",
+  "pl": true
+ },
+ {
+  "fr": "farine",
+  "g": "f",
+  "nl": "bloem (meel)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "sucre",
+  "g": "m",
+  "nl": "suiker",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "miel",
+  "g": "m",
+  "nl": "honing",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "confiture",
+  "g": "f",
+  "nl": "confituur, jam",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "chocolat",
+  "g": "m",
+  "nl": "chocolade",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "gâteau",
+  "g": "m",
+  "nl": "taart, koek",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "glace",
+  "g": "f",
+  "nl": "ijs; spiegel",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "crème",
+  "g": "f",
+  "nl": "room",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "yaourt",
+  "g": "m",
+  "nl": "yoghurt",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "jus",
+  "g": "m",
+  "nl": "sap",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "thé",
+  "g": "m",
+  "nl": "thee",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "apéritif",
+  "g": "m",
+  "nl": "aperitief",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pastis",
+  "g": "m",
+  "nl": "pastis (anijsdrank)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "rosé",
+  "g": "m",
+  "nl": "rosé",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pichet",
+  "g": "m",
+  "nl": "kan (wijn, water)",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "menu",
+  "g": "m",
+  "nl": "menu",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "carte",
+  "g": "f",
+  "nl": "kaart; menukaart",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "plat principal",
+  "g": "m",
+  "nl": "hoofdgerecht",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "dessert",
+  "g": "m",
+  "nl": "dessert",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "pourboire",
+  "g": "m",
+  "nl": "fooi",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "réservation",
+  "g": "f",
+  "nl": "reservatie",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "terrasse de café",
+  "g": "f",
+  "nl": "caféterras",
+  "cat": "Winkel en eten"
+ },
+ {
+  "fr": "conducteur",
+  "g": "m",
+  "nl": "bestuurder",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "passager",
+  "g": "m",
+  "nl": "passagier",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "volant",
+  "g": "m",
+  "nl": "stuur",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "moteur",
+  "g": "m",
+  "nl": "motor",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "batterie",
+  "g": "f",
+  "nl": "batterij",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "huile moteur",
+  "g": "f",
+  "nl": "motorolie",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "phare",
+  "g": "m",
+  "nl": "koplamp",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "clignotant",
+  "g": "m",
+  "nl": "richtingaanwijzer",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "rétroviseur",
+  "g": "m",
+  "nl": "achteruitkijkspiegel",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "pare-brise",
+  "g": "m",
+  "nl": "voorruit",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "essuie-glace",
+  "g": "m",
+  "nl": "ruitenwisser",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "coffre",
+  "g": "m",
+  "nl": "koffer (auto)",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "portière",
+  "g": "f",
+  "nl": "autodeur",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "roue",
+  "g": "f",
+  "nl": "wiel",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "roue de secours",
+  "g": "f",
+  "nl": "reservewiel",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "crevaison",
+  "g": "f",
+  "nl": "lekke band",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "dépanneuse",
+  "g": "f",
+  "nl": "takelwagen",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "vitesse",
+  "g": "f",
+  "nl": "snelheid; versnelling",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "limitation de vitesse",
+  "g": "f",
+  "nl": "snelheidsbeperking",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "radar",
+  "g": "m",
+  "nl": "flitspaal",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "point",
+  "g": "m",
+  "nl": "punt (rijbewijs)",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "ceinture",
+  "g": "f",
+  "nl": "gordel",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "gilet jaune",
+  "g": "m",
+  "nl": "fluohesje",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "triangle",
+  "g": "m",
+  "nl": "gevarendriehoek",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "carrefour",
+  "g": "m",
+  "nl": "kruispunt",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "priorité à droite",
+  "g": "f",
+  "nl": "voorrang van rechts",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "sens unique",
+  "g": "m",
+  "nl": "eenrichtingsverkeer",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "déviation",
+  "g": "f",
+  "nl": "omleiding",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "bouchon",
+  "g": "m",
+  "nl": "file; ook: kurk",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "travaux routiers",
+  "g": "m",
+  "nl": "wegenwerken",
+  "cat": "Auto en vervoer",
+  "pl": true
+ },
+ {
+  "fr": "borne de recharge",
+  "g": "f",
+  "nl": "laadpaal",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "voiture électrique",
+  "g": "f",
+  "nl": "elektrische auto",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "assurance auto",
+  "g": "f",
+  "nl": "autoverzekering",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "autocar",
+  "g": "m",
+  "nl": "autocar",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "bus",
+  "g": "m",
+  "nl": "bus",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "quai",
+  "g": "m",
+  "nl": "perron",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "voie",
+  "g": "f",
+  "nl": "spoor",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "horaire",
+  "g": "m",
+  "nl": "dienstregeling",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "aller simple",
+  "g": "m",
+  "nl": "enkele reis",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "aller-retour",
+  "g": "m",
+  "nl": "heen en terug",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "correspondance",
+  "g": "f",
+  "nl": "aansluiting",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "retard",
+  "g": "m",
+  "nl": "vertraging",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "aéroport",
+  "g": "m",
+  "nl": "luchthaven",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "avion",
+  "g": "m",
+  "nl": "vliegtuig",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "vol",
+  "g": "m",
+  "nl": "vlucht; ook: diefstal",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "bagage",
+  "g": "m",
+  "nl": "bagage",
+  "cat": "Auto en vervoer"
+ },
+ {
+  "fr": "emploi du temps",
+  "g": "m",
+  "nl": "lessenrooster, uurrooster",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "employeur",
+  "g": "m",
+  "nl": "werkgever",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "salarié",
+  "g": "m",
+  "nl": "werknemer",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "collègue",
+  "g": "m",
+  "nl": "collega",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "bureau",
+  "g": "m",
+  "nl": "bureau, kantoor",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "fiche de paie",
+  "g": "f",
+  "nl": "loonbrief",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "congé",
+  "g": "m",
+  "nl": "verlof",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "arrêt maladie",
+  "g": "m",
+  "nl": "ziekteverlof",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "chômage",
+  "g": "m",
+  "nl": "werkloosheid",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "retraité",
+  "g": "m",
+  "nl": "gepensioneerde",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "candidature",
+  "g": "f",
+  "nl": "sollicitatie",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "entretien d'embauche",
+  "g": "m",
+  "nl": "sollicitatiegesprek",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "CV",
+  "g": "m",
+  "nl": "cv",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "stage",
+  "g": "m",
+  "nl": "stage",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "formation",
+  "g": "f",
+  "nl": "opleiding",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "diplôme",
+  "g": "m",
+  "nl": "diploma",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "artisan",
+  "g": "m",
+  "nl": "vakman, ambachtsman",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "auto-entrepreneur",
+  "g": "m",
+  "nl": "zelfstandige (micro-onderneming)",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "client",
+  "g": "m",
+  "nl": "klant",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "chiffre d'affaires",
+  "g": "m",
+  "nl": "omzet",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "devis signé",
+  "g": "m",
+  "nl": "ondertekende offerte",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "maître",
+  "g": "m",
+  "nl": "meester (onderwijzer)",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "maîtresse",
+  "g": "f",
+  "nl": "juf",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "professeur",
+  "g": "m",
+  "nl": "leraar",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "élève",
+  "g": "m",
+  "nl": "leerling",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "classe",
+  "g": "f",
+  "nl": "klas",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "récréation",
+  "g": "f",
+  "nl": "speeltijd",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "cour",
+  "g": "f",
+  "nl": "speelplaats; binnenplaats",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "crèche",
+  "g": "f",
+  "nl": "kinderdagverblijf",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "nounou",
+  "g": "f",
+  "nl": "onthaalmoeder, oppas",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "garderie",
+  "g": "f",
+  "nl": "kinderopvang (voor/na school)",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "bulletin",
+  "g": "m",
+  "nl": "rapport",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "note",
+  "g": "f",
+  "nl": "punt (school); notitie",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "examen",
+  "g": "m",
+  "nl": "examen",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "baccalauréat",
+  "g": "m",
+  "nl": "eindexamen middelbaar (bac)",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "université",
+  "g": "f",
+  "nl": "universiteit",
+  "cat": "Werk en school"
+ },
+ {
+  "fr": "chien",
+  "g": "m",
+  "nl": "hond",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "chat",
+  "g": "m",
+  "nl": "kat",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "cheval",
+  "g": "m",
+  "nl": "paard",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "âne",
+  "g": "m",
+  "nl": "ezel",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "vache",
+  "g": "f",
+  "nl": "koe",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "mouton",
+  "g": "m",
+  "nl": "schaap",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "chèvre",
+  "g": "f",
+  "nl": "geit",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "poule",
+  "g": "f",
+  "nl": "kip (dier)",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "coq",
+  "g": "m",
+  "nl": "haan",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "lapin",
+  "g": "m",
+  "nl": "konijn",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "oiseau",
+  "g": "m",
+  "nl": "vogel",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "renard",
+  "g": "m",
+  "nl": "vos",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "cerf",
+  "g": "m",
+  "nl": "hert",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "chevreuil",
+  "g": "m",
+  "nl": "ree",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "serpent",
+  "g": "m",
+  "nl": "slang",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "vipère",
+  "g": "f",
+  "nl": "adder",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "scorpion",
+  "g": "m",
+  "nl": "schorpioen",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "araignée",
+  "g": "f",
+  "nl": "spin",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "guêpe",
+  "g": "f",
+  "nl": "wesp",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "abeille",
+  "g": "f",
+  "nl": "bij",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "frelon",
+  "g": "m",
+  "nl": "hoornaar",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "tique",
+  "g": "f",
+  "nl": "teek",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "fourmi",
+  "g": "f",
+  "nl": "mier",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "mouche",
+  "g": "f",
+  "nl": "vlieg",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "papillon",
+  "g": "m",
+  "nl": "vlinder",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "chenille processionnaire",
+  "g": "f",
+  "nl": "processierups",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "souris",
+  "g": "f",
+  "nl": "muis",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "rat",
+  "g": "m",
+  "nl": "rat",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "loup",
+  "g": "m",
+  "nl": "wolf",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "vétérinaire",
+  "g": "m",
+  "nl": "dierenarts",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "collier",
+  "g": "m",
+  "nl": "halsband",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "laisse",
+  "g": "f",
+  "nl": "leiband",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "niche",
+  "g": "f",
+  "nl": "hondenhok",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "champ",
+  "g": "m",
+  "nl": "veld",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "prairie",
+  "g": "f",
+  "nl": "weide",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "colline",
+  "g": "f",
+  "nl": "heuvel",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "vallée",
+  "g": "f",
+  "nl": "vallei",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "source",
+  "g": "f",
+  "nl": "bron",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "lac",
+  "g": "m",
+  "nl": "meer",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "étang",
+  "g": "m",
+  "nl": "vijver",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "nuage",
+  "g": "m",
+  "nl": "wolk",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "neige",
+  "g": "f",
+  "nl": "sneeuw",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "gel",
+  "g": "m",
+  "nl": "vorst",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "brouillard",
+  "g": "m",
+  "nl": "mist",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "grêle",
+  "g": "f",
+  "nl": "hagel",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "inondation",
+  "g": "f",
+  "nl": "overstroming",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "sécheresse",
+  "g": "f",
+  "nl": "droogte",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "température",
+  "g": "f",
+  "nl": "temperatuur",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "météo",
+  "g": "f",
+  "nl": "weerbericht",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "saison",
+  "g": "f",
+  "nl": "seizoen",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "printemps",
+  "g": "m",
+  "nl": "lente",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "été",
+  "g": "m",
+  "nl": "zomer",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "automne",
+  "g": "m",
+  "nl": "herfst",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "hiver",
+  "g": "m",
+  "nl": "winter",
+  "cat": "Natuur en dieren"
+ },
+ {
+  "fr": "père",
+  "g": "m",
+  "nl": "vader",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mère",
+  "g": "f",
+  "nl": "moeder",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "frère",
+  "g": "m",
+  "nl": "broer",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "sœur",
+  "g": "f",
+  "nl": "zus",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "grand-père",
+  "g": "m",
+  "nl": "grootvader",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "grand-mère",
+  "g": "f",
+  "nl": "grootmoeder",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "oncle",
+  "g": "m",
+  "nl": "oom",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "tante",
+  "g": "f",
+  "nl": "tante",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "cousin",
+  "g": "m",
+  "nl": "neef (zoon van oom/tante)",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "cousine",
+  "g": "f",
+  "nl": "nicht",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "petit-fils",
+  "g": "m",
+  "nl": "kleinzoon",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "petite-fille",
+  "g": "f",
+  "nl": "kleindochter",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "beau-père",
+  "g": "m",
+  "nl": "schoonvader; stiefvader",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "belle-mère",
+  "g": "f",
+  "nl": "schoonmoeder; stiefmoeder",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "famille",
+  "g": "f",
+  "nl": "familie, gezin",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "couple",
+  "g": "m",
+  "nl": "koppel",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "homme",
+  "g": "m",
+  "nl": "man",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "personne",
+  "g": "f",
+  "nl": "persoon",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "gens",
+  "g": "m",
+  "nl": "mensen",
+  "cat": "Mensen en dagelijks leven",
+  "pl": true
+ },
+ {
+  "fr": "monsieur",
+  "g": "m",
+  "nl": "meneer",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "madame",
+  "g": "f",
+  "nl": "mevrouw",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "village",
+  "g": "m",
+  "nl": "dorp",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "ville",
+  "g": "f",
+  "nl": "stad",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "quartier",
+  "g": "m",
+  "nl": "wijk",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "place",
+  "g": "f",
+  "nl": "plein; plaats",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "rue",
+  "g": "f",
+  "nl": "straat",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "église",
+  "g": "f",
+  "nl": "kerk",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mairie annexe",
+  "g": "f",
+  "nl": "bijkantoor gemeente",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "salle des fêtes",
+  "g": "f",
+  "nl": "feestzaal",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "association",
+  "g": "f",
+  "nl": "vereniging",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "bénévole",
+  "g": "m",
+  "nl": "vrijwilliger",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "fête du village",
+  "g": "f",
+  "nl": "dorpsfeest",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "vide-grenier",
+  "g": "m",
+  "nl": "rommelmarkt",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "marché de Noël",
+  "g": "m",
+  "nl": "kerstmarkt",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "jour férié",
+  "g": "m",
+  "nl": "feestdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "week-end",
+  "g": "m",
+  "nl": "weekend",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "vacances scolaires",
+  "g": "f",
+  "nl": "schoolvakantie",
+  "cat": "Mensen en dagelijks leven",
+  "pl": true
+ },
+ {
+  "fr": "lundi",
+  "g": "m",
+  "nl": "maandag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mardi",
+  "g": "m",
+  "nl": "dinsdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mercredi",
+  "g": "m",
+  "nl": "woensdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "jeudi",
+  "g": "m",
+  "nl": "donderdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "vendredi",
+  "g": "m",
+  "nl": "vrijdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "samedi",
+  "g": "m",
+  "nl": "zaterdag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "dimanche",
+  "g": "m",
+  "nl": "zondag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "janvier",
+  "g": "m",
+  "nl": "januari",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "février",
+  "g": "m",
+  "nl": "februari",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mars",
+  "g": "m",
+  "nl": "maart",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "avril",
+  "g": "m",
+  "nl": "april",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "mai",
+  "g": "m",
+  "nl": "mei",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "juin",
+  "g": "m",
+  "nl": "juni",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "juillet",
+  "g": "m",
+  "nl": "juli",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "août",
+  "g": "m",
+  "nl": "augustus",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "septembre",
+  "g": "m",
+  "nl": "september",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "octobre",
+  "g": "m",
+  "nl": "oktober",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "novembre",
+  "g": "m",
+  "nl": "november",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "décembre",
+  "g": "m",
+  "nl": "december",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "midi",
+  "g": "m",
+  "nl": "middag (12 uur)",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "minuit",
+  "g": "m",
+  "nl": "middernacht",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "après-midi",
+  "g": "m",
+  "nl": "namiddag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "nuit",
+  "g": "f",
+  "nl": "nacht",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "aujourd'hui",
+  "g": null,
+  "nl": "vandaag",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "demain",
+  "g": null,
+  "nl": "morgen",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "hier",
+  "g": null,
+  "nl": "gisteren",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "maintenant",
+  "g": null,
+  "nl": "nu",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "bientôt",
+  "g": null,
+  "nl": "binnenkort",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "toujours",
+  "g": null,
+  "nl": "altijd",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "jamais",
+  "g": null,
+  "nl": "nooit",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "souvent",
+  "g": null,
+  "nl": "vaak",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "ici",
+  "g": null,
+  "nl": "hier",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "là-bas",
+  "g": null,
+  "nl": "daar",
+  "cat": "Mensen en dagelijks leven"
+ },
+ {
+  "fr": "grand",
+  "g": null,
+  "nl": "groot",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "petit",
+  "g": null,
+  "nl": "klein",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "chaud",
+  "g": null,
+  "nl": "warm",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "froid",
+  "g": null,
+  "nl": "koud",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "cher",
+  "g": null,
+  "nl": "duur",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "bon marché",
+  "g": null,
+  "nl": "goedkoop",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "gratuit",
+  "g": null,
+  "nl": "gratis",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "ouvert",
+  "g": null,
+  "nl": "open",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "fermé",
+  "g": null,
+  "nl": "gesloten",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "plein",
+  "g": null,
+  "nl": "vol",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "vide",
+  "g": null,
+  "nl": "leeg",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "neuf",
+  "g": null,
+  "nl": "nieuw (net gemaakt)",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "nouveau",
+  "g": null,
+  "nl": "nieuw",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "vieux",
+  "g": null,
+  "nl": "oud",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "propre",
+  "g": null,
+  "nl": "proper; eigen",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "sale",
+  "g": null,
+  "nl": "vuil",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "facile",
+  "g": null,
+  "nl": "gemakkelijk",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "difficile",
+  "g": null,
+  "nl": "moeilijk",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "rapide",
+  "g": null,
+  "nl": "snel",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "lent",
+  "g": null,
+  "nl": "traag",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "proche",
+  "g": null,
+  "nl": "dichtbij",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "loin",
+  "g": null,
+  "nl": "ver",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "urgent",
+  "g": null,
+  "nl": "dringend",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "obligatoire",
+  "g": null,
+  "nl": "verplicht",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "interdit",
+  "g": null,
+  "nl": "verboden",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "disponible",
+  "g": null,
+  "nl": "beschikbaar",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "libre",
+  "g": null,
+  "nl": "vrij",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "occupé",
+  "g": null,
+  "nl": "bezet",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "malade",
+  "g": null,
+  "nl": "ziek",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "fatigué",
+  "g": null,
+  "nl": "moe",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "content",
+  "g": null,
+  "nl": "tevreden, blij",
+  "cat": "Bijvoeglijke naamwoorden"
+ },
+ {
+  "fr": "gentil",
+  "g": null,
+  "nl": "vriendelijk, lief",
+  "cat": "Bijvoeglijke naamwoorden"
  }
 ]

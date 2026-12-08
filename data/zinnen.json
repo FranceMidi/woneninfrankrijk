@@ -30,6 +30,46 @@
    {
     "fr": "Merci beaucoup, bonne journée !",
     "nl": "Hartelijk dank, nog een fijne dag!"
+   },
+   {
+    "fr": "Excusez-moi, je ne parle pas bien français.",
+    "nl": "Excuseer, ik spreek niet goed Frans."
+   },
+   {
+    "fr": "Est-ce que quelqu'un parle anglais ou néerlandais ?",
+    "nl": "Spreekt iemand hier Engels of Nederlands?"
+   },
+   {
+    "fr": "Qu'est-ce que ça veut dire ?",
+    "nl": "Wat betekent dat?"
+   },
+   {
+    "fr": "Comment dit-on « … » en français ?",
+    "nl": "Hoe zeg je « … » in het Frans?"
+   },
+   {
+    "fr": "Je n'ai pas compris, vous pouvez répéter ?",
+    "nl": "Ik heb het niet begrepen, kunt u het herhalen?"
+   },
+   {
+    "fr": "Pas de problème.",
+    "nl": "Geen probleem."
+   },
+   {
+    "fr": "Je suis désolé(e).",
+    "nl": "Het spijt me."
+   },
+   {
+    "fr": "Avec plaisir !",
+    "nl": "Graag gedaan! / Met plezier!"
+   },
+   {
+    "fr": "Bon appétit !",
+    "nl": "Smakelijk!"
+   },
+   {
+    "fr": "Bonne soirée, à demain !",
+    "nl": "Een fijne avond, tot morgen!"
    }
   ]
  },
@@ -68,6 +108,42 @@
    {
     "fr": "Est-ce que c'est urgent ?",
     "nl": "Is het dringend?"
+   },
+   {
+    "fr": "J'ai mal au ventre depuis ce matin.",
+    "nl": "Ik heb buikpijn sinds vanochtend."
+   },
+   {
+    "fr": "J'ai du mal à respirer.",
+    "nl": "Ik heb moeite met ademen."
+   },
+   {
+    "fr": "Je me suis coupé(e) / brûlé(e).",
+    "nl": "Ik heb me gesneden / verbrand."
+   },
+   {
+    "fr": "Je suis enceinte.",
+    "nl": "Ik ben zwanger."
+   },
+   {
+    "fr": "Je suis diabétique.",
+    "nl": "Ik heb suikerziekte."
+   },
+   {
+    "fr": "Pouvez-vous me faire une ordonnance ?",
+    "nl": "Kunt u mij een voorschrift geven?"
+   },
+   {
+    "fr": "Est-ce que je dois revenir ?",
+    "nl": "Moet ik terugkomen?"
+   },
+   {
+    "fr": "J'ai besoin d'un certificat médical pour le sport.",
+    "nl": "Ik heb een medisch attest nodig voor de sport."
+   },
+   {
+    "fr": "Pouvez-vous me prescrire une prise de sang ?",
+    "nl": "Kunt u mij een bloedonderzoek voorschrijven?"
    }
   ]
  },
@@ -94,6 +170,26 @@
    {
     "fr": "Quelle est la pharmacie de garde ce soir ?",
     "nl": "Welke apotheek is vanavond van wacht?"
+   },
+   {
+    "fr": "Est-ce que ce médicament existe en générique ?",
+    "nl": "Bestaat dit geneesmiddel als generiek?"
+   },
+   {
+    "fr": "Est-ce qu'il y a des effets secondaires ?",
+    "nl": "Zijn er bijwerkingen?"
+   },
+   {
+    "fr": "C'est pour un enfant de cinq ans.",
+    "nl": "Het is voor een kind van vijf jaar."
+   },
+   {
+    "fr": "Pouvez-vous vérifier ces champignons ?",
+    "nl": "Kunt u deze paddenstoelen nakijken?"
+   },
+   {
+    "fr": "Je voudrais quelque chose contre les piqûres de moustique.",
+    "nl": "Ik wil graag iets tegen muggenbeten."
    }
   ]
  },
@@ -128,6 +224,38 @@
    {
     "fr": "Est-ce que je peux faire la démarche en ligne ?",
     "nl": "Kan ik dit online regelen?"
+   },
+   {
+    "fr": "Je voudrais m'inscrire sur la liste électorale complémentaire.",
+    "nl": "Ik wil me inschrijven op de aanvullende kiezerslijst."
+   },
+   {
+    "fr": "J'ai besoin d'un extrait d'acte de naissance.",
+    "nl": "Ik heb een uittreksel uit de geboorteakte nodig."
+   },
+   {
+    "fr": "Pouvez-vous tamponner ce document, s'il vous plaît ?",
+    "nl": "Kunt u dit document afstempelen, alstublieft?"
+   },
+   {
+    "fr": "Je voudrais consulter le plan local d'urbanisme.",
+    "nl": "Ik wil het lokale bestemmingsplan inkijken."
+   },
+   {
+    "fr": "Est-ce que j'ai besoin d'une déclaration préalable pour un abri de jardin ?",
+    "nl": "Heb ik een voorafgaande melding nodig voor een tuinhuis?"
+   },
+   {
+    "fr": "Quels sont les jours de ramassage des poubelles ?",
+    "nl": "Op welke dagen wordt het afval opgehaald?"
+   },
+   {
+    "fr": "Où se trouve la déchetterie la plus proche ?",
+    "nl": "Waar is het dichtstbijzijnde containerpark?"
+   },
+   {
+    "fr": "Il me manque un document, est-ce que je peux l'envoyer par e-mail ?",
+    "nl": "Ik mis een document, mag ik het per e-mail sturen?"
    }
   ]
  },
@@ -158,6 +286,38 @@
    {
     "fr": "C'est pour offrir, vous pouvez faire un paquet cadeau ?",
     "nl": "Het is om cadeau te doen, kunt u het inpakken?"
+   },
+   {
+    "fr": "Je regarde seulement, merci.",
+    "nl": "Ik kijk alleen even, dank u."
+   },
+   {
+    "fr": "Vous avez des sacs ?",
+    "nl": "Hebt u zakjes?"
+   },
+   {
+    "fr": "Est-ce que c'est de la région ?",
+    "nl": "Komt dit uit de streek?"
+   },
+   {
+    "fr": "Je peux goûter ?",
+    "nl": "Mag ik proeven?"
+   },
+   {
+    "fr": "Mettez-m'en un peu plus, s'il vous plaît.",
+    "nl": "Doe er nog iets meer bij, alstublieft."
+   },
+   {
+    "fr": "Ce sera tout, merci.",
+    "nl": "Dat is alles, dank u."
+   },
+   {
+    "fr": "Vous pouvez me le mettre de côté ?",
+    "nl": "Kunt u het voor mij opzijleggen?"
+   },
+   {
+    "fr": "Je voudrais échanger cet article.",
+    "nl": "Ik wil dit artikel ruilen."
    }
   ]
  },
@@ -188,6 +348,34 @@
    {
     "fr": "Le plein, s'il vous plaît.",
     "nl": "Volgooien, alstublieft."
+   },
+   {
+    "fr": "J'ai crevé.",
+    "nl": "Ik heb een lekke band."
+   },
+   {
+    "fr": "Le voyant moteur s'est allumé.",
+    "nl": "Het motorlampje brandt."
+   },
+   {
+    "fr": "Pouvez-vous faire la vidange ?",
+    "nl": "Kunt u de olie verversen?"
+   },
+   {
+    "fr": "Est-ce que la pièce est en stock ?",
+    "nl": "Is het onderdeel op voorraad?"
+   },
+   {
+    "fr": "Je voudrais louer une voiture pour une semaine.",
+    "nl": "Ik wil een auto huren voor een week."
+   },
+   {
+    "fr": "Où est la borne de recharge la plus proche ?",
+    "nl": "Waar is de dichtstbijzijnde laadpaal?"
+   },
+   {
+    "fr": "Nous allons remplir un constat amiable.",
+    "nl": "We gaan een aanrijdingsformulier invullen."
    }
   ]
  },
@@ -218,6 +406,38 @@
    {
     "fr": "Il y a une coupure de courant dans le quartier ?",
     "nl": "Is er een stroomonderbreking in de wijk?"
+   },
+   {
+    "fr": "Le compteur a disjoncté.",
+    "nl": "De zekering is gesprongen."
+   },
+   {
+    "fr": "Il n'y a plus d'eau chaude.",
+    "nl": "Er is geen warm water meer."
+   },
+   {
+    "fr": "La fosse septique déborde.",
+    "nl": "De septische put loopt over."
+   },
+   {
+    "fr": "Pouvez-vous venir ramoner la cheminée ?",
+    "nl": "Kunt u de schoorsteen komen vegen?"
+   },
+   {
+    "fr": "Avez-vous une assurance décennale ?",
+    "nl": "Hebt u een tienjarige aansprakelijkheidsverzekering?"
+   },
+   {
+    "fr": "Il y a des fissures dans le mur.",
+    "nl": "Er zijn barsten in de muur."
+   },
+   {
+    "fr": "Combien de stères de bois faut-il pour l'hiver ?",
+    "nl": "Hoeveel ster hout heb ik nodig voor de winter?"
+   },
+   {
+    "fr": "Le volet est bloqué.",
+    "nl": "Het luik zit vast."
    }
   ]
  },
@@ -244,6 +464,34 @@
    {
     "fr": "Pouvez-vous m'envoyer la confirmation par e-mail ?",
     "nl": "Kunt u mij de bevestiging per e-mail sturen?"
+   },
+   {
+    "fr": "C'est de la part de qui ?",
+    "nl": "Wie mag ik zeggen?"
+   },
+   {
+    "fr": "Ne quittez pas.",
+    "nl": "Blijft u aan de lijn."
+   },
+   {
+    "fr": "La ligne est mauvaise, je vous entends mal.",
+    "nl": "De verbinding is slecht, ik hoor u slecht."
+   },
+   {
+    "fr": "Pouvez-vous épeler votre nom ?",
+    "nl": "Kunt u uw naam spellen?"
+   },
+   {
+    "fr": "Je vous laisse mon numéro : zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.",
+    "nl": "Ik geef u mijn nummer: 06 12 34 56 78."
+   },
+   {
+    "fr": "Je voudrais prendre rendez-vous pour la semaine prochaine.",
+    "nl": "Ik wil een afspraak maken voor volgende week."
+   },
+   {
+    "fr": "Je dois annuler mon rendez-vous.",
+    "nl": "Ik moet mijn afspraak afzeggen."
    }
   ]
  },
@@ -266,6 +514,136 @@
    {
     "fr": "Vous connaissez un bon plombier ?",
     "nl": "Kent u een goede loodgieter?"
+   },
+   {
+    "fr": "Ça vous dérange si on fait un barbecue samedi ?",
+    "nl": "Stoort het u als we zaterdag barbecueën?"
+   },
+   {
+    "fr": "Votre chien aboie beaucoup la nuit.",
+    "nl": "Uw hond blaft veel 's nachts."
+   },
+   {
+    "fr": "Les branches de votre arbre dépassent chez nous.",
+    "nl": "De takken van uw boom hangen over bij ons."
+   },
+   {
+    "fr": "On part en vacances, vous pouvez arroser nos plantes ?",
+    "nl": "We gaan op vakantie, kunt u onze planten water geven?"
+   },
+   {
+    "fr": "Merci pour votre aide, c'est très gentil.",
+    "nl": "Bedankt voor uw hulp, dat is heel vriendelijk."
+   },
+   {
+    "fr": "Vous habitez ici depuis longtemps ?",
+    "nl": "Woont u hier al lang?"
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "titel": "Bank en verzekering",
+  "zinnen": [
+   {
+    "fr": "Je voudrais ouvrir un compte bancaire.",
+    "nl": "Ik wil graag een bankrekening openen."
+   },
+   {
+    "fr": "Pouvez-vous m'imprimer un RIB ?",
+    "nl": "Kunt u een RIB voor mij afdrukken?"
+   },
+   {
+    "fr": "Ma carte a été avalée par le distributeur.",
+    "nl": "Mijn kaart is ingeslikt door de geldautomaat."
+   },
+   {
+    "fr": "Je voudrais faire opposition sur ma carte.",
+    "nl": "Ik wil mijn kaart laten blokkeren."
+   },
+   {
+    "fr": "Je voudrais résilier mon contrat.",
+    "nl": "Ik wil mijn contract opzeggen."
+   },
+   {
+    "fr": "Quelle est la franchise ?",
+    "nl": "Wat is het eigen risico?"
+   },
+   {
+    "fr": "Je voudrais déclarer un sinistre.",
+    "nl": "Ik wil een schadegeval aangeven."
+   },
+   {
+    "fr": "Pouvez-vous m'envoyer une attestation d'assurance ?",
+    "nl": "Kunt u mij een verzekeringsattest sturen?"
+   }
+  ]
+ },
+ {
+  "id": "restaurant",
+  "titel": "Restaurant en café",
+  "zinnen": [
+   {
+    "fr": "Une table pour quatre, s'il vous plaît.",
+    "nl": "Een tafel voor vier, alstublieft."
+   },
+   {
+    "fr": "Je voudrais réserver pour samedi soir.",
+    "nl": "Ik wil graag reserveren voor zaterdagavond."
+   },
+   {
+    "fr": "Qu'est-ce que vous nous conseillez ?",
+    "nl": "Wat raadt u ons aan?"
+   },
+   {
+    "fr": "Je suis végétarien(ne).",
+    "nl": "Ik ben vegetariër."
+   },
+   {
+    "fr": "Une carafe d'eau, s'il vous plaît.",
+    "nl": "Een karaf water, alstublieft."
+   },
+   {
+    "fr": "Un café et un demi, s'il vous plaît.",
+    "nl": "Een koffie en een pintje, alstublieft."
+   },
+   {
+    "fr": "On peut payer séparément ?",
+    "nl": "Kunnen we apart betalen?"
+   },
+   {
+    "fr": "C'était délicieux !",
+    "nl": "Het was heerlijk!"
+   }
+  ]
+ },
+ {
+  "id": "school",
+  "titel": "School en kinderen",
+  "zinnen": [
+   {
+    "fr": "Mon enfant ne parle pas encore français.",
+    "nl": "Mijn kind spreekt nog geen Frans."
+   },
+   {
+    "fr": "À quelle heure finit l'école ?",
+    "nl": "Hoe laat gaat de school uit?"
+   },
+   {
+    "fr": "Je voudrais inscrire mon fils à la cantine.",
+    "nl": "Ik wil mijn zoon inschrijven voor de schoolmaaltijden."
+   },
+   {
+    "fr": "Il y a une garderie le matin ?",
+    "nl": "Is er 's ochtends opvang?"
+   },
+   {
+    "fr": "Ma fille est malade, elle ne viendra pas aujourd'hui.",
+    "nl": "Mijn dochter is ziek, ze komt vandaag niet."
+   },
+   {
+    "fr": "Est-ce que je peux rencontrer la maîtresse ?",
+    "nl": "Kan ik de juf spreken?"
    }
   ]
  },
@@ -296,6 +674,38 @@
    {
     "fr": "Quelqu'un a fait un malaise.",
     "nl": "Iemand is onwel geworden."
+   },
+   {
+    "fr": "Appelez les pompiers !",
+    "nl": "Bel de brandweer!"
+   },
+   {
+    "fr": "Il ne respire plus.",
+    "nl": "Hij ademt niet meer."
+   },
+   {
+    "fr": "Où est le défibrillateur ?",
+    "nl": "Waar is de AED?"
+   },
+   {
+    "fr": "On m'a volé mon sac.",
+    "nl": "Mijn tas is gestolen."
+   },
+   {
+    "fr": "J'ai perdu mon passeport.",
+    "nl": "Ik ben mijn paspoort kwijt."
+   },
+   {
+    "fr": "Je voudrais porter plainte.",
+    "nl": "Ik wil aangifte doen."
+   },
+   {
+    "fr": "Mon enfant a disparu.",
+    "nl": "Mijn kind is verdwenen."
+   },
+   {
+    "fr": "Je suis perdu(e), pouvez-vous m'aider ?",
+    "nl": "Ik ben verdwaald, kunt u mij helpen?"
    }
   ]
  }
