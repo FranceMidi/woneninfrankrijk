@@ -648,6 +648,124 @@
   ]
  },
  {
+  "id": "gendarmerie",
+  "titel": "Gendarmerie en aangifte",
+  "zinnen": [
+   {
+    "fr": "Je voudrais porter plainte.",
+    "nl": "Ik wil klacht indienen."
+   },
+   {
+    "fr": "On a cambriolé ma maison.",
+    "nl": "Er is ingebroken in mijn huis."
+   },
+   {
+    "fr": "La porte a été forcée.",
+    "nl": "De deur is opengebroken."
+   },
+   {
+    "fr": "On m'a volé mon portefeuille.",
+    "nl": "Mijn portefeuille is gestolen."
+   },
+   {
+    "fr": "Je ne sais pas qui a fait ça.",
+    "nl": "Ik weet niet wie het gedaan heeft."
+   },
+   {
+    "fr": "J'ai besoin d'un récépissé pour mon assurance.",
+    "nl": "Ik heb een ontvangstbewijs nodig voor mijn verzekering."
+   },
+   {
+    "fr": "Je pars en vacances du 3 au 17 août.",
+    "nl": "Ik ga op vakantie van 3 tot 17 augustus."
+   },
+   {
+    "fr": "Est-ce que vous pouvez surveiller la maison pendant mon absence ?",
+    "nl": "Kunt u een oogje op het huis houden terwijl ik weg ben?"
+   },
+   {
+    "fr": "Il y a du bruit chez mes voisins toute la nuit.",
+    "nl": "Bij mijn buren is er de hele nacht lawaai."
+   }
+  ]
+ },
+ {
+  "id": "trein",
+  "titel": "Trein en bus",
+  "zinnen": [
+   {
+    "fr": "Un aller simple pour Montpellier, s'il vous plaît.",
+    "nl": "Een enkele reis naar Montpellier, alstublieft."
+   },
+   {
+    "fr": "Un aller-retour pour Nîmes, s'il vous plaît.",
+    "nl": "Een heen-en-terug naar Nîmes, alstublieft."
+   },
+   {
+    "fr": "J'ai la carte Avantage Senior.",
+    "nl": "Ik heb de Carte Avantage Senior."
+   },
+   {
+    "fr": "Le train part de quel quai ?",
+    "nl": "Van welk perron vertrekt de trein?"
+   },
+   {
+    "fr": "Le train a combien de retard ?",
+    "nl": "Hoeveel vertraging heeft de trein?"
+   },
+   {
+    "fr": "Où est-ce que je dois changer ?",
+    "nl": "Waar moet ik overstappen?"
+   },
+   {
+    "fr": "À quelle heure passe le prochain bus ?",
+    "nl": "Hoe laat komt de volgende bus?"
+   },
+   {
+    "fr": "Est-ce que ce bus va à Alès ?",
+    "nl": "Gaat deze bus naar Alès?"
+   },
+   {
+    "fr": "Il y a une grève demain ?",
+    "nl": "Is er morgen een staking?"
+   }
+  ]
+ },
+ {
+  "id": "opticien",
+  "titel": "Oogarts en opticien",
+  "zinnen": [
+   {
+    "fr": "Je voudrais un rendez-vous chez l'ophtalmologue.",
+    "nl": "Ik wil een afspraak bij de oogarts."
+   },
+   {
+    "fr": "Je vois mal de près.",
+    "nl": "Ik zie slecht van dichtbij."
+   },
+   {
+    "fr": "Mes lunettes sont cassées.",
+    "nl": "Mijn bril is gebroken."
+   },
+   {
+    "fr": "Mon ordonnance date de deux ans.",
+    "nl": "Mijn voorschrift is twee jaar oud."
+   },
+   {
+    "fr": "Vous avez des lunettes 100 % Santé ?",
+    "nl": "Hebt u brillen uit het 100% Santé-aanbod?"
+   },
+   {
+    "fr": "Je peux avoir un devis ?",
+    "nl": "Mag ik een offerte?"
+   },
+   {
+    "fr": "Combien rembourse ma mutuelle ?",
+    "nl": "Hoeveel betaalt mijn mutuelle terug?"
+   }
+  ]
+ },
+ {
   "id": "nood",
   "titel": "In nood",
   "zinnen": [

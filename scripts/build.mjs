@@ -24,7 +24,7 @@ const CATEGORIES = [
 ];
 
 const TOOLS = [
-  { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Bijna 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
+  { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Ruim 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
   { href: "/taal/zinnen/", name: "Praktijkzinnen", icon: "💬", text: "Kant-en-klare zinnen voor de dokter, de mairie, de garage…" },
   { href: "/taal/werkwoorden/", name: "Werkwoorden", icon: "🔤", text: "De belangrijkste werkwoorden vervoegd in vier tijden." },
   { href: "/taal/le-la/", name: "Le of la?", icon: "🎯", text: "Oefen het geslacht van Franse woorden met een snelle quiz." },
@@ -139,6 +139,9 @@ function loadArticles() {
       for (const k of ["title", "description", "gecontroleerd", "bronnen"]) {
         if (!data[k]) throw new Error(`${cat.slug}/${f}: frontmatter mist '${k}'`);
       }
+      // YAML leest "Tekst: meer tekst" als object en "112" als getal; maak er altijd tekst van.
+      const asText = (x) => (x && typeof x === "object" ? Object.entries(x).map(([k, v]) => `${k}: ${v}`).join(", ") : String(x));
+      for (const k of ["kort", "trefwoorden"]) if (Array.isArray(data[k])) data[k] = data[k].map(asText);
       out.push({ ...data, cat, slug: f.replace(/\.md$/, ""), html: marked.parse(content), text: content });
     }
   }
@@ -287,7 +290,7 @@ for (const cat of CATEGORIES) {
 
 write("taal/index.html", taalIndex());
 const tools = [
-  { slug: "woordenboek", title: "Woordenboek Frans–Nederlands", description: "Zoek Franse woorden voor het dagelijkse leven, met lidwoord (le/la) en voorbeeldzin.", intro: "Bijna 800 woorden die je echt nodig hebt in Frankrijk, met het juiste lidwoord. Zoek in het Frans of in het Nederlands. Klik op ☆ om een woord te bewaren.", mount: `<div id="woordenboek" class="tool-app"><noscript>Zet JavaScript aan om het woordenboek te gebruiken.</noscript></div>`, script: "/assets/js/woordenboek.js" },
+  { slug: "woordenboek", title: "Woordenboek Frans–Nederlands", description: "Zoek Franse woorden voor het dagelijkse leven, met lidwoord (le/la) en voorbeeldzin.", intro: "Ruim 800 woorden die je echt nodig hebt in Frankrijk, met het juiste lidwoord. Zoek in het Frans of in het Nederlands. Klik op ☆ om een woord te bewaren.", mount: `<div id="woordenboek" class="tool-app"><noscript>Zet JavaScript aan om het woordenboek te gebruiken.</noscript></div>`, script: "/assets/js/woordenboek.js" },
   { slug: "zinnen", title: "Praktijkzinnen", description: "Kant-en-klare Franse zinnen voor de dokter, de mairie, de bakker, de garage en de telefoon.", intro: "Zinnen die je zo kunt gebruiken, per situatie. Klik op 🔊 om ze te horen (je browser leest ze voor).", mount: `<div id="zinnen" class="tool-app"></div>`, script: "/assets/js/zinnen.js" },
   { slug: "werkwoorden", title: "Franse werkwoorden", description: "De belangrijkste Franse werkwoorden vervoegd in présent, passé composé, imparfait en futur simple.", intro: "De werkwoorden die je elke dag gebruikt, vervoegd in de vier tijden die je het meest nodig hebt.", mount: `<div id="werkwoorden" class="tool-app"></div>`, script: "/assets/js/werkwoorden.js" },
   { slug: "getallen-en-tijd", title: "Getallen, klokkijken en telefoonnummers", description: "Oefen Franse getallen, het uur en telefoonnummers, met uitspraak.", intro: "De getallen zijn voor Belgen en Nederlanders een struikelblok, zeker aan de telefoon. Oefen hier met lezen en luisteren.", mount: `<div id="getallen" class="tool-app"></div>`, script: "/assets/js/getallen.js" },
