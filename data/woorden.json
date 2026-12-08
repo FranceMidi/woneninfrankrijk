@@ -5005,5 +5005,236 @@
   "nl": "wijnoogst",
   "cat": "Natuur en dieren",
   "pl": true
+ },
+ {
+  "fr": "récupérateur d'eau de pluie",
+  "g": "m",
+  "nl": "regenton",
+  "cat": "Huis",
+  "ex": "Le récupérateur d'eau de pluie est plein."
+ },
+ {
+  "fr": "cuve",
+  "g": "f",
+  "nl": "tank, kuip",
+  "cat": "Huis",
+  "ex": "La cuve à fioul est presque vide."
+ },
+ {
+  "fr": "propane",
+  "g": "m",
+  "nl": "propaan",
+  "cat": "Huis",
+  "ex": "Le chauffage marche au propane."
+ },
+ {
+  "fr": "terrain à bâtir",
+  "g": "m",
+  "nl": "bouwgrond",
+  "cat": "Huis",
+  "ex": "Ce terrain à bâtir est viabilisé."
+ },
+ {
+  "fr": "certificat d'urbanisme",
+  "g": "m",
+  "nl": "stedenbouwkundig attest",
+  "cat": "Huis",
+  "ex": "Le notaire a demandé un certificat d'urbanisme."
+ },
+ {
+  "fr": "publication des bans",
+  "g": "f",
+  "nl": "ondertrouw, huwelijksaankondiging",
+  "cat": "Administratie",
+  "ex": "La publication des bans dure dix jours."
+ },
+ {
+  "fr": "témoin",
+  "g": "m",
+  "nl": "getuige",
+  "cat": "Administratie",
+  "ex": "Il faut deux témoins minimum."
+ },
+ {
+  "fr": "séance",
+  "g": "f",
+  "nl": "sessie, beurt",
+  "cat": "Gezondheid",
+  "ex": "J'ai encore trois séances."
+ },
+ {
+  "fr": "psychologue",
+  "g": "m",
+  "nl": "psycholoog",
+  "cat": "Gezondheid",
+  "ex": "Le médecin m'a conseillé un psychologue."
+ },
+ {
+  "fr": "arrêt de travail",
+  "g": "m",
+  "nl": "ziektebriefje, werkonbekwaamheid",
+  "cat": "Gezondheid",
+  "ex": "Le médecin m'a donné un arrêt de travail."
+ },
+ {
+  "fr": "jour de carence",
+  "g": "m",
+  "nl": "wachtdag",
+  "cat": "Gezondheid",
+  "ex": "Il y a trois jours de carence."
+ },
+ {
+  "fr": "appareil auditif",
+  "g": "m",
+  "nl": "hoorapparaat",
+  "cat": "Gezondheid",
+  "ex": "Mon père porte un appareil auditif."
+ },
+ {
+  "fr": "audioprothésiste",
+  "g": "m",
+  "nl": "audicien",
+  "cat": "Gezondheid",
+  "ex": "L'audioprothésiste règle l'appareil."
+ },
+ {
+  "fr": "maison de retraite",
+  "g": "f",
+  "nl": "rusthuis",
+  "cat": "Gezondheid",
+  "ex": "Ma mère vit en maison de retraite."
+ },
+ {
+  "fr": "aide à domicile",
+  "g": "f",
+  "nl": "thuishulp",
+  "cat": "Gezondheid",
+  "ex": "L'aide à domicile vient le matin."
+ },
+ {
+  "fr": "vignette Crit'Air",
+  "g": "f",
+  "nl": "milieuvignet",
+  "cat": "Auto en vervoer",
+  "ex": "Collez la vignette Crit'Air sur le pare-brise."
+ },
+ {
+  "fr": "horodateur",
+  "g": "m",
+  "nl": "parkeermeter",
+  "cat": "Auto en vervoer",
+  "ex": "L'horodateur accepte la carte."
+ },
+ {
+  "fr": "zone bleue",
+  "g": "f",
+  "nl": "blauwe zone",
+  "cat": "Auto en vervoer",
+  "ex": "En zone bleue, il faut un disque."
+ },
+ {
+  "fr": "disque de stationnement",
+  "g": "m",
+  "nl": "parkeerschijf",
+  "cat": "Auto en vervoer",
+  "ex": "N'oubliez pas le disque de stationnement."
+ },
+ {
+  "fr": "fourrière",
+  "g": "f",
+  "nl": "takeldienst, autoschutterij",
+  "cat": "Auto en vervoer",
+  "ex": "Ma voiture est à la fourrière."
+ },
+ {
+  "fr": "accrochage",
+  "g": "m",
+  "nl": "lichte aanrijding",
+  "cat": "Auto en vervoer",
+  "ex": "Ce n'était qu'un petit accrochage."
+ },
+ {
+  "fr": "contrat de travail",
+  "g": "m",
+  "nl": "arbeidscontract",
+  "cat": "Werk en school",
+  "ex": "J'ai signé mon contrat de travail."
+ },
+ {
+  "fr": "CDI",
+  "g": "m",
+  "nl": "contract van onbepaalde duur",
+  "cat": "Werk en school",
+  "ex": "Elle a enfin un CDI."
+ },
+ {
+  "fr": "CDD",
+  "g": "m",
+  "nl": "contract van bepaalde duur",
+  "cat": "Werk en school",
+  "ex": "C'est un CDD de six mois."
+ },
+ {
+  "fr": "salaire brut",
+  "g": "m",
+  "nl": "brutoloon",
+  "cat": "Werk en school",
+  "ex": "Le salaire brut est indiqué en haut."
+ },
+ {
+  "fr": "période d'essai",
+  "g": "f",
+  "nl": "proefperiode",
+  "cat": "Werk en school",
+  "ex": "La période d'essai dure deux mois."
+ },
+ {
+  "fr": "cours de français",
+  "g": "m",
+  "nl": "Franse les",
+  "cat": "Werk en school",
+  "ex": "Je prends des cours de français le mardi."
+ },
+ {
+  "fr": "frelon asiatique",
+  "g": "m",
+  "nl": "Aziatische hoornaar",
+  "cat": "Natuur en dieren",
+  "ex": "Il y a un nid de frelons asiatiques dans l'arbre."
+ },
+ {
+  "fr": "tire-tique",
+  "g": "m",
+  "nl": "tekentang",
+  "cat": "Natuur en dieren",
+  "ex": "Le tire-tique est dans la pharmacie."
+ },
+ {
+  "fr": "couleuvre",
+  "g": "f",
+  "nl": "ringslang",
+  "cat": "Natuur en dieren",
+  "ex": "La couleuvre n'est pas dangereuse."
+ },
+ {
+  "fr": "morsure",
+  "g": "f",
+  "nl": "beet",
+  "cat": "Natuur en dieren",
+  "ex": "La morsure de vipère est rare."
+ },
+ {
+  "fr": "démarchage téléphonique",
+  "g": "m",
+  "nl": "ongevraagde telefonische verkoop",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "Le démarchage téléphonique est interdit."
+ },
+ {
+  "fr": "arnaque",
+  "g": "f",
+  "nl": "oplichterij",
+  "cat": "Mensen en dagelijks leven",
+  "ex": "Attention, c'est une arnaque."
  }
 ]
