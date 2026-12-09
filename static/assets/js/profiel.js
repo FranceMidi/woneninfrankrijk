@@ -1,5 +1,5 @@
 // Profielblok op /mijn-lijst/: punten, beloningen en (als je bent aangemeld) de nieuwsbrief.
-import { esc, supabaseEnabled, getUser, getClient } from "./store.js";
+import { esc, supabaseEnabled, getUser, getClient, syncLeerpad } from "./store.js";
 import { berekenPunten, laadBeloningen, REGELS, bewaarCommunityPunten } from "./punten.js";
 
 const el = document.getElementById("profiel");
@@ -55,12 +55,13 @@ async function nieuwsbrief() {
 
 toon();
 addEventListener("wif-punten", toon);
-// Communitypunten ophalen voor wie is aangemeld (voorstellen en stemmen op /community/).
+// Leerpad en communitypunten ophalen voor wie is aangemeld (voorstellen en stemmen op /community/).
 (async () => {
   if (!supabaseEnabled) return;
   const u = await getUser().catch(() => null);
   if (!u) return;
   const sb = await getClient();
+  try { await syncLeerpad(sb); } catch { /* offline */ }
   try {
     const { data } = await sb.rpc("mijn_community_punten");
     if (data?.[0]) bewaarCommunityPunten(data[0]);

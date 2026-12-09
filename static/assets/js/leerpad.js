@@ -1,7 +1,7 @@
 // Leerpad Frans: overzicht, quiz per les en voortgang.
 // Voortgang staat altijd lokaal (localStorage). Ben je aangemeld, dan gaat hij ook naar Supabase
 // (tabel learn_progress, zie supabase/schema.sql), zodat je hem op al je toestellen hebt.
-import { esc, speak, supabaseEnabled, getClient, getUser } from "./store.js";
+import { esc, speak, supabaseEnabled, getClient, getUser, syncLeerpad } from "./store.js";
 
 const KEY = "wif-leerpad";
 const GESLAAGD = 0.8;
@@ -15,26 +15,7 @@ async function haalAccount() {
   if (!supabaseEnabled) return null;
   const user = await getUser().catch(() => null);
   if (!user) return null;
-  const sb = await getClient();
-  const { data, error } = await sb.from("learn_progress").select("les_id, best_score, voltooid, pogingen, updated_at");
-  if (error) { console.warn(error); return user; }
-  // samenvoegen: hoogste score wint
-  const s = lees();
-  for (const r of data) {
-    const lok = s.lessen[r.les_id] || {};
-    s.lessen[r.les_id] = {
-      best: Math.max(lok.best || 0, r.best_score || 0),
-      voltooid: Boolean(lok.voltooid || r.voltooid),
-      pogingen: Math.max(lok.pogingen || 0, r.pogingen || 0),
-      datum: lok.datum || (r.updated_at || "").slice(0, 10),
-    };
-  }
-  schrijf(s);
-  // lokaal gedane lessen die nog niet in het account staan, meenemen
-  const ontbreekt = Object.entries(s.lessen).filter(([id]) => !data.some((r) => r.les_id === id));
-  if (ontbreekt.length) {
-    await sb.from("learn_progress").upsert(ontbreekt.map(([id, v]) => ({ les_id: id, best_score: v.best || 0, voltooid: !!v.voltooid, pogingen: v.pogingen || 0 })), { onConflict: "user_id,les_id" });
-  }
+  await syncLeerpad(await getClient());
   return user;
 }
 
