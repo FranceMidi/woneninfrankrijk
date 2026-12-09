@@ -59,6 +59,9 @@ async function renderList() {
 
 if (supabaseEnabled) { const sb = await getClient(); sb?.auth.onAuthStateChange(async (ev) => { if (ev === "SIGNED_IN") {
   await syncLocalToAccount(); renderAccount(); renderList();
+  // Kwam je hier om in te loggen vanuit de community? Dan terug daarheen.
+  const terug = localStorage.getItem("wif-terug");
+  if (terug && terug.startsWith("/")) { localStorage.removeItem("wif-terug"); location.href = terug; return; }
   nieuwsbriefNaGoogle();
 } }); }
 renderAccount(); renderList();

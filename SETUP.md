@@ -93,3 +93,15 @@ De sitemap (`/sitemap.xml`) en `robots.txt` worden bij elke build gemaakt in `sc
 3. Terug in Search Console op **Verifiëren** klikken.
 4. **Sitemaps** → `https://woneninfrankrijk.fr/sitemap.xml` indienen.
 5. Optioneel: **URL-inspectie** → `https://woneninfrankrijk.fr/` → **Indexering aanvragen**, om de startpagina sneller te laten crawlen.
+
+## Community (voorstellen en stemmen, /community/)
+
+1. Supabase → **SQL Editor** → plak `supabase/community.sql` → **Run**. Onderaan moet `3 | true | true` staan.
+2. Maak jezelf beheerder (één keer, met het e-mailadres waarmee je op de site inlogt; log eerst één keer in op /mijn-lijst/ zodat het account bestaat):
+   ```sql
+   insert into public.community_beheerders (user_id)
+   select id from auth.users where email = 'JOUW@EMAILADRES' on conflict do nothing;
+   ```
+3. Op /community/ zie je dan onderaan het blok **Beheer**: nieuwe voorstellen goedkeuren of niet kiezen, en gekozen voorstellen op *In de maak* en *Klaar* (met link) zetten.
+
+Punten: 25 per goedgekeurd voorstel, +100 als het klaar is, 1 per stem op een voorstel van iemand anders. Ze tellen mee in het profiel op /mijn-lijst/.
