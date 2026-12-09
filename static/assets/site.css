@@ -505,3 +505,4 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
   nav.links { gap: 14px; }
   .nav-account span { display: none; }
 }
+.steun-knop { margin: 28px 0 22px; }
