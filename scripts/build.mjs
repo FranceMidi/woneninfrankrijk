@@ -126,7 +126,8 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
       <a href="/sos/" class="nav-sos" title="Noodnummers en Waar ben ik?">SOS</a>
       <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
-    <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg, rijbewijs…"></form>
+    <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg…"></form>${STEUN.url ? `
+    <a class="nav-steun" href="/steun/" title="Wonen in Frankrijk is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}
   </div>
 </header>
 ${crumbHtml}
