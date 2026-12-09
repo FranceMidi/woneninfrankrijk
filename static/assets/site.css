@@ -52,7 +52,7 @@ p { margin: 0; }
 /* Kop */
 .tricolore { height: 6px; background: linear-gradient(90deg, var(--bleu) 0 33.3%, #fff 33.3% 66.6%, var(--rouge) 66.6%); border-bottom: 1px solid var(--line); }
 header.nav { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
-header.nav .wrap { display: flex; align-items: center; gap: 22px; min-height: 70px; flex-wrap: wrap; padding-block: 10px; }
+header.nav .wrap { display: flex; align-items: center; gap: 18px; min-height: 70px; flex-wrap: wrap; padding-block: 10px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
 .logo img { display: block; height: 56px; width: auto; }
 .logo:hover img { opacity: .85; }
@@ -63,12 +63,13 @@ nav.links a { text-decoration: none; color: var(--ink); font-weight: 500; font-s
 nav.links a:hover { color: var(--rouge); }
 nav.links .nav-sos { background: var(--rouge); color: #fff; font-weight: 700; padding: 4px 14px; border-radius: 999px; text-decoration: none; letter-spacing: .04em; }
 nav.links .nav-sos:hover { background: #b81e25; color: #fff; }
-.search input { font: inherit; font-size: 15px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; width: 260px; background: var(--ciel); }
+.search input { font: inherit; font-size: 15px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; width: 210px; background: var(--ciel); }
 @media (max-width: 860px) {
   .logo img { height: 40px; }
   nav.links { order: 3; width: 100%; gap: 14px; }
   .search { order: 4; width: 100%; }
   .search input { width: 100%; }
+  .nav-steun { order: 2; }
 }
 .crumbs { font-size: 14px; color: var(--ink-soft); padding-top: 16px; }
 .crumbs a { color: var(--ink-soft); }
@@ -491,3 +492,6 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .steun-balk a { font-weight: 600; }
 @media print { .box-steun, .steun-balk { display: none; } }
 @media (max-width: 900px) { .steun-balk { display: none; } }
+.nav-steun { display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; border-radius: 999px; background: #fff6ee; border: 1px solid #f3d9c4; color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
+.nav-steun:hover { background: #ffe9d6; color: var(--rouge); }
+@media print { .nav-steun { display: none; } }
