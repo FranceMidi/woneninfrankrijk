@@ -10,6 +10,7 @@ const DIST = path.join(ROOT, "dist");
 const SITE = "https://woneninfrankrijk.fr";
 const FM = "https://francemidi.com";
 const STEUN = JSON.parse(fs.readFileSync(new URL("../data/steun.json", import.meta.url), "utf8"));
+const steunBox = STEUN.url ? `<div class="box box-steun"><p class="box-title">☕ Steun deze gids</p><p>Alles hier is gratis en zonder reclame. Een kleine bijdrage helpt om dat zo te houden.</p><p><a class="btn btn-rouge" href="/steun/">Trakteer ons op een koffie</a></p></div>` : "";
 
 const CATEGORIES = [
   { slug: "huis", name: "Huis", icon: "🏡", intro: "Huren, verzekeren, energie en water: alles rond je dak boven je hoofd." },
@@ -153,7 +154,8 @@ ${body}
         <li><a href="${FM}/">francemidi.com</a></li>
         <li><a href="${FM}/diensten/">Hulp bij kopen en verhuren</a></li>
         <li><a href="${FM}/proefwonen/">Proefwonen in de Gard</a></li>
-        <li><a href="${FM}/blog/">Nieuws op de blog</a></li>
+        <li><a href="${FM}/blog/">Nieuws op de blog</a></li>${STEUN.url ? `
+        <li><a href="/steun/">☕ Steun deze gids</a></li>` : ""}
       </ul>
     </div>
   </div>
@@ -229,9 +231,11 @@ function articlePage(a, siblings) {
       ${fm ? `<div class="box box-fm"><p class="box-title">Verder lezen op France Midi</p><ul>${fm}</ul></div>` : ""}
       <div class="box"><p class="box-title">Officiële bronnen</p><ul class="bronnen">${bronnen}</ul></div>
       ${more ? `<div class="box"><p class="box-title">Meer over ${a.cat.name.toLowerCase()}</p><ul>${more}</ul></div>` : ""}
+      ${steunBox}
     </aside>
   </div>
 </article>
+${STEUN.url ? `<div class="wrap"><p class="steun-balk">☕ <b>Had je iets aan dit artikel?</b> Wonen in Frankrijk is gratis en zonder reclame. <a href="/steun/">Trakteer ons op een koffie</a></p></div>` : ""}
 <div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/" + a.slug)}</div>`;
   return layout({
     title: a.title,
@@ -289,6 +293,7 @@ function homePage(articles) {
     <a class="hero-sos" href="/sos/">🚨 Noodnummers</a>
     <a href="/app/">📲 Gratis app, werkt ook offline</a>
     <a href="/community/">💡 Community: stel voor, stem mee</a>
+    ${STEUN.url ? `<a href="/steun/">☕ Steun deze gratis gids</a>` : ""}
   </div>
 </div></section>
 

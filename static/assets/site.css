@@ -484,3 +484,10 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .steun ul { padding-left: 1.1em; } .steun li { margin: 8px 0; }
 .steun-klein { font-size: 14px; color: #5a6275; }
 .steun-regel { margin: 14px 0 0; font-size: 15px; color: #5a6275; }
+.box-steun { background: #fff6ee; border-color: #f3d9c4; }
+.box-steun p { margin: 0 0 10px; font-size: 15px; }
+.box-steun .btn { font-size: 15px; padding: 9px 14px; }
+.steun-balk { margin: 28px 0 0; padding: 14px 18px; background: #fff6ee; border: 1px solid #f3d9c4; border-radius: 12px; font-size: 16px; }
+.steun-balk a { font-weight: 600; }
+@media print { .box-steun, .steun-balk { display: none; } }
+@media (max-width: 900px) { .steun-balk { display: none; } }
