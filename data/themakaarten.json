@@ -1153,7 +1153,7 @@
   },
   {
     "id": "sanitair",
-    "titel": "Gîte: sanitair en loodgieterij",
+    "titel": "Gîte: plomberie, kranen en lekken",
     "fr": "La plomberie",
     "icoon": "🚰",
     "intro": "Een lekkende kraan, een verstopte afvoer of een boiler die niet meer warm wordt: zo leg je het uit aan de loodgieter of in de winkel.",
@@ -1263,6 +1263,121 @@
       {
         "fr": "C'est urgent, les clients arrivent samedi.",
         "nl": "Het is dringend, de gasten komen zaterdag aan."
+      }
+    ]
+  },
+  {
+    "id": "buizen-en-koppelingen",
+    "titel": "Gîte: plomberie, buizen en koppelingen",
+    "fr": "Les tubes et les raccords",
+    "icoon": "🔧",
+    "intro": "Het tweede deel plomberie: de buizen, koppelstukken en kranen die je in de bouwmarkt of bij de loodgieter hoort.",
+    "woorden": [
+      {
+        "fr": "tube PER",
+        "g": "m",
+        "nl": "PER-buis (flexibele kunststofbuis)",
+        "beeld": "tube-per",
+        "ex": "Le tube PER rouge, c'est pour l'eau chaude.",
+        "exnl": "De rode PER-buis is voor het warme water."
+      },
+      {
+        "fr": "tube multicouche",
+        "g": "m",
+        "nl": "meerlagenbuis",
+        "beeld": "tube-multicouche",
+        "ex": "Le multicouche se cintre à la main.",
+        "exnl": "Meerlagenbuis kun je met de hand buigen."
+      },
+      {
+        "fr": "tube cuivre",
+        "g": "m",
+        "nl": "koperen buis",
+        "beeld": "tube-cuivre",
+        "ex": "L'ancienne installation est en tube cuivre.",
+        "exnl": "De oude installatie is in koperen buis."
+      },
+      {
+        "fr": "tube PVC",
+        "g": "m",
+        "nl": "pvc-buis",
+        "beeld": "tube-pvc",
+        "ex": "L'évacuation est en tube PVC de quarante.",
+        "exnl": "De afvoer is in pvc-buis van veertig."
+      },
+      {
+        "fr": "raccord à sertir",
+        "g": "m",
+        "nl": "persfitting",
+        "beeld": "raccord-a-sertir",
+        "ex": "Il faut une pince à sertir pour ce raccord.",
+        "exnl": "Voor deze fitting heb je een perstang nodig."
+      },
+      {
+        "fr": "coude",
+        "g": "m",
+        "nl": "bocht, knie",
+        "beeld": "coude",
+        "ex": "Un coude à quatre-vingt-dix degrés, s'il vous plaît.",
+        "exnl": "Een bocht van negentig graden, alstublieft."
+      },
+      {
+        "fr": "té",
+        "g": "m",
+        "nl": "T-stuk",
+        "beeld": "te",
+        "ex": "Avec un té, je fais une dérivation pour le lave-linge.",
+        "exnl": "Met een T-stuk maak ik een aftakking voor de wasmachine."
+      },
+      {
+        "fr": "manchon",
+        "g": "m",
+        "nl": "verbindingsmof",
+        "beeld": "manchon",
+        "ex": "Le manchon relie deux tubes du même diamètre.",
+        "exnl": "De mof verbindt twee buizen met dezelfde diameter."
+      },
+      {
+        "fr": "vanne quart de tour",
+        "g": "f",
+        "nl": "kogelkraan",
+        "beeld": "vanne-quart-de-tour",
+        "ex": "Fermez la vanne quart de tour avant de démonter.",
+        "exnl": "Draai de kogelkraan dicht voor je iets losmaakt."
+      },
+      {
+        "fr": "ruban téflon",
+        "g": "m",
+        "nl": "teflontape",
+        "beeld": "ruban-teflon",
+        "ex": "Mettez du ruban téflon sur le filetage.",
+        "exnl": "Doe teflontape op de schroefdraad."
+      },
+      {
+        "fr": "filasse",
+        "g": "f",
+        "nl": "vlas (hennep)",
+        "beeld": "filasse",
+        "ex": "Le plombier préfère la filasse et la pâte à joint.",
+        "exnl": "De loodgieter gebruikt liever vlas en afdichtingspasta."
+      },
+      {
+        "fr": "pince multiprise",
+        "g": "f",
+        "nl": "waterpomptang",
+        "beeld": "pince-multiprise",
+        "ex": "Serrez l'écrou avec la pince multiprise.",
+        "exnl": "Draai de moer aan met de waterpomptang."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "C'est quel diamètre ? Du seize ou du vingt ?",
+        "nl": "Welke diameter is het? Zestien of twintig?"
+      },
+      {
+        "fr": "Il me faut un raccord pour passer du cuivre au PER.",
+        "nl": "Ik heb een overgangsstuk nodig van koper naar PER."
       }
     ]
   },
