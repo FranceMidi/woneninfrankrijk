@@ -4,18 +4,21 @@
 // De API-sleutel wordt door de netwerkproxy toegevoegd (Network secret voor api.elevenlabs.io).
 // id = eerste 12 hex tekens van sha1(tekst), zoals de bestaande opnames.
 import fs from "fs"; import crypto from "crypto";
-const VOICE = "i21CEl4V2LyRfaESBSjO", MODEL = "eleven_multilingual_v2";
+// STEM=<voice_id> kiest een andere stem (vrouw: Clémence i21CEl4V2LyRfaESBSjO, man: Paul K 0igQGE0lbNpTaWsexf1r).
+// OPNIEUW=1 neemt ook teksten op die al een opname hebben (overschrijft de mp3).
+const VOICE = process.env.STEM || "i21CEl4V2LyRfaESBSjO", MODEL = "eleven_multilingual_v2";
 const lijst = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 const max = Number(process.argv[3] || Infinity);
 const JSONF = "data/uitspraak.json";
 const have = JSON.parse(fs.readFileSync(JSONF, "utf8"));
-const todo = lijst.filter((t) => t && !(t in have)).slice(0, max);
+const OPNIEUW = process.env.OPNIEUW === "1";
+const todo = lijst.filter((t) => t && (OPNIEUW || !(t in have))).slice(0, max);
 const bewaar = () => fs.writeFileSync(JSONF, "{\n" + Object.entries(have).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(",\n") + "\n}\n");
 let klaar = 0, fout = 0;
 async function neem(t) {
   const id = crypto.createHash("sha1").update(t).digest("hex").slice(0, 12);
   const f = `static/audio/fr/${id}.mp3`;
-  if (!fs.existsSync(f)) {
+  if (OPNIEUW || !fs.existsSync(f)) {
     for (let poging = 1; ; poging++) {
       const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICE}?output_format=mp3_44100_64`, {
         method: "POST", headers: { "content-type": "application/json", accept: "audio/mpeg" },
