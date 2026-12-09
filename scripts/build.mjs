@@ -585,7 +585,7 @@ if (STEUN.url) {
     <ul>
       <li><b>Nakijken:</b> elke pagina controleren we bij de officiële Franse bronnen, en opnieuw als de regels veranderen.</li>
       <li><b>Franse stemmen:</b> steeds meer woorden krijgen een natuurlijk klinkende Franse stem (ElevenLabs, betaald per opname) in plaats van de computerstem van je toestel.</li>
-      <li><b>Tekeningen:</b> elke themakaart heeft eigen tekeningen.</li>
+      <li><b>Tekeningen:</b> elke themakaart heeft eigen tekeningen, gemaakt met een betaalde tekentool (ElevenLabs, betaald per beeld).</li>
       <li><b>Hosting en app:</b> de site, de offline app en je bewaarde woorden draaien op servers die we betalen.</li>
     </ul>
     <p>Heb je iets aan deze gids gehad? Trakteer ons op een croissant of een koffie. Elke bijdrage, klein of groot, helpt om de gids gratis te houden.</p>
