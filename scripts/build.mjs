@@ -397,7 +397,7 @@ THEMAKAARTEN.forEach((t, idx) => {
   <p class="tk-printtitel"><b>${esc(t.titel)}</b> · <i lang="fr">${esc(t.fr)}</i> · le = blauw, la = rood · woneninfrankrijk.fr</p>
   <div class="tk-kaarten">${t.woorden.map((w) => `
     <article class="tk-kaart">
-      <div class="tk-knoppen"><button class="icon-btn" type="button" data-bewaar='${esc(JSON.stringify({ fr: w.fr, nl: w.nl, g: w.g }))}' aria-pressed="false" aria-label="Bewaar ${esc(w.fr)} in Mijn woorden">☆</button><button class="icon-btn" type="button" data-say="${esc(lidwoord(w) + w.fr)}" aria-label="Luister">🔊</button></div>
+      <div class="tk-knoppen"><button class="icon-btn" type="button" data-bewaar="${esc(JSON.stringify({ fr: w.fr, nl: w.nl, g: w.g }))}" aria-pressed="false" aria-label="Bewaar ${esc(w.fr)} in Mijn woorden">☆</button><button class="icon-btn" type="button" data-say="${esc(lidwoord(w) + w.fr)}" aria-label="Luister">🔊</button></div>
       <img src="/themakaarten/${t.id}/${w.beeld}.webp" alt="${esc(w.nl)}" width="240" height="240" loading="lazy">
       <h2 lang="fr"><span class="tk-lw tk-${w.g}">${esc(lidwoord(w).trim())}</span>${lidwoord(w).endsWith("'") ? "" : " "}${esc(w.fr)}</h2>
       <p class="tk-nl">${esc(w.nl)}</p>

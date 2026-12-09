@@ -1,462 +1,692 @@
 [
- {
-  "id": "handgereedschap",
-  "titel": "Bouwmarkt: handgereedschap",
-  "fr": "L'outillage à main",
-  "icoon": "🔨",
-  "intro": "Niet zomaar 'een hamer' of 'een schroevendraaier': in de Franse bouwmarkt vraag je naar het juiste soort. Blauw is le, rood is la.",
-  "woorden": [
-   {
-    "fr": "marteau",
-    "g": "m",
-    "nl": "klauwhamer",
-    "beeld": "marteau",
-    "ex": "Le marteau sert à planter les clous.",
-    "exnl": "Met de hamer sla je nagels in."
-   },
-   {
-    "fr": "massette",
-    "g": "f",
-    "nl": "vuist, kleine moker",
-    "beeld": "massette",
-    "ex": "Prends la massette et le burin.",
-    "exnl": "Neem de vuist en de beitel."
-   },
-   {
-    "fr": "masse",
-    "g": "f",
-    "nl": "voorhamer, grote moker",
-    "beeld": "masse",
-    "ex": "Il faut une masse pour casser ce mur.",
-    "exnl": "Je hebt een voorhamer nodig om die muur te slopen."
-   },
-   {
-    "fr": "maillet",
-    "g": "m",
-    "nl": "rubberhamer",
-    "beeld": "maillet",
-    "ex": "On pose les pavés avec un maillet.",
-    "exnl": "De klinkers leg je met een rubberhamer."
-   },
-   {
-    "fr": "tournevis plat",
-    "g": "m",
-    "nl": "platte schroevendraaier",
-    "beeld": "tournevis-plat",
-    "ex": "Ce tournevis plat est trop large.",
-    "exnl": "Deze platte schroevendraaier is te breed."
-   },
-   {
-    "fr": "tournevis cruciforme",
-    "g": "m",
-    "nl": "kruiskopschroevendraaier",
-    "beeld": "tournevis-cruciforme",
-    "ex": "J'ai besoin d'un tournevis cruciforme.",
-    "exnl": "Ik heb een kruiskopschroevendraaier nodig."
-   },
-   {
-    "fr": "pince universelle",
-    "g": "f",
-    "nl": "combinatietang",
-    "beeld": "pince-universelle",
-    "ex": "La pince universelle est dans la caisse à outils.",
-    "exnl": "De combinatietang zit in de gereedschapskist."
-   },
-   {
-    "fr": "pince coupante",
-    "g": "f",
-    "nl": "zijkniptang",
-    "beeld": "pince-coupante",
-    "ex": "Coupe le fil avec la pince coupante.",
-    "exnl": "Knip de draad door met de zijkniptang."
-   },
-   {
-    "fr": "clé plate",
-    "g": "f",
-    "nl": "steeksleutel",
-    "beeld": "cle-plate",
-    "ex": "Quelle taille de clé plate ? Treize ?",
-    "exnl": "Welke maat steeksleutel? Dertien?"
-   },
-   {
-    "fr": "clé à molette",
-    "g": "f",
-    "nl": "Engelse sleutel",
-    "beeld": "cle-a-molette",
-    "ex": "La clé à molette s'adapte à tous les écrous.",
-    "exnl": "De Engelse sleutel past op alle moeren."
-   },
-   {
-    "fr": "scie égoïne",
-    "g": "f",
-    "nl": "handzaag",
-    "beeld": "scie-egoine",
-    "ex": "Je coupe la planche avec une scie égoïne.",
-    "exnl": "Ik zaag de plank met een handzaag."
-   },
-   {
-    "fr": "cutter",
-    "g": "m",
-    "nl": "breekmes",
-    "beeld": "cutter",
-    "ex": "Attention, le cutter coupe très bien.",
-    "exnl": "Opgelet, het breekmes snijdt heel goed."
-   }
-  ],
-  "zinnen": [
-   {
-    "fr": "Où se trouve le rayon outillage ?",
-    "nl": "Waar is de afdeling gereedschap?"
-   },
-   {
-    "fr": "Vous avez ce modèle en plus petit ?",
-    "nl": "Hebt u dit model kleiner?"
-   }
-  ]
- },
- {
-  "id": "elektrisch-gereedschap",
-  "titel": "Bouwmarkt: elektrisch gereedschap",
-  "fr": "L'outillage électroportatif",
-  "icoon": "🔌",
-  "intro": "Boren, schroeven, slijpen en zagen. Let op het verschil tussen een gewone boormachine, een klopboor en een boorhamer.",
-  "woorden": [
-   {
-    "fr": "perceuse",
-    "g": "f",
-    "nl": "boormachine",
-    "beeld": "perceuse",
-    "ex": "Cette perceuse est branchée sur le secteur.",
-    "exnl": "Deze boormachine werkt op het stopcontact."
-   },
-   {
-    "fr": "perceuse-visseuse",
-    "g": "f",
-    "nl": "accuboormachine, schroefboormachine",
-    "beeld": "perceuse-visseuse",
-    "ex": "La perceuse-visseuse est livrée avec deux batteries.",
-    "exnl": "De accuboormachine wordt geleverd met twee batterijen."
-   },
-   {
-    "fr": "perceuse à percussion",
-    "g": "f",
-    "nl": "klopboormachine",
-    "beeld": "perceuse-a-percussion",
-    "ex": "Pour le béton, il faut une perceuse à percussion.",
-    "exnl": "Voor beton heb je een klopboormachine nodig."
-   },
-   {
-    "fr": "perforateur",
-    "g": "m",
-    "nl": "boorhamer",
-    "beeld": "perforateur",
-    "ex": "Le perforateur perce la pierre sans effort.",
-    "exnl": "De boorhamer boort moeiteloos door steen."
-   },
-   {
-    "fr": "visseuse à chocs",
-    "g": "f",
-    "nl": "slagschroevendraaier",
-    "beeld": "visseuse-a-chocs",
-    "ex": "La visseuse à chocs serre les grosses vis.",
-    "exnl": "De slagschroevendraaier draait de grote schroeven vast."
-   },
-   {
-    "fr": "meuleuse",
-    "g": "f",
-    "nl": "haakse slijper",
-    "beeld": "meuleuse",
-    "ex": "Mets des lunettes avant d'utiliser la meuleuse.",
-    "exnl": "Zet een veiligheidsbril op voor je de haakse slijper gebruikt."
-   },
-   {
-    "fr": "scie sauteuse",
-    "g": "f",
-    "nl": "decoupeerzaag",
-    "beeld": "scie-sauteuse",
-    "ex": "Avec la scie sauteuse, on coupe des courbes.",
-    "exnl": "Met de decoupeerzaag zaag je bochten."
-   },
-   {
-    "fr": "scie circulaire",
-    "g": "f",
-    "nl": "cirkelzaag",
-    "beeld": "scie-circulaire",
-    "ex": "La scie circulaire coupe droit et vite.",
-    "exnl": "De cirkelzaag zaagt recht en snel."
-   },
-   {
-    "fr": "ponceuse",
-    "g": "f",
-    "nl": "schuurmachine",
-    "beeld": "ponceuse",
-    "ex": "Je passe la ponceuse avant de peindre.",
-    "exnl": "Ik schuur met de schuurmachine voor ik verf."
-   },
-   {
-    "fr": "décapeur thermique",
-    "g": "m",
-    "nl": "heteluchtpistool",
-    "beeld": "decapeur-thermique",
-    "ex": "Le décapeur thermique enlève la vieille peinture.",
-    "exnl": "Het heteluchtpistool haalt de oude verf weg."
-   },
-   {
-    "fr": "rallonge",
-    "g": "f",
-    "nl": "verlengkabel",
-    "beeld": "rallonge",
-    "ex": "La rallonge fait vingt-cinq mètres.",
-    "exnl": "De verlengkabel is vijfentwintig meter lang."
-   },
-   {
-    "fr": "batterie",
-    "g": "f",
-    "nl": "accu, batterij",
-    "beeld": "batterie",
-    "ex": "La batterie est vide, je la recharge.",
-    "exnl": "De accu is leeg, ik laad hem op."
-   }
-  ],
-  "zinnen": [
-   {
-    "fr": "Est-ce que la batterie est fournie ?",
-    "nl": "Zit de accu erbij?"
-   },
-   {
-    "fr": "Je voudrais louer un perforateur pour la journée.",
-    "nl": "Ik wil een boorhamer huren voor een dag."
-   }
-  ]
- },
- {
-  "id": "bevestigen",
-  "titel": "Bouwmarkt: schroeven, pluggen en lijm",
-  "fr": "La visserie et la fixation",
-  "icoon": "🔩",
-  "intro": "Alles om iets vast te zetten: van schroef en plug tot silicone. Handig om naar het juiste rek te vragen.",
-  "woorden": [
-   {
-    "fr": "vis",
-    "g": "f",
-    "nl": "schroef",
-    "beeld": "vis",
-    "ex": "Il me faut des vis de quatre centimètres.",
-    "exnl": "Ik heb schroeven van vier centimeter nodig."
-   },
-   {
-    "fr": "clou",
-    "g": "m",
-    "nl": "nagel",
-    "beeld": "clou",
-    "ex": "Ce clou est trop court.",
-    "exnl": "Deze nagel is te kort."
-   },
-   {
-    "fr": "cheville",
-    "g": "f",
-    "nl": "plug",
-    "beeld": "cheville",
-    "ex": "Mets une cheville avant de visser dans le mur.",
-    "exnl": "Steek er een plug in voor je in de muur schroeft."
-   },
-   {
-    "fr": "boulon",
-    "g": "m",
-    "nl": "bout",
-    "beeld": "boulon",
-    "ex": "Le boulon tient les deux planches ensemble.",
-    "exnl": "De bout houdt de twee planken samen."
-   },
-   {
-    "fr": "écrou",
-    "g": "m",
-    "nl": "moer",
-    "beeld": "ecrou",
-    "ex": "L'écrou est desserré.",
-    "exnl": "De moer zit los."
-   },
-   {
-    "fr": "rondelle",
-    "g": "f",
-    "nl": "sluitring",
-    "beeld": "rondelle",
-    "ex": "N'oublie pas la rondelle sous l'écrou.",
-    "exnl": "Vergeet de sluitring onder de moer niet."
-   },
-   {
-    "fr": "foret",
-    "g": "m",
-    "nl": "boor (boortje)",
-    "beeld": "foret",
-    "ex": "Il faut un foret à béton de six.",
-    "exnl": "Je hebt een betonboor van zes nodig."
-   },
-   {
-    "fr": "embout",
-    "g": "m",
-    "nl": "bitje",
-    "beeld": "embout",
-    "ex": "Cet embout ne va pas sur la vis.",
-    "exnl": "Dit bitje past niet op de schroef."
-   },
-   {
-    "fr": "colle",
-    "g": "f",
-    "nl": "lijm",
-    "beeld": "colle",
-    "ex": "Cette colle sèche en une heure.",
-    "exnl": "Deze lijm droogt in een uur."
-   },
-   {
-    "fr": "pâte à bois",
-    "g": "f",
-    "nl": "houtplamuur",
-    "beeld": "pate-a-bois",
-    "ex": "Je bouche les trous avec de la pâte à bois.",
-    "exnl": "Ik vul de gaten met houtplamuur."
-   },
-   {
-    "fr": "cartouche de silicone",
-    "g": "f",
-    "nl": "koker silicone",
-    "beeld": "cartouche-silicone",
-    "ex": "Une cartouche de silicone blanche, s'il vous plaît.",
-    "exnl": "Een koker witte silicone, alstublieft."
-   },
-   {
-    "fr": "pistolet à silicone",
-    "g": "m",
-    "nl": "kitpistool",
-    "beeld": "pistolet-silicone",
-    "ex": "Le pistolet à silicone est vendu à part.",
-    "exnl": "Het kitpistool wordt apart verkocht."
-   }
-  ],
-  "zinnen": [
-   {
-    "fr": "Vous vendez les vis au détail ?",
-    "nl": "Verkoopt u de schroeven per stuk?"
-   },
-   {
-    "fr": "Quelle cheville pour une cloison en placo ?",
-    "nl": "Welke plug voor een gipskartonwand?"
-   }
-  ]
- },
- {
-  "id": "meten-en-schilderen",
-  "titel": "Bouwmarkt: meten en schilderen",
-  "fr": "Mesurer et peindre",
-  "icoon": "🖌️",
-  "intro": "Opmeten, afplakken, plamuren en schilderen: de woorden voor elke opknapklus.",
-  "woorden": [
-   {
-    "fr": "mètre ruban",
-    "g": "m",
-    "nl": "rolmeter",
-    "beeld": "metre-ruban",
-    "ex": "Le mètre ruban fait cinq mètres.",
-    "exnl": "De rolmeter is vijf meter lang."
-   },
-   {
-    "fr": "niveau à bulle",
-    "g": "m",
-    "nl": "waterpas",
-    "beeld": "niveau-a-bulle",
-    "ex": "Vérifie avec le niveau à bulle.",
-    "exnl": "Controleer met de waterpas."
-   },
-   {
-    "fr": "équerre",
-    "g": "f",
-    "nl": "winkelhaak",
-    "beeld": "equerre",
-    "ex": "L'équerre sert à tracer un angle droit.",
-    "exnl": "Met de winkelhaak teken je een rechte hoek."
-   },
-   {
-    "fr": "crayon de menuisier",
-    "g": "m",
-    "nl": "timmermanspotlood",
-    "beeld": "crayon-menuisier",
-    "ex": "Je marque la coupe au crayon de menuisier.",
-    "exnl": "Ik duid de zaagsnede aan met een timmermanspotlood."
-   },
-   {
-    "fr": "pinceau",
-    "g": "m",
-    "nl": "penseel, kwast",
-    "beeld": "pinceau",
-    "ex": "Lavez le pinceau à l'eau.",
-    "exnl": "Was de kwast uit met water."
-   },
-   {
-    "fr": "rouleau",
-    "g": "m",
-    "nl": "verfrol",
-    "beeld": "rouleau",
-    "ex": "Avec un rouleau, on peint plus vite.",
-    "exnl": "Met een verfrol schilder je sneller."
-   },
-   {
-    "fr": "bac à peinture",
-    "g": "m",
-    "nl": "verfbak",
-    "beeld": "bac-peinture",
-    "ex": "Verse la peinture dans le bac.",
-    "exnl": "Giet de verf in de verfbak."
-   },
-   {
-    "fr": "bâche",
-    "g": "f",
-    "nl": "afdekzeil",
-    "beeld": "bache",
-    "ex": "Pose une bâche pour protéger le sol.",
-    "exnl": "Leg een afdekzeil om de vloer te beschermen."
-   },
-   {
-    "fr": "ruban de masquage",
-    "g": "m",
-    "nl": "afplakband",
-    "beeld": "ruban-masquage",
-    "ex": "Le ruban de masquage protège les plinthes.",
-    "exnl": "Het afplakband beschermt de plinten."
-   },
-   {
-    "fr": "papier de verre",
-    "g": "m",
-    "nl": "schuurpapier",
-    "beeld": "papier-de-verre",
-    "ex": "Un papier de verre grain cent vingt, s'il vous plaît.",
-    "exnl": "Schuurpapier korrel honderdtwintig, alstublieft."
-   },
-   {
-    "fr": "enduit",
-    "g": "m",
-    "nl": "plamuur, vulmiddel voor muren",
-    "beeld": "enduit",
-    "ex": "L'enduit doit sécher avant de poncer.",
-    "exnl": "De plamuur moet drogen voor je schuurt."
-   },
-   {
-    "fr": "couteau à enduire",
-    "g": "m",
-    "nl": "plamuurmes",
-    "beeld": "couteau-enduire",
-    "ex": "Étale l'enduit avec le couteau à enduire.",
-    "exnl": "Smeer de plamuur uit met het plamuurmes."
-   }
-  ],
-  "zinnen": [
-   {
-    "fr": "Vous pouvez me faire cette teinte ?",
-    "nl": "Kunt u deze kleur voor mij mengen?"
-   },
-   {
-    "fr": "Combien de pots pour vingt mètres carrés ?",
-    "nl": "Hoeveel potten voor twintig vierkante meter?"
-   }
-  ]
- }
+  {
+    "id": "handgereedschap",
+    "titel": "Bouwmarkt: handgereedschap",
+    "fr": "L'outillage à main",
+    "icoon": "🔨",
+    "intro": "Niet zomaar 'een hamer' of 'een schroevendraaier': in de Franse bouwmarkt vraag je naar het juiste soort. Blauw is le, rood is la.",
+    "woorden": [
+      {
+        "fr": "marteau",
+        "g": "m",
+        "nl": "klauwhamer",
+        "beeld": "marteau",
+        "ex": "Le marteau sert à planter les clous.",
+        "exnl": "Met de hamer sla je nagels in."
+      },
+      {
+        "fr": "massette",
+        "g": "f",
+        "nl": "vuist, kleine moker",
+        "beeld": "massette",
+        "ex": "Prends la massette et le burin.",
+        "exnl": "Neem de vuist en de beitel."
+      },
+      {
+        "fr": "masse",
+        "g": "f",
+        "nl": "voorhamer, grote moker",
+        "beeld": "masse",
+        "ex": "Il faut une masse pour casser ce mur.",
+        "exnl": "Je hebt een voorhamer nodig om die muur te slopen."
+      },
+      {
+        "fr": "maillet en caoutchouc",
+        "g": "m",
+        "nl": "rubberhamer",
+        "beeld": "maillet",
+        "ex": "On pose les pavés avec un maillet en caoutchouc.",
+        "exnl": "De klinkers leg je met een rubberhamer."
+      },
+      {
+        "fr": "tournevis plat",
+        "g": "m",
+        "nl": "platte schroevendraaier",
+        "beeld": "tournevis-plat",
+        "ex": "Ce tournevis plat est trop large.",
+        "exnl": "Deze platte schroevendraaier is te breed."
+      },
+      {
+        "fr": "tournevis cruciforme",
+        "g": "m",
+        "nl": "kruiskopschroevendraaier",
+        "beeld": "tournevis-cruciforme",
+        "ex": "J'ai besoin d'un tournevis cruciforme.",
+        "exnl": "Ik heb een kruiskopschroevendraaier nodig."
+      },
+      {
+        "fr": "pince universelle",
+        "g": "f",
+        "nl": "combinatietang",
+        "beeld": "pince-universelle",
+        "ex": "La pince universelle est dans la caisse à outils.",
+        "exnl": "De combinatietang zit in de gereedschapskist."
+      },
+      {
+        "fr": "pince coupante",
+        "g": "f",
+        "nl": "zijkniptang",
+        "beeld": "pince-coupante",
+        "ex": "Coupe le fil avec la pince coupante.",
+        "exnl": "Knip de draad door met de zijkniptang."
+      },
+      {
+        "fr": "clé plate",
+        "g": "f",
+        "nl": "steeksleutel",
+        "beeld": "cle-plate",
+        "ex": "Quelle taille de clé plate ? Treize ?",
+        "exnl": "Welke maat steeksleutel? Dertien?"
+      },
+      {
+        "fr": "clé à molette",
+        "g": "f",
+        "nl": "Engelse sleutel",
+        "beeld": "cle-a-molette",
+        "ex": "La clé à molette s'adapte à tous les écrous.",
+        "exnl": "De Engelse sleutel past op alle moeren."
+      },
+      {
+        "fr": "scie égoïne",
+        "g": "f",
+        "nl": "handzaag",
+        "beeld": "scie-egoine",
+        "ex": "Je coupe la planche avec une scie égoïne.",
+        "exnl": "Ik zaag de plank met een handzaag."
+      },
+      {
+        "fr": "cutter",
+        "g": "m",
+        "nl": "breekmes",
+        "beeld": "cutter",
+        "ex": "Attention, le cutter coupe très bien.",
+        "exnl": "Opgelet, het breekmes snijdt heel goed."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Où se trouve le rayon outillage ?",
+        "nl": "Waar is de afdeling gereedschap?"
+      },
+      {
+        "fr": "Vous avez ce modèle en plus petit ?",
+        "nl": "Hebt u dit model kleiner?"
+      }
+    ]
+  },
+  {
+    "id": "sleutels-en-werkbank",
+    "titel": "Bouwmarkt: sleutels en werkbank",
+    "fr": "Les clés et l'établi",
+    "icoon": "🔧",
+    "intro": "Het tweede deel handgereedschap: sleutels voor bouten en meubels, en wat er op de werkbank ligt.",
+    "woorden": [
+      {
+        "fr": "clé six pans",
+        "g": "f",
+        "nl": "inbussleutel",
+        "beeld": "cle-six-pans",
+        "ex": "Le meuble est livré avec une clé six pans.",
+        "exnl": "Het meubel wordt geleverd met een inbussleutel."
+      },
+      {
+        "fr": "clé Torx",
+        "g": "f",
+        "nl": "torxsleutel",
+        "beeld": "cle-torx",
+        "ex": "Cette vis a une tête Torx, il faut une clé Torx.",
+        "exnl": "Deze schroef heeft een torxkop, je hebt een torxsleutel nodig."
+      },
+      {
+        "fr": "clé à cliquet",
+        "g": "f",
+        "nl": "ratelsleutel",
+        "beeld": "cle-a-cliquet",
+        "ex": "Il me faut une douille de treize pour ma clé à cliquet.",
+        "exnl": "Ik heb een dop van dertien nodig voor mijn ratelsleutel."
+      },
+      {
+        "fr": "clé mixte",
+        "g": "f",
+        "nl": "ring-steeksleutel",
+        "beeld": "cle-mixte",
+        "ex": "Vous vendez les clés mixtes à l'unité ?",
+        "exnl": "Verkoopt u de ring-steeksleutels per stuk?"
+      },
+      {
+        "fr": "pied-de-biche",
+        "g": "m",
+        "nl": "koevoet",
+        "beeld": "pied-de-biche",
+        "ex": "On enlève les vieilles planches avec un pied-de-biche.",
+        "exnl": "De oude planken haal je eraf met een koevoet."
+      },
+      {
+        "fr": "serre-joint",
+        "g": "m",
+        "nl": "lijmklem",
+        "beeld": "serre-joint",
+        "ex": "Tenez les deux planches avec un serre-joint.",
+        "exnl": "Hou de twee planken vast met een lijmklem."
+      },
+      {
+        "fr": "étau",
+        "g": "m",
+        "nl": "bankschroef",
+        "beeld": "etau",
+        "ex": "Je serre le tuyau dans l'étau.",
+        "exnl": "Ik zet de buis vast in de bankschroef."
+      },
+      {
+        "fr": "lime",
+        "g": "f",
+        "nl": "vijl",
+        "beeld": "lime",
+        "ex": "Passez un coup de lime sur le bord.",
+        "exnl": "Ga even met de vijl over de rand."
+      },
+      {
+        "fr": "burin",
+        "g": "m",
+        "nl": "koudbeitel",
+        "beeld": "burin",
+        "ex": "Avec le burin, on enlève le vieux carrelage.",
+        "exnl": "Met de koudbeitel haal je de oude tegels weg."
+      },
+      {
+        "fr": "ciseau à bois",
+        "g": "m",
+        "nl": "houtbeitel",
+        "beeld": "ciseau-a-bois",
+        "ex": "Le ciseau à bois doit être bien affûté.",
+        "exnl": "De houtbeitel moet goed geslepen zijn."
+      },
+      {
+        "fr": "rabot",
+        "g": "m",
+        "nl": "schaaf",
+        "beeld": "rabot",
+        "ex": "La porte frotte, il faut un coup de rabot.",
+        "exnl": "De deur schuurt, hij moet even geschaafd worden."
+      },
+      {
+        "fr": "pince à dénuder",
+        "g": "f",
+        "nl": "striptang",
+        "beeld": "pince-a-denuder",
+        "ex": "La pince à dénuder enlève la gaine du fil.",
+        "exnl": "De striptang haalt de isolatie van de draad."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Vous avez cette clé en treize ?",
+        "nl": "Heeft u deze sleutel in maat dertien?"
+      },
+      {
+        "fr": "Où est-ce que je trouve l'outillage à main ?",
+        "nl": "Waar vind ik het handgereedschap?"
+      }
+    ]
+  },
+  {
+    "id": "elektrisch-gereedschap",
+    "titel": "Bouwmarkt: elektrisch gereedschap",
+    "fr": "L'outillage électroportatif",
+    "icoon": "🔌",
+    "intro": "Boren, schroeven, slijpen en zagen. Let op het verschil tussen een gewone boormachine, een klopboor en een boorhamer.",
+    "woorden": [
+      {
+        "fr": "perceuse",
+        "g": "f",
+        "nl": "boormachine",
+        "beeld": "perceuse",
+        "ex": "Cette perceuse est branchée sur le secteur.",
+        "exnl": "Deze boormachine werkt op het stopcontact."
+      },
+      {
+        "fr": "perceuse-visseuse",
+        "g": "f",
+        "nl": "accuboormachine, schroefboormachine",
+        "beeld": "perceuse-visseuse",
+        "ex": "La perceuse-visseuse est livrée avec deux batteries.",
+        "exnl": "De accuboormachine wordt geleverd met twee batterijen."
+      },
+      {
+        "fr": "perceuse à percussion",
+        "g": "f",
+        "nl": "klopboormachine",
+        "beeld": "perceuse-a-percussion",
+        "ex": "Pour le béton, il faut une perceuse à percussion.",
+        "exnl": "Voor beton heb je een klopboormachine nodig."
+      },
+      {
+        "fr": "perforateur",
+        "g": "m",
+        "nl": "boorhamer",
+        "beeld": "perforateur",
+        "ex": "Le perforateur perce la pierre sans effort.",
+        "exnl": "De boorhamer boort moeiteloos door steen."
+      },
+      {
+        "fr": "visseuse à chocs",
+        "g": "f",
+        "nl": "slagschroevendraaier",
+        "beeld": "visseuse-a-chocs",
+        "ex": "La visseuse à chocs serre les grosses vis.",
+        "exnl": "De slagschroevendraaier draait de grote schroeven vast."
+      },
+      {
+        "fr": "meuleuse",
+        "g": "f",
+        "nl": "haakse slijper",
+        "beeld": "meuleuse",
+        "ex": "Mets des lunettes avant d'utiliser la meuleuse.",
+        "exnl": "Zet een veiligheidsbril op voor je de haakse slijper gebruikt."
+      },
+      {
+        "fr": "scie sauteuse",
+        "g": "f",
+        "nl": "decoupeerzaag",
+        "beeld": "scie-sauteuse",
+        "ex": "Avec la scie sauteuse, on coupe des courbes.",
+        "exnl": "Met de decoupeerzaag zaag je bochten."
+      },
+      {
+        "fr": "scie circulaire",
+        "g": "f",
+        "nl": "cirkelzaag",
+        "beeld": "scie-circulaire",
+        "ex": "La scie circulaire coupe droit et vite.",
+        "exnl": "De cirkelzaag zaagt recht en snel."
+      },
+      {
+        "fr": "ponceuse",
+        "g": "f",
+        "nl": "schuurmachine",
+        "beeld": "ponceuse",
+        "ex": "Je passe la ponceuse avant de peindre.",
+        "exnl": "Ik schuur met de schuurmachine voor ik verf."
+      },
+      {
+        "fr": "décapeur thermique",
+        "g": "m",
+        "nl": "heteluchtpistool",
+        "beeld": "decapeur-thermique",
+        "ex": "Le décapeur thermique enlève la vieille peinture.",
+        "exnl": "Het heteluchtpistool haalt de oude verf weg."
+      },
+      {
+        "fr": "rallonge",
+        "g": "f",
+        "nl": "verlengkabel",
+        "beeld": "rallonge",
+        "ex": "La rallonge fait vingt-cinq mètres.",
+        "exnl": "De verlengkabel is vijfentwintig meter lang."
+      },
+      {
+        "fr": "batterie",
+        "g": "f",
+        "nl": "accu, batterij",
+        "beeld": "batterie",
+        "ex": "La batterie est vide, je la recharge.",
+        "exnl": "De accu is leeg, ik laad hem op."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Est-ce que la batterie est fournie ?",
+        "nl": "Zit de accu erbij?"
+      },
+      {
+        "fr": "Je voudrais louer un perforateur pour la journée.",
+        "nl": "Ik wil een boorhamer huren voor een dag."
+      }
+    ]
+  },
+  {
+    "id": "bevestigen",
+    "titel": "Bouwmarkt: bevestigen en lijmen",
+    "fr": "La visserie et la fixation",
+    "icoon": "🔩",
+    "intro": "Alles om iets vast te zetten: van schroef en plug tot silicone. Handig om naar het juiste rek te vragen.",
+    "woorden": [
+      {
+        "fr": "vis",
+        "g": "f",
+        "nl": "schroef",
+        "beeld": "vis",
+        "ex": "Il me faut des vis de quatre centimètres.",
+        "exnl": "Ik heb schroeven van vier centimeter nodig."
+      },
+      {
+        "fr": "clou",
+        "g": "m",
+        "nl": "nagel",
+        "beeld": "clou",
+        "ex": "Ce clou est trop court.",
+        "exnl": "Deze nagel is te kort."
+      },
+      {
+        "fr": "cheville",
+        "g": "f",
+        "nl": "plug",
+        "beeld": "cheville",
+        "ex": "Mets une cheville avant de visser dans le mur.",
+        "exnl": "Steek er een plug in voor je in de muur schroeft."
+      },
+      {
+        "fr": "boulon",
+        "g": "m",
+        "nl": "bout",
+        "beeld": "boulon",
+        "ex": "Le boulon tient les deux planches ensemble.",
+        "exnl": "De bout houdt de twee planken samen."
+      },
+      {
+        "fr": "écrou",
+        "g": "m",
+        "nl": "moer",
+        "beeld": "ecrou",
+        "ex": "L'écrou est desserré.",
+        "exnl": "De moer zit los."
+      },
+      {
+        "fr": "rondelle",
+        "g": "f",
+        "nl": "sluitring",
+        "beeld": "rondelle",
+        "ex": "N'oublie pas la rondelle sous l'écrou.",
+        "exnl": "Vergeet de sluitring onder de moer niet."
+      },
+      {
+        "fr": "foret",
+        "g": "m",
+        "nl": "boor (boortje)",
+        "beeld": "foret",
+        "ex": "Il faut un foret à béton de six.",
+        "exnl": "Je hebt een betonboor van zes nodig."
+      },
+      {
+        "fr": "embout",
+        "g": "m",
+        "nl": "bitje",
+        "beeld": "embout",
+        "ex": "Cet embout ne va pas sur la vis.",
+        "exnl": "Dit bitje past niet op de schroef."
+      },
+      {
+        "fr": "colle",
+        "g": "f",
+        "nl": "lijm",
+        "beeld": "colle",
+        "ex": "Cette colle sèche en une heure.",
+        "exnl": "Deze lijm droogt in een uur."
+      },
+      {
+        "fr": "pâte à bois",
+        "g": "f",
+        "nl": "houtplamuur",
+        "beeld": "pate-a-bois",
+        "ex": "Je bouche les trous avec de la pâte à bois.",
+        "exnl": "Ik vul de gaten met houtplamuur."
+      },
+      {
+        "fr": "cartouche de silicone",
+        "g": "f",
+        "nl": "koker silicone",
+        "beeld": "cartouche-silicone",
+        "ex": "Une cartouche de silicone blanche, s'il vous plaît.",
+        "exnl": "Een koker witte silicone, alstublieft."
+      },
+      {
+        "fr": "pistolet à silicone",
+        "g": "m",
+        "nl": "kitpistool",
+        "beeld": "pistolet-silicone",
+        "ex": "Le pistolet à silicone est vendu à part.",
+        "exnl": "Het kitpistool wordt apart verkocht."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Vous vendez les vis au détail ?",
+        "nl": "Verkoopt u de schroeven per stuk?"
+      },
+      {
+        "fr": "Quelle cheville pour une cloison en placo ?",
+        "nl": "Welke plug voor een gipskartonwand?"
+      }
+    ]
+  },
+  {
+    "id": "schroeven-en-pluggen",
+    "titel": "Bouwmarkt: soorten schroeven en pluggen",
+    "fr": "Les vis et les chevilles",
+    "icoon": "🪛",
+    "intro": "Welke schroef voor hout, metaal of gipsplaat, en welke plug voor een volle of een holle muur? Met deze woorden vind je het juiste doosje.",
+    "woorden": [
+      {
+        "fr": "vis à bois",
+        "g": "f",
+        "nl": "houtschroef",
+        "beeld": "vis-a-bois",
+        "ex": "Je cherche des vis à bois pour une terrasse.",
+        "exnl": "Ik zoek houtschroeven voor een terras."
+      },
+      {
+        "fr": "vis à métaux",
+        "g": "f",
+        "nl": "metaalschroef (met moer)",
+        "beeld": "vis-a-metaux",
+        "ex": "La vis à métaux va avec un écrou.",
+        "exnl": "De metaalschroef hoort bij een moer."
+      },
+      {
+        "fr": "vis autoforeuse",
+        "g": "f",
+        "nl": "zelfborende schroef",
+        "beeld": "vis-autoforeuse",
+        "ex": "Pour la tôle, prenez une vis autoforeuse.",
+        "exnl": "Voor plaatstaal neemt u een zelfborende schroef."
+      },
+      {
+        "fr": "vis placo",
+        "g": "f",
+        "nl": "gipsplaatschroef",
+        "beeld": "vis-placo",
+        "ex": "Les vis placo sont noires et fines.",
+        "exnl": "Gipsplaatschroeven zijn zwart en dun."
+      },
+      {
+        "fr": "tirefond",
+        "g": "m",
+        "nl": "houtdraadbout (zeskantkop)",
+        "beeld": "tirefond",
+        "ex": "On fixe la poutre avec des tirefonds.",
+        "exnl": "We zetten de balk vast met houtdraadbouten."
+      },
+      {
+        "fr": "tige filetée",
+        "g": "f",
+        "nl": "draadstang",
+        "beeld": "tige-filetee",
+        "ex": "Vous coupez la tige filetée à la longueur ?",
+        "exnl": "Zaagt u de draadstang op maat?"
+      },
+      {
+        "fr": "cheville nylon",
+        "g": "f",
+        "nl": "nylon plug",
+        "beeld": "cheville-nylon",
+        "ex": "Une cheville nylon de huit, s'il vous plaît.",
+        "exnl": "Een nylon plug van acht, alstublieft."
+      },
+      {
+        "fr": "cheville Molly",
+        "g": "f",
+        "nl": "hollewandplug (metaal)",
+        "beeld": "cheville-molly",
+        "ex": "Pour le placo, il faut une cheville Molly.",
+        "exnl": "Voor gipsplaat heb je een hollewandplug nodig."
+      },
+      {
+        "fr": "cheville à bascule",
+        "g": "f",
+        "nl": "tuimelplug",
+        "beeld": "cheville-a-bascule",
+        "ex": "La cheville à bascule tient dans un plafond creux.",
+        "exnl": "De tuimelplug houdt in een hol plafond."
+      },
+      {
+        "fr": "goujon d'ancrage",
+        "g": "m",
+        "nl": "keilbout",
+        "beeld": "goujon-d-ancrage",
+        "ex": "Le goujon d'ancrage, c'est pour le béton.",
+        "exnl": "De keilbout is voor beton."
+      },
+      {
+        "fr": "scellement chimique",
+        "g": "m",
+        "nl": "chemisch anker",
+        "beeld": "scellement-chimique",
+        "ex": "Dans la pierre creuse, on utilise un scellement chimique.",
+        "exnl": "In holle steen gebruik je een chemisch anker."
+      },
+      {
+        "fr": "piton",
+        "g": "m",
+        "nl": "schroefoog",
+        "beeld": "piton",
+        "ex": "Je visse un piton pour accrocher la corde.",
+        "exnl": "Ik draai een schroefoog in om het touw op te hangen."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Le mur est en brique creuse : quelle cheville me conseillez-vous ?",
+        "nl": "De muur is van holle baksteen: welke plug raadt u aan?"
+      },
+      {
+        "fr": "Vous avez ces vis en inox, pour l'extérieur ?",
+        "nl": "Heeft u deze schroeven in roestvrij staal, voor buiten?"
+      }
+    ]
+  },
+  {
+    "id": "meten-en-schilderen",
+    "titel": "Bouwmarkt: meten en schilderen",
+    "fr": "Mesurer et peindre",
+    "icoon": "🖌️",
+    "intro": "Opmeten, afplakken, plamuren en schilderen: de woorden voor elke opknapklus.",
+    "woorden": [
+      {
+        "fr": "mètre ruban",
+        "g": "m",
+        "nl": "rolmeter",
+        "beeld": "metre-ruban",
+        "ex": "Le mètre ruban fait cinq mètres.",
+        "exnl": "De rolmeter is vijf meter lang."
+      },
+      {
+        "fr": "niveau à bulle",
+        "g": "m",
+        "nl": "waterpas",
+        "beeld": "niveau-a-bulle",
+        "ex": "Vérifie avec le niveau à bulle.",
+        "exnl": "Controleer met de waterpas."
+      },
+      {
+        "fr": "équerre",
+        "g": "f",
+        "nl": "winkelhaak",
+        "beeld": "equerre",
+        "ex": "L'équerre sert à tracer un angle droit.",
+        "exnl": "Met de winkelhaak teken je een rechte hoek."
+      },
+      {
+        "fr": "crayon de menuisier",
+        "g": "m",
+        "nl": "timmermanspotlood",
+        "beeld": "crayon-menuisier",
+        "ex": "Je marque la coupe au crayon de menuisier.",
+        "exnl": "Ik duid de zaagsnede aan met een timmermanspotlood."
+      },
+      {
+        "fr": "pinceau",
+        "g": "m",
+        "nl": "penseel, kwast",
+        "beeld": "pinceau",
+        "ex": "Lavez le pinceau à l'eau.",
+        "exnl": "Was de kwast uit met water."
+      },
+      {
+        "fr": "rouleau",
+        "g": "m",
+        "nl": "verfrol",
+        "beeld": "rouleau",
+        "ex": "Avec un rouleau, on peint plus vite.",
+        "exnl": "Met een verfrol schilder je sneller."
+      },
+      {
+        "fr": "bac à peinture",
+        "g": "m",
+        "nl": "verfbak",
+        "beeld": "bac-peinture",
+        "ex": "Verse la peinture dans le bac.",
+        "exnl": "Giet de verf in de verfbak."
+      },
+      {
+        "fr": "bâche",
+        "g": "f",
+        "nl": "afdekzeil",
+        "beeld": "bache",
+        "ex": "Pose une bâche pour protéger le sol.",
+        "exnl": "Leg een afdekzeil om de vloer te beschermen."
+      },
+      {
+        "fr": "ruban de masquage",
+        "g": "m",
+        "nl": "afplakband",
+        "beeld": "ruban-masquage",
+        "ex": "Le ruban de masquage protège les plinthes.",
+        "exnl": "Het afplakband beschermt de plinten."
+      },
+      {
+        "fr": "papier de verre",
+        "g": "m",
+        "nl": "schuurpapier",
+        "beeld": "papier-de-verre",
+        "ex": "Un papier de verre grain cent vingt, s'il vous plaît.",
+        "exnl": "Schuurpapier korrel honderdtwintig, alstublieft."
+      },
+      {
+        "fr": "enduit",
+        "g": "m",
+        "nl": "plamuur, vulmiddel voor muren",
+        "beeld": "enduit",
+        "ex": "L'enduit doit sécher avant de poncer.",
+        "exnl": "De plamuur moet drogen voor je schuurt."
+      },
+      {
+        "fr": "couteau à enduire",
+        "g": "m",
+        "nl": "plamuurmes",
+        "beeld": "couteau-enduire",
+        "ex": "Étale l'enduit avec le couteau à enduire.",
+        "exnl": "Smeer de plamuur uit met het plamuurmes."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Vous pouvez me faire cette teinte ?",
+        "nl": "Kunt u deze kleur voor mij mengen?"
+      },
+      {
+        "fr": "Combien de pots pour vingt mètres carrés ?",
+        "nl": "Hoeveel potten voor twintig vierkante meter?"
+      }
+    ]
+  }
 ]
