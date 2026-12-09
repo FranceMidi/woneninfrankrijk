@@ -1,0 +1,322 @@
+// Bezoekersstatistieken (/stats/), alleen voor Koenraad. Zelfde opzet als francemidi.com/stats/.
+//
+// Instellen in Cloudflare (Workers & Pages → woneninfrankrijk → Settings → Variables and Secrets),
+// telkens als type "Secret":
+//   STATS_CODE     een wachtwoord naar keuze om /stats/ te openen
+//   CF_API_TOKEN   API-token met enkel "Account › Account Analytics › Read" (dezelfde als bij francemidi.com mag)
+//   CF_ACCOUNT_ID  je Cloudflare account-ID
+//   CF_SITE_TAG    (optioneel) de site tag van Web Analytics voor woneninfrankrijk.fr
+// Zonder CF_API_TOKEN toont /stats/ enkel de nieuwsbriefcijfers (als MailerLite gekoppeld is).
+//
+// Na de juiste code bewaart de browser een cookie (90 dagen, alleen voor /stats).
+// De pagina zelf staat niet in dist/, dus ook niet in de sitemap; ze krijgt noindex.
+
+const COOKIE = "wif_stats";
+const HOST = "woneninfrankrijk.fr";
+
+async function token(code) {
+  const data = new TextEncoder().encode("woneninfrankrijk-stats|" + String(code).trim());
+  const hash = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function readCookie(request) {
+  const m = (request.headers.get("cookie") || "").match(/(?:^|;\s*)wif_stats=([a-f0-9]{64})/);
+  return m ? m[1] : "";
+}
+
+const NOINDEX = "noindex, nofollow";
+const html = (body, status = 200) =>
+  new Response(body, {
+    status,
+    headers: { "content-type": "text/html; charset=utf-8", "cache-control": "private, no-store", "x-robots-tag": NOINDEX },
+  });
+const json = (data, status = 200) =>
+  new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-robots-tag": NOINDEX },
+  });
+
+// ---------- gegevens ----------
+
+const DIMS = {
+  pages: "requestPath",
+  referrers: "refererHost",
+  countries: "countryName",
+  devices: "deviceType",
+  browsers: "userAgentBrowser",
+  systems: "userAgentOS",
+};
+
+async function cloudflare(env, days) {
+  if (!env.CF_API_TOKEN || !env.CF_ACCOUNT_ID) return { configured: false };
+  const iso = (d) => d.toISOString().slice(0, 10);
+  const to = new Date();
+  const from = new Date(Date.now() - (days - 1) * 86400000);
+  const site = env.CF_SITE_TAG ? `siteTag: ${JSON.stringify(String(env.CF_SITE_TAG))}` : `requestHost: ${JSON.stringify(HOST)}`;
+  const f = `{ date_geq: "${iso(from)}", date_leq: "${iso(to)}", ${site} }`;
+  const g = (alias, dim, limit, order) =>
+    `${alias}: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: ${limit}, orderBy: [${order}]) { count sum { visits } dimensions { ${dim} } }`;
+
+  const query = `{ viewer { accounts(filter: { accountTag: ${JSON.stringify(String(env.CF_ACCOUNT_ID))} }) {
+    total: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 1) { count sum { visits } }
+    ${g("perDay", "date", 200, "date_ASC")}
+    ${Object.entries(DIMS).map(([a, d]) => g(a, d, a === "pages" ? 200 : 15, "count_DESC")).join("\n")}
+  } } }`;
+
+  const res = await fetch("https://api.cloudflare.com/client/v4/graphql", {
+    method: "POST",
+    headers: { authorization: `Bearer ${env.CF_API_TOKEN}`, "content-type": "application/json" },
+    body: JSON.stringify({ query }),
+  });
+  const body = await res.json().catch(() => null);
+  if (!res.ok || !body || body.errors) {
+    const msg = (body && body.errors && body.errors.map((e) => e.message).join("; ")) || `HTTP ${res.status}`;
+    return { configured: true, error: msg };
+  }
+  const acc = (body.data && body.data.viewer && body.data.viewer.accounts && body.data.viewer.accounts[0]) || {};
+  const rows = (list, dim) =>
+    (list || []).map((r) => ({ key: dim ? r.dimensions[dim] : null, views: r.count, visits: (r.sum && r.sum.visits) || 0 }));
+  const out = { configured: true, from: iso(from), to: iso(to), total: rows(acc.total)[0] || { views: 0, visits: 0 }, perDay: rows(acc.perDay, "date") };
+  for (const [a, d] of Object.entries(DIMS)) out[a] = rows(acc[a], d);
+  return out;
+}
+
+// Aantal inschrijvers in de MailerLite-groep "Wonen in Frankrijk" (alleen lezen).
+async function nieuwsbrief(env) {
+  if (!env.MAILERLITE_API_KEY || !env.MAILERLITE_GROUP_ID) return { configured: false };
+  const id = String(env.MAILERLITE_GROUP_ID);
+  for (let page = 1; page <= 5; page++) {
+    const res = await fetch(`https://connect.mailerlite.com/api/groups?limit=100&page=${page}`, {
+      headers: { accept: "application/json", authorization: `Bearer ${env.MAILERLITE_API_KEY}` },
+    });
+    if (!res.ok) return { configured: true, error: `MailerLite HTTP ${res.status}` };
+    const body = await res.json().catch(() => null);
+    const list = (body && body.data) || [];
+    const g = list.find((x) => String(x.id) === id);
+    if (g) return { configured: true, name: g.name, active: g.active_count || 0, unconfirmed: g.unconfirmed_count || 0, unsubscribed: g.unsubscribed_count || 0 };
+    if (list.length < 100) break;
+  }
+  return { configured: true, error: "Groep niet gevonden in MailerLite" };
+}
+
+// ---------- pagina's ----------
+
+const HEAD = `<!doctype html><html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Statistieken · Wonen in Frankrijk</title>
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">`;
+
+function loginPage(error) {
+  return html(`${HEAD}
+<style>.st-login{max-width:420px;margin:0 auto;padding:64px 20px}.st-login h1{font-size:40px;margin-top:6px}.st-login form{display:flex;gap:10px;margin-top:20px}
+.st-login input{flex:1;font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--line);border-radius:10px}</style>
+</head><body><div class="tricolore" aria-hidden="true"></div><main><div class="st-login">
+<p class="eyebrow">Intern</p><h1>Statistieken</h1>
+<form method="post" action="/stats/"><input type="password" name="code" autocomplete="current-password" placeholder="Code" required aria-label="Code">
+<button class="btn btn-rouge" type="submit">Openen</button></form>
+${error ? '<p style="color:var(--rouge);font-weight:600;margin-top:12px">Verkeerde code.</p>' : ""}
+</div></main></body></html>`, 401);
+}
+
+function statsPage() {
+  return html(`${HEAD}
+<style>
+  .st { padding: 36px 20px 80px; }
+  .st h1 { font-size: clamp(30px, 4vw, 42px); margin: 6px 0 4px; }
+  .st h1 span { color: var(--terra); }
+  .st-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 14px 0 22px; }
+  .st-bar button { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; cursor: pointer; }
+  .st-bar button[aria-pressed="true"] { background: var(--bleu-deep); color: #fff; border-color: var(--bleu-deep); }
+  .st-note { font-size: 14px; color: var(--ink-soft); }
+  .st-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .st-kpi { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .st-kpi b { display: block; font-size: 30px; color: var(--bleu-deep); font-variant-numeric: tabular-nums; }
+  .st-kpi span { font-size: 13px; color: var(--ink-soft); }
+  .st-kpi.terra b { color: var(--terra); }
+  .st-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
+  .st-card h2 { font-size: 17px; margin: 0 0 12px; color: var(--bleu-deep); font-stretch: 100%; }
+  .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .st-grid .st-card { margin: 0; }
+  .st-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; font-size: 14px; padding: 5px 0; position: relative; }
+  .st-row i { position: absolute; left: 0; top: 2px; bottom: 2px; background: rgba(200, 100, 59, .13); border-radius: 4px; z-index: 0; }
+  .st-row span, .st-row em, .st-row a { position: relative; z-index: 1; padding: 0 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .st-row a { color: inherit; text-decoration: none; }
+  .st-row a:hover { text-decoration: underline; }
+  .st-row em { font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+  .st-chart svg { width: 100%; height: 180px; display: block; }
+  .st-err { background: #fff4f4; border-color: #f2c4c6; }
+  .st-fm { margin-top: 26px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="tricolore" aria-hidden="true"></div>
+<main><div class="wrap st">
+  <p class="eyebrow">Intern · niet geïndexeerd</p>
+  <h1>Bezoekers <span>woneninfrankrijk.fr</span></h1>
+  <div class="st-bar" id="range">
+    <button data-d="7">7 dagen</button>
+    <button data-d="30" aria-pressed="true">30 dagen</button>
+    <button data-d="90">90 dagen</button>
+    <span class="st-note" id="period"></span>
+  </div>
+  <div id="cf"><p class="st-note">Laden…</p></div>
+  <div id="nb"></div>
+  <p class="st-fm"><a href="https://francemidi.com/stats/" target="_blank" rel="noopener">Statistieken van francemidi.com en de subdomeinen</a></p>
+</div></main>
+
+<script>
+(function () {
+  var nf = new Intl.NumberFormat('nl-BE');
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var RUBRIEK = { '': 'Startpagina', huis: 'Huis', administratie: 'Administratie', gezondheid: 'Gezondheid', 'dagelijks-leven': 'Dagelijks leven', vervoer: 'Vervoer', werk: 'Werk', onderwijs: 'Onderwijs', gemeente: 'Gemeente', 'dieren-natuur': 'Dieren & natuur', 'streek-cultuur': 'Streek & cultuur', sos: 'SOS', taal: 'Frans leren (taaltools)', budget: 'Budget', zoeken: 'Zoeken', 'mijn-lijst': 'Mijn lijst', nieuwsbrief: 'Nieuwsbrief', over: 'Over', privacy: 'Privacy' };
+
+  function list(rows, label, max, link) {
+    rows = (rows || []).slice(0, max || 15);
+    if (!rows.length) return '<p class="st-note">Nog geen gegevens.</p>';
+    var top = Math.max.apply(null, rows.map(function (r) { return r.views; })) || 1;
+    return rows.map(function (r) {
+      var k = label ? label(r.key) : r.key;
+      var txt = link ? '<a href="' + esc(r.key) + '" target="_blank" rel="noopener" title="' + esc(k) + '">' + esc(k) + '</a>' : '<span title="' + esc(k) + '">' + esc(k) + '</span>';
+      return '<div class="st-row"><i style="width:' + (r.views / top * 100).toFixed(1) + '%"></i>' + txt + '<em>' + nf.format(r.views) + '</em></div>';
+    }).join('');
+  }
+
+  function perRubriek(pages) {
+    var sum = {};
+    (pages || []).forEach(function (p) {
+      var seg = String(p.key || '/').split('/')[1] || '';
+      var name = RUBRIEK[seg] || 'Andere';
+      sum[name] = (sum[name] || 0) + p.views;
+    });
+    return Object.keys(sum).map(function (k) { return { key: k, views: sum[k] }; }).sort(function (a, b) { return b.views - a.views; });
+  }
+
+  function chart(rows, from, to) {
+    var map = {}; (rows || []).forEach(function (r) { map[r.key] = r; });
+    var days = [], d = new Date(from + 'T00:00:00Z'), end = new Date(to + 'T00:00:00Z');
+    while (d <= end) { var k = d.toISOString().slice(0, 10); days.push({ k: k, v: map[k] ? map[k].visits : 0, p: map[k] ? map[k].views : 0 }); d = new Date(d.getTime() + 86400000); }
+    var W = 800, H = 180, pad = 24, max = Math.max(1, Math.max.apply(null, days.map(function (x) { return x.p; })));
+    var bw = (W - pad) / days.length;
+    var bars = days.map(function (x, i) {
+      var hp = (x.p / max) * (H - pad), hv = (x.v / max) * (H - pad);
+      var lbl = x.k.slice(8, 10) + '/' + x.k.slice(5, 7) + ': ' + x.v + ' bezoeken, ' + x.p + ' paginaweergaven';
+      return '<g><title>' + lbl + '</title><rect x="' + (pad + i * bw + 1) + '" y="' + (H - pad - hp) + '" width="' + Math.max(1, bw - 2) + '" height="' + hp + '" fill="rgba(200,100,59,.25)"/>' +
+             '<rect x="' + (pad + i * bw + 1) + '" y="' + (H - pad - hv) + '" width="' + Math.max(1, bw - 2) + '" height="' + hv + '" fill="#1b2f6e"/></g>';
+    }).join('');
+    return '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img" aria-label="Bezoeken per dag">' +
+      '<text x="0" y="12" font-size="11" fill="#888">' + max + '</text>' + bars +
+      '<text x="' + pad + '" y="' + (H - 6) + '" font-size="11" fill="#888">' + from.slice(8) + '/' + from.slice(5, 7) + '</text>' +
+      '<text x="' + W + '" y="' + (H - 6) + '" font-size="11" fill="#888" text-anchor="end">' + to.slice(8) + '/' + to.slice(5, 7) + '</text></svg>' +
+      '<p class="st-note">Donkerblauw = bezoeken, terracotta = paginaweergaven. Beweeg over een dag voor de cijfers.</p>';
+  }
+
+  var devices = { desktop: 'Computer', mobile: 'Smartphone', tablet: 'Tablet' };
+  var refLabel = function (h) { return h ? h.replace(/^www\\./, '') : 'Rechtstreeks / onbekend'; };
+
+  function renderCf(cf) {
+    var el = document.getElementById('cf');
+    if (!cf || !cf.configured) {
+      el.innerHTML = '<div class="st-card st-err"><h2>Cloudflare-statistieken nog niet gekoppeld</h2><p class="st-note">Zet in Cloudflare (Worker woneninfrankrijk → Settings → Variables and Secrets) de secrets CF_API_TOKEN en CF_ACCOUNT_ID, dezelfde als bij francemidi.com. Daarna verschijnen hier bezoekers, herkomst, landen en toestellen.</p></div>';
+      return;
+    }
+    if (cf.error) {
+      el.innerHTML = '<div class="st-card st-err"><h2>Cloudflare gaf een fout</h2><p class="st-note">' + esc(cf.error) + '</p></div>';
+      return;
+    }
+    document.getElementById('period').textContent = cf.from.split('-').reverse().join('/') + ' – ' + cf.to.split('-').reverse().join('/');
+    var t = cf.total, pv = t.visits ? (t.views / t.visits).toFixed(1).replace('.', ',') : '–';
+    var leeg = !t.views ? '<div class="st-card st-err"><h2>Nog geen bezoekers gemeten</h2><p class="st-note">Staat Web Analytics al aan voor woneninfrankrijk.fr? Cloudflare → Analytics &amp; Logs → Web Analytics → Add a site → woneninfrankrijk.fr (automatische installatie). Cijfers verschijnen vanaf dan, niet met terugwerkende kracht.</p></div>' : '';
+    el.innerHTML = leeg +
+      '<div class="st-kpis" id="kpis">' +
+        '<div class="st-kpi"><b>' + nf.format(t.visits) + '</b><span>bezoeken</span></div>' +
+        '<div class="st-kpi"><b>' + nf.format(t.views) + '</b><span>paginaweergaven</span></div>' +
+        '<div class="st-kpi"><b>' + pv + '</b><span>pagina’s per bezoek</span></div>' +
+      '</div>' +
+      '<div class="st-card st-chart"><h2>Per dag</h2>' + chart(cf.perDay, cf.from, cf.to) + '</div>' +
+      '<div class="st-grid">' +
+        '<div class="st-card"><h2>Meest bekeken pagina’s</h2>' + list(cf.pages, null, 25, true) + '</div>' +
+        '<div class="st-card"><h2>Per rubriek</h2>' + list(perRubriek(cf.pages), null, 20) + '</div>' +
+      '</div>' +
+      '<div class="st-grid">' +
+        '<div class="st-card"><h2>Waar komen ze vandaan</h2>' + list(cf.referrers, refLabel) + '</div>' +
+        '<div class="st-card"><h2>Landen</h2>' + list(cf.countries) + '</div>' +
+        '<div class="st-card"><h2>Toestellen</h2>' + list(cf.devices, function (k) { return devices[k] || k; }) +
+          '<h2 style="margin-top:18px">Browsers</h2>' + list(cf.browsers, null, 6) +
+          '<h2 style="margin-top:18px">Systemen</h2>' + list(cf.systems, null, 6) + '</div>' +
+      '</div>';
+  }
+
+  function renderNb(nb) {
+    var el = document.getElementById('nb');
+    if (!nb || !nb.configured) { el.innerHTML = ''; return; }
+    if (nb.error) { el.innerHTML = '<div class="st-card st-err"><h2>Nieuwsbrief</h2><p class="st-note">' + esc(nb.error) + '</p></div>'; return; }
+    el.innerHTML = '<div class="st-card"><h2>Nieuwsbrief “' + esc(nb.name) + '” (MailerLite, totaal sinds de start)</h2><div class="st-kpis" style="margin:0">' +
+      '<div class="st-kpi terra"><b>' + nf.format(nb.active) + '</b><span>actieve inschrijvers</span></div>' +
+      '<div class="st-kpi"><b>' + nf.format(nb.unconfirmed) + '</b><span>nog niet bevestigd</span></div>' +
+      '<div class="st-kpi"><b>' + nf.format(nb.unsubscribed) + '</b><span>uitgeschreven</span></div></div></div>';
+  }
+
+  var cur = '30';
+  function load() {
+    [].forEach.call(document.querySelectorAll('#range button'), function (x) { x.setAttribute('aria-pressed', x.dataset.d === cur ? 'true' : 'false'); });
+    document.getElementById('cf').innerHTML = '<p class="st-note">Laden…</p>';
+    fetch('/stats/data?days=' + cur, { credentials: 'same-origin' })
+      .then(function (r) { if (r.status === 401) { location.reload(); return null; } return r.json(); })
+      .then(function (d) { if (!d) return; renderCf(d.cf); renderNb(d.nieuwsbrief); })
+      .catch(function (e) { document.getElementById('cf').innerHTML = '<p class="st-note">Kon niet laden: ' + esc(e) + '</p>'; });
+  }
+  document.getElementById('range').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    cur = b.dataset.d; load();
+  });
+  load();
+})();
+</script>
+</body>
+</html>`);
+}
+
+// ---------- route ----------
+
+export async function stats(request, env) {
+  const url = new URL(request.url);
+  const code = String(env.STATS_CODE || "");
+  if (!code) return html("STATS_CODE is nog niet ingesteld in Cloudflare.", 503);
+  const good = await token(code);
+
+  if (request.method === "POST" && (url.pathname === "/stats/" || url.pathname === "/stats")) {
+    const form = await request.formData().catch(() => null);
+    const given = String((form && form.get("code")) || "");
+    if (given && (await token(given)) === good) {
+      return new Response(null, {
+        status: 303,
+        headers: {
+          location: "/stats/",
+          "cache-control": "no-store",
+          "set-cookie": `${COOKIE}=${good}; Path=/stats; Max-Age=7776000; HttpOnly; Secure; SameSite=Strict`,
+        },
+      });
+    }
+    await new Promise((r) => setTimeout(r, 800));
+    return loginPage(true);
+  }
+
+  if (readCookie(request) !== good) {
+    return url.pathname.startsWith("/stats/data") ? json({ error: "niet ingelogd" }, 401) : loginPage(false);
+  }
+
+  if (url.pathname.startsWith("/stats/data")) {
+    const days = Math.min(Math.max(parseInt(url.searchParams.get("days") || "30", 10) || 30, 1), 180);
+    const [cf, nb] = await Promise.all([
+      cloudflare(env, days).catch((e) => ({ configured: true, error: String(e) })),
+      nieuwsbrief(env).catch((e) => ({ configured: true, error: String(e) })),
+    ]);
+    return json({ days, host: HOST, cf, nieuwsbrief: nb });
+  }
+
+  if (url.pathname === "/stats") return Response.redirect(new URL("/stats/", url).toString(), 301);
+  return statsPage();
+}
