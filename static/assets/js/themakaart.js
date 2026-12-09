@@ -5,6 +5,7 @@ import { quizPunt } from "./punten.js";
 const el = document.getElementById("themakaart");
 const id = el.dataset.id;
 const alle = await fetch("/data/themakaarten.json").then((r) => r.json());
+const steun = await fetch("/data/steun.json").then((r) => r.json()).catch(() => ({}));
 const t = alle.find((x) => x.id === id);
 const lw = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
 const beeld = (w) => `/themakaarten/${id}/${w.beeld}.webp`;
@@ -41,7 +42,7 @@ function quiz() {
   box.scrollIntoView({ behavior: "smooth", block: "start" });
   const vraag = () => {
     if (i >= ronde.length) {
-      box.innerHTML = `<div class="quiz"><p class="eyebrow">Klaar!</p><p class="quiz-word">${score} / ${ronde.length}</p><p class="quiz-nl">${score >= 10 ? "Très bien ! Je kent deze kaart." : "Nog een keer? Oefening baart kunst."}</p><div class="quiz-btns"><button class="btn btn-rouge" type="button" data-opnieuw>Nog een keer</button> <button class="btn btn-line" type="button" data-sluit>Sluiten</button></div></div>`;
+      box.innerHTML = `<div class="quiz"><p class="eyebrow">Klaar!</p><p class="quiz-word">${score} / ${ronde.length}</p><p class="quiz-nl">${score >= 10 ? "Très bien ! Je kent deze kaart." : "Nog een keer? Oefening baart kunst."}</p><div class="quiz-btns"><button class="btn btn-rouge" type="button" data-opnieuw>Nog een keer</button> <button class="btn btn-line" type="button" data-sluit>Sluiten</button></div>${steun.url ? `<p class="steun-regel">Heb je iets aan deze kaarten? <a href="/steun/">Steun de gids met een koffie ☕</a></p>` : ""}</div>`;
       box.querySelector("[data-opnieuw]").onclick = quiz;
       box.querySelector("[data-sluit]").onclick = () => (box.hidden = true);
       return;
