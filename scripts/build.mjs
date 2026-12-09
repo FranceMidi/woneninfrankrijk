@@ -287,6 +287,7 @@ function homePage(articles) {
     <a href="/huis/huren-in-frankrijk/">Een woning huren</a>
     <a class="hero-sos" href="/sos/">🚨 Noodnummers</a>
     <a href="/app/">📲 Installeer de gratis app (werkt offline)</a>
+    <a href="/community/">💡 Community: stel voor en stem mee</a>
   </div>
 </div></section>
 
@@ -301,6 +302,11 @@ function homePage(articles) {
   <div class="head"><p class="eyebrow">Frans leren</p><h2>Taaltools voor elke dag</h2><p>Geen schoolfrans, maar de woorden en zinnen die je echt nodig hebt bij de bakker, de dokter en de notaris. Bewaar woorden in je eigen lijst.</p></div>
   ${leerpadBand()}
   <div class="tools">${TOOLS.map((t) => `<a class="tool" href="${t.href}"><span class="cat-icon" aria-hidden="true">${t.icon}</span><h3>${t.name}</h3><p>${t.text}</p></a>`).join("")}</div>
+</div></section>
+
+<section class="block"><div class="wrap cm-band">
+  <div><p class="eyebrow">💡 Community</p><h2>Wat mist er nog?</h2><p>Een themakaart voor bij de garage, woorden voor de moestuin, een onderwerp dat je nergens uitgelegd vindt? Doe een voorstel en stem op dat van anderen. Wij kiezen wat we uitwerken, en jij verdient punten.</p></div>
+  <p><a class="btn btn-rouge" href="/community/">Stel voor en stem mee</a></p>
 </div></section>
 
 <section class="block"><div class="wrap">${nieuwsbrief("home")}</div></section>

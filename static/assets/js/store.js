@@ -53,13 +53,42 @@ export async function toggleWord(word) {
 }
 
 // Na aanmelden: lokaal bewaarde woorden mee naar het account nemen.
+// Ook het leerpad: lokaal gedane lessen naar het account, en lessen uit het account naar dit toestel
+// (hoogste score wint), zodat je punten en voortgang meteen kloppen, zonder eerst het leerpad te openen.
 export async function syncLocalToAccount() {
   const user = await getUser();
   if (!user) return;
-  const local = readLocal();
-  if (!local.length) return;
   const sb = await getClient();
-  await sb.from("saved_words").upsert(local.map(({ fr, nl, gender }) => ({ fr, nl, gender })), { onConflict: "user_id,fr" });
+  const local = readLocal();
+  if (local.length) await sb.from("saved_words").upsert(local.map(({ fr, nl, gender }) => ({ fr, nl, gender })), { onConflict: "user_id,fr" });
+  await syncLeerpad(sb);
+}
+
+const LP_KEY = "wif-leerpad";
+export async function syncLeerpad(sb) {
+  let s;
+  try { s = { lessen: {}, fouten: {}, dagen: [], ...JSON.parse(localStorage.getItem(LP_KEY)) }; } catch { s = { lessen: {}, fouten: {}, dagen: [] }; }
+  const { data, error } = await sb.from("learn_progress").select("les_id, best_score, voltooid, pogingen, updated_at");
+  if (error) { console.warn(error); return; }
+  for (const r of data) {
+    const lok = s.lessen[r.les_id] || {};
+    s.lessen[r.les_id] = {
+      best: Math.max(lok.best || 0, r.best_score || 0),
+      voltooid: Boolean(lok.voltooid || r.voltooid),
+      pogingen: Math.max(lok.pogingen || 0, r.pogingen || 0),
+      datum: lok.datum || (r.updated_at || "").slice(0, 10),
+    };
+  }
+  localStorage.setItem(LP_KEY, JSON.stringify(s));
+  const teSturen = Object.entries(s.lessen).filter(([id, v]) => {
+    const r = data.find((x) => x.les_id === id);
+    return !r || (v.best || 0) > (r.best_score || 0) || (v.voltooid && !r.voltooid);
+  });
+  if (teSturen.length) {
+    const { error: e2 } = await sb.from("learn_progress").upsert(teSturen.map(([id, v]) => ({ les_id: id, best_score: v.best || 0, voltooid: !!v.voltooid, pogingen: v.pogingen || 0, updated_at: new Date().toISOString() })), { onConflict: "user_id,les_id" });
+    if (e2) console.warn(e2);
+  }
+  window.dispatchEvent(new CustomEvent("wif-punten"));
 }
 
 // Wat je echt zegt, los van de getoonde tekst: "enchanté(e)" → "enchanté" (of "enchantée"),
