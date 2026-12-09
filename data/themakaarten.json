@@ -317,12 +317,12 @@
         "exnl": "Het heteluchtpistool haalt de oude verf weg."
       },
       {
-        "fr": "rallonge",
-        "g": "f",
-        "nl": "verlengkabel",
-        "beeld": "rallonge",
-        "ex": "La rallonge fait vingt-cinq mètres.",
-        "exnl": "De verlengkabel is vijfentwintig meter lang."
+        "fr": "enrouleur électrique",
+        "g": "m",
+        "nl": "kabelhaspel",
+        "beeld": "enrouleur",
+        "ex": "Déroulez bien l'enrouleur électrique, sinon il chauffe.",
+        "exnl": "Rol de kabelhaspel helemaal af, anders wordt hij warm."
       },
       {
         "fr": "batterie",
