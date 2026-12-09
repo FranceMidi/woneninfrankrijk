@@ -378,7 +378,7 @@ function leerpadBand() {
 
 // ---------- themakaarten ----------
 const THEMAKAARTEN = readJSON("themakaarten.json");
-const lidwoord = (w) => (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
+const lidwoord = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
 {
   const body = `
 <section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/">💬 Frans leren</a></p><h1>Themakaarten</h1><p class="lead">Per situatie de woorden die je nodig hebt, met een tekening, le of la in kleur, een voorbeeldzin en de uitspraak. Bewaar ze op je gsm of druk ze af voor op de koelkast.</p></div></section>

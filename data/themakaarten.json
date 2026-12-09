@@ -688,5 +688,813 @@
         "nl": "Hoeveel potten voor twintig vierkante meter?"
       }
     ]
+  },
+  {
+    "id": "zwembad",
+    "titel": "Gîte: zwembadonderhoud",
+    "fr": "L'entretien de la piscine",
+    "icoon": "🏊",
+    "intro": "Voor wie een gîte of chambre d'hôtes met zwembad heeft: de producten en het materiaal die je in de piscinewinkel of de bouwmarkt vraagt.",
+    "woorden": [
+      {
+        "fr": "galet de chlore",
+        "g": "m",
+        "nl": "chloortablet",
+        "beeld": "galet-de-chlore",
+        "ex": "Je mets deux galets de chlore dans le skimmer.",
+        "exnl": "Ik doe twee chloortabletten in de skimmer."
+      },
+      {
+        "fr": "chlore choc",
+        "g": "m",
+        "nl": "shockchloor",
+        "beeld": "chlore-choc",
+        "ex": "L'eau est trouble, il faut un chlore choc.",
+        "exnl": "Het water is troebel, er moet shockchloor in."
+      },
+      {
+        "fr": "pH moins",
+        "g": "m",
+        "nl": "pH-min",
+        "beeld": "ph-moins",
+        "ex": "Le pH est trop haut, ajoutez du pH moins.",
+        "exnl": "De pH is te hoog, voeg pH-min toe."
+      },
+      {
+        "fr": "floculant",
+        "g": "m",
+        "nl": "vlokmiddel",
+        "beeld": "floculant",
+        "ex": "Le floculant aide le filtre à rendre l'eau claire.",
+        "exnl": "Het vlokmiddel helpt de filter om het water helder te maken."
+      },
+      {
+        "fr": "épuisette",
+        "g": "f",
+        "nl": "schepnet",
+        "beeld": "epuisette",
+        "ex": "Je retire les feuilles avec l'épuisette.",
+        "exnl": "Ik haal de bladeren eruit met het schepnet."
+      },
+      {
+        "fr": "balai aspirateur",
+        "g": "m",
+        "nl": "bodemzuiger",
+        "beeld": "balai-aspirateur",
+        "ex": "On passe le balai aspirateur une fois par semaine.",
+        "exnl": "We zuigen de bodem één keer per week."
+      },
+      {
+        "fr": "robot de piscine",
+        "g": "m",
+        "nl": "zwembadrobot",
+        "beeld": "robot-de-piscine",
+        "ex": "Le robot de piscine nettoie le fond et les parois.",
+        "exnl": "De zwembadrobot maakt de bodem en de wanden schoon."
+      },
+      {
+        "fr": "skimmer",
+        "g": "m",
+        "nl": "skimmer",
+        "beeld": "skimmer",
+        "ex": "Pensez à vider le panier du skimmer.",
+        "exnl": "Vergeet het mandje van de skimmer niet te legen."
+      },
+      {
+        "fr": "filtre à sable",
+        "g": "m",
+        "nl": "zandfilter",
+        "beeld": "filtre-a-sable",
+        "ex": "Il faut faire un contre-lavage du filtre à sable.",
+        "exnl": "De zandfilter moet teruggespoeld worden."
+      },
+      {
+        "fr": "pompe de filtration",
+        "g": "f",
+        "nl": "filterpomp",
+        "beeld": "pompe-de-filtration",
+        "ex": "La pompe de filtration tourne huit heures par jour.",
+        "exnl": "De filterpomp draait acht uur per dag."
+      },
+      {
+        "fr": "bâche à bulles",
+        "g": "f",
+        "nl": "noppenzeil (zomerafdekking)",
+        "beeld": "bache-a-bulles",
+        "ex": "La bâche à bulles garde l'eau chaude la nuit.",
+        "exnl": "Het noppenzeil houdt het water 's nachts warm."
+      },
+      {
+        "fr": "trousse d'analyse",
+        "g": "f",
+        "nl": "testset",
+        "beeld": "trousse-d-analyse",
+        "ex": "Avec la trousse d'analyse, je contrôle le chlore et le pH.",
+        "exnl": "Met de testset controleer ik het chloor en de pH."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Mon eau de piscine est verte, qu'est-ce que je dois mettre ?",
+        "nl": "Mijn zwembadwater is groen, wat moet ik erin doen?"
+      },
+      {
+        "fr": "Vous pouvez analyser un échantillon de mon eau ?",
+        "nl": "Kunt u een staal van mijn water testen?"
+      }
+    ]
+  },
+  {
+    "id": "kamers-en-linnen",
+    "titel": "Gîte: kamers en linnen",
+    "fr": "Le linge de lit et de bain",
+    "icoon": "🛏️",
+    "intro": "Beddengoed en handdoeken voor je gastenkamers: handig in de linnenwinkel, bij de wasserij of op een vide-grenier.",
+    "woorden": [
+      {
+        "fr": "drap housse",
+        "g": "m",
+        "nl": "hoeslaken",
+        "beeld": "drap-housse",
+        "ex": "Il me faut des draps housses pour un lit de 160.",
+        "exnl": "Ik heb hoeslakens nodig voor een bed van 160."
+      },
+      {
+        "fr": "housse de couette",
+        "g": "f",
+        "nl": "dekbedovertrek",
+        "beeld": "housse-de-couette",
+        "ex": "On change la housse de couette à chaque client.",
+        "exnl": "We verversen het dekbedovertrek bij elke gast.",
+        "lw": "la "
+      },
+      {
+        "fr": "couette",
+        "g": "f",
+        "nl": "dekbed",
+        "beeld": "couette",
+        "ex": "Une couette chaude pour l'hiver, s'il vous plaît.",
+        "exnl": "Een warm dekbed voor de winter, alstublieft."
+      },
+      {
+        "fr": "taie d'oreiller",
+        "g": "f",
+        "nl": "kussensloop",
+        "beeld": "taie-d-oreiller",
+        "ex": "Les taies d'oreiller sont vendues par deux.",
+        "exnl": "De kussenslopen worden per twee verkocht."
+      },
+      {
+        "fr": "oreiller",
+        "g": "m",
+        "nl": "hoofdkussen",
+        "beeld": "oreiller",
+        "ex": "Vous préférez un oreiller ferme ou moelleux ?",
+        "exnl": "Heeft u liever een stevig of een zacht kussen?"
+      },
+      {
+        "fr": "protège-matelas",
+        "g": "m",
+        "nl": "matrasbeschermer",
+        "beeld": "protege-matelas",
+        "ex": "Le protège-matelas se lave à soixante degrés.",
+        "exnl": "De matrasbeschermer mag op zestig graden gewassen worden."
+      },
+      {
+        "fr": "alèse",
+        "g": "f",
+        "nl": "waterdichte onderlegger",
+        "beeld": "alese",
+        "ex": "Pour le lit d'enfant, mettez une alèse.",
+        "exnl": "Leg een waterdichte onderlegger op het kinderbed."
+      },
+      {
+        "fr": "serviette de toilette",
+        "g": "f",
+        "nl": "handdoek",
+        "beeld": "serviette-de-toilette",
+        "ex": "Deux serviettes de toilette par personne.",
+        "exnl": "Twee handdoeken per persoon."
+      },
+      {
+        "fr": "drap de bain",
+        "g": "m",
+        "nl": "badlaken",
+        "beeld": "drap-de-bain",
+        "ex": "Le drap de bain est plus grand qu'une serviette.",
+        "exnl": "Een badlaken is groter dan een handdoek."
+      },
+      {
+        "fr": "tapis de bain",
+        "g": "m",
+        "nl": "badmat",
+        "beeld": "tapis-de-bain",
+        "ex": "Le tapis de bain est devant la douche.",
+        "exnl": "De badmat ligt voor de douche."
+      },
+      {
+        "fr": "peignoir",
+        "g": "m",
+        "nl": "badjas",
+        "beeld": "peignoir",
+        "ex": "Un peignoir est prévu dans chaque chambre.",
+        "exnl": "In elke kamer ligt een badjas klaar."
+      },
+      {
+        "fr": "plaid",
+        "g": "m",
+        "nl": "plaid",
+        "beeld": "plaid",
+        "ex": "Il y a un plaid sur le canapé si vous avez froid.",
+        "exnl": "Er ligt een plaid op de zetel als u het koud heeft."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Le linge de lit et de toilette est fourni.",
+        "nl": "Bed- en badlinnen zijn inbegrepen."
+      },
+      {
+        "fr": "Vous faites un prix pour une blanchisserie professionnelle ?",
+        "nl": "Heeft u een prijs voor een professionele wasserij?"
+      }
+    ]
+  },
+  {
+    "id": "tuin",
+    "titel": "Gîte: tuin en buiten",
+    "fr": "Le jardin et l'extérieur",
+    "icoon": "🌳",
+    "intro": "Tuinmachines en buitenmeubelen: wat je nodig hebt om de tuin van je gîte netjes te houden.",
+    "woorden": [
+      {
+        "fr": "tondeuse",
+        "g": "f",
+        "nl": "grasmaaier",
+        "beeld": "tondeuse",
+        "ex": "La tondeuse ne démarre plus.",
+        "exnl": "De grasmaaier start niet meer."
+      },
+      {
+        "fr": "débroussailleuse",
+        "g": "f",
+        "nl": "bosmaaier",
+        "beeld": "debroussailleuse",
+        "ex": "Le débroussaillage est obligatoire autour de la maison.",
+        "exnl": "Het vrijmaken van struikgewas rond het huis is verplicht."
+      },
+      {
+        "fr": "taille-haie",
+        "g": "m",
+        "nl": "heggenschaar",
+        "beeld": "taille-haie",
+        "ex": "Le taille-haie électrique est plus léger.",
+        "exnl": "De elektrische heggenschaar is lichter."
+      },
+      {
+        "fr": "souffleur",
+        "g": "m",
+        "nl": "bladblazer",
+        "beeld": "souffleur",
+        "ex": "Avec le souffleur, je nettoie la terrasse.",
+        "exnl": "Met de bladblazer maak ik het terras schoon."
+      },
+      {
+        "fr": "tuyau d'arrosage",
+        "g": "m",
+        "nl": "tuinslang",
+        "beeld": "tuyau-d-arrosage",
+        "ex": "Le tuyau d'arrosage fait vingt-cinq mètres.",
+        "exnl": "De tuinslang is vijfentwintig meter lang."
+      },
+      {
+        "fr": "arroseur",
+        "g": "m",
+        "nl": "sproeier",
+        "beeld": "arroseur",
+        "ex": "L'arroseur tourne le soir, quand il fait frais.",
+        "exnl": "De sproeier draait 's avonds, als het koel is."
+      },
+      {
+        "fr": "sécateur",
+        "g": "m",
+        "nl": "snoeischaar",
+        "beeld": "secateur",
+        "ex": "Je taille les rosiers avec le sécateur.",
+        "exnl": "Ik snoei de rozen met de snoeischaar."
+      },
+      {
+        "fr": "râteau",
+        "g": "m",
+        "nl": "hark",
+        "beeld": "rateau",
+        "ex": "Passez le râteau pour ramasser les feuilles.",
+        "exnl": "Hark de bladeren bijeen."
+      },
+      {
+        "fr": "brouette",
+        "g": "f",
+        "nl": "kruiwagen",
+        "beeld": "brouette",
+        "ex": "La brouette a un pneu crevé.",
+        "exnl": "De kruiwagen heeft een platte band."
+      },
+      {
+        "fr": "salon de jardin",
+        "g": "m",
+        "nl": "tuinset",
+        "beeld": "salon-de-jardin",
+        "ex": "Le salon de jardin est pour six personnes.",
+        "exnl": "De tuinset is voor zes personen."
+      },
+      {
+        "fr": "parasol",
+        "g": "m",
+        "nl": "parasol",
+        "beeld": "parasol",
+        "ex": "Pensez à fermer le parasol quand il y a du vent.",
+        "exnl": "Denk eraan de parasol te sluiten als het waait."
+      },
+      {
+        "fr": "barbecue",
+        "g": "m",
+        "nl": "barbecue",
+        "beeld": "barbecue",
+        "ex": "Le barbecue est interdit en cas de risque d'incendie.",
+        "exnl": "De barbecue is verboden bij brandgevaar."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Vous faites l'entretien et l'affûtage des tondeuses ?",
+        "nl": "Doet u onderhoud en slijpen van grasmaaiers?"
+      },
+      {
+        "fr": "Est-ce que vous louez une débroussailleuse à la journée ?",
+        "nl": "Verhuurt u een bosmaaier per dag?"
+      }
+    ]
+  },
+  {
+    "id": "keuken",
+    "titel": "Gîte: de keuken (table d'hôtes)",
+    "fr": "La cuisine",
+    "icoon": "🍳",
+    "intro": "Potten, pannen en servies voor de keuken van je gîte of je table d'hôtes.",
+    "woorden": [
+      {
+        "fr": "faitout",
+        "g": "m",
+        "nl": "kookpot, soeppot",
+        "beeld": "faitout",
+        "ex": "Le faitout est assez grand pour dix personnes.",
+        "exnl": "De kookpot is groot genoeg voor tien personen."
+      },
+      {
+        "fr": "poêle",
+        "g": "f",
+        "nl": "pan, braadpan",
+        "beeld": "poele",
+        "ex": "Cette poêle va aussi sur l'induction ?",
+        "exnl": "Gaat deze pan ook op inductie?"
+      },
+      {
+        "fr": "casserole",
+        "g": "f",
+        "nl": "steelpan",
+        "beeld": "casserole",
+        "ex": "Faites chauffer le lait dans la casserole.",
+        "exnl": "Warm de melk op in de steelpan."
+      },
+      {
+        "fr": "cocotte",
+        "g": "f",
+        "nl": "braadpan (gietijzer)",
+        "beeld": "cocotte",
+        "ex": "Le bœuf mijote trois heures dans la cocotte.",
+        "exnl": "Het rundvlees stooft drie uur in de braadpan."
+      },
+      {
+        "fr": "planche à découper",
+        "g": "f",
+        "nl": "snijplank",
+        "beeld": "planche-a-decouper",
+        "ex": "Une planche à découper pour la viande, une pour les légumes.",
+        "exnl": "Een snijplank voor het vlees, een voor de groenten."
+      },
+      {
+        "fr": "louche",
+        "g": "f",
+        "nl": "soeplepel",
+        "beeld": "louche",
+        "ex": "Servez la soupe avec la louche.",
+        "exnl": "Schep de soep op met de soeplepel."
+      },
+      {
+        "fr": "passoire",
+        "g": "f",
+        "nl": "vergiet",
+        "beeld": "passoire",
+        "ex": "Égouttez les pâtes dans la passoire.",
+        "exnl": "Giet de pasta af in het vergiet."
+      },
+      {
+        "fr": "saladier",
+        "g": "m",
+        "nl": "slakom",
+        "beeld": "saladier",
+        "ex": "Le saladier est sur la table.",
+        "exnl": "De slakom staat op tafel."
+      },
+      {
+        "fr": "plat à gratin",
+        "g": "m",
+        "nl": "ovenschaal",
+        "beeld": "plat-a-gratin",
+        "ex": "Le gratin dauphinois cuit dans le plat à gratin.",
+        "exnl": "De gratin dauphinois bakt in de ovenschaal."
+      },
+      {
+        "fr": "vaisselle",
+        "g": "f",
+        "nl": "servies, de afwas",
+        "beeld": "vaisselle",
+        "ex": "La vaisselle est prévue pour huit personnes.",
+        "exnl": "Er is servies voor acht personen."
+      },
+      {
+        "fr": "couverts",
+        "g": "m",
+        "nl": "bestek",
+        "beeld": "couverts",
+        "ex": "Il manque des couverts dans le tiroir.",
+        "exnl": "Er ontbreekt bestek in de lade.",
+        "lw": "les "
+      },
+      {
+        "fr": "lave-vaisselle",
+        "g": "m",
+        "nl": "vaatwasser",
+        "beeld": "lave-vaisselle",
+        "ex": "Merci de vider le lave-vaisselle avant le départ.",
+        "exnl": "Graag de vaatwasser leegmaken voor het vertrek."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Vous avez ce modèle en version professionnelle ?",
+        "nl": "Heeft u dit model in een professionele uitvoering?"
+      },
+      {
+        "fr": "Je cherche de la vaisselle qui va au lave-vaisselle et au micro-ondes.",
+        "nl": "Ik zoek servies dat in de vaatwasser en de microgolf mag."
+      }
+    ]
+  },
+  {
+    "id": "sanitair",
+    "titel": "Gîte: sanitair en loodgieterij",
+    "fr": "La plomberie",
+    "icoon": "🚰",
+    "intro": "Een lekkende kraan, een verstopte afvoer of een boiler die niet meer warm wordt: zo leg je het uit aan de loodgieter of in de winkel.",
+    "woorden": [
+      {
+        "fr": "robinet",
+        "g": "m",
+        "nl": "kraan",
+        "beeld": "robinet",
+        "ex": "Le robinet de la cuisine goutte.",
+        "exnl": "De kraan in de keuken druppelt."
+      },
+      {
+        "fr": "mitigeur",
+        "g": "m",
+        "nl": "mengkraan",
+        "beeld": "mitigeur",
+        "ex": "Je voudrais remplacer le mitigeur de la douche.",
+        "exnl": "Ik wil de mengkraan van de douche vervangen."
+      },
+      {
+        "fr": "joint",
+        "g": "m",
+        "nl": "dichting",
+        "beeld": "joint",
+        "ex": "Il faut changer le joint, il est usé.",
+        "exnl": "De dichting moet vervangen worden, ze is versleten."
+      },
+      {
+        "fr": "siphon",
+        "g": "m",
+        "nl": "sifon",
+        "beeld": "siphon",
+        "ex": "Le siphon de l'évier est bouché.",
+        "exnl": "De sifon van de gootsteen is verstopt."
+      },
+      {
+        "fr": "chasse d'eau",
+        "g": "f",
+        "nl": "spoeling (wc)",
+        "beeld": "chasse-d-eau",
+        "ex": "La chasse d'eau coule sans arrêt.",
+        "exnl": "De wc-spoeling loopt voortdurend door."
+      },
+      {
+        "fr": "flexible",
+        "g": "m",
+        "nl": "flexibele leiding",
+        "beeld": "flexible",
+        "ex": "Le flexible sous le lavabo fuit.",
+        "exnl": "De flexibele leiding onder de lavabo lekt."
+      },
+      {
+        "fr": "chauffe-eau",
+        "g": "m",
+        "nl": "boiler",
+        "beeld": "chauffe-eau",
+        "ex": "Le chauffe-eau ne chauffe plus.",
+        "exnl": "De boiler warmt niet meer op."
+      },
+      {
+        "fr": "adoucisseur",
+        "g": "m",
+        "nl": "waterontharder",
+        "beeld": "adoucisseur",
+        "ex": "Ici l'eau est calcaire, un adoucisseur est utile.",
+        "exnl": "Het water is hier kalkrijk, een waterontharder is nuttig."
+      },
+      {
+        "fr": "déboucheur",
+        "g": "m",
+        "nl": "ontstopper",
+        "beeld": "deboucheur",
+        "ex": "Un déboucheur pour canalisations, s'il vous plaît.",
+        "exnl": "Een ontstopper voor de afvoer, alstublieft."
+      },
+      {
+        "fr": "ventouse",
+        "g": "f",
+        "nl": "ontstopper (rubberen zuignap)",
+        "beeld": "ventouse",
+        "ex": "Essayez d'abord avec la ventouse.",
+        "exnl": "Probeer het eerst met de zuignap."
+      },
+      {
+        "fr": "pommeau de douche",
+        "g": "m",
+        "nl": "douchekop",
+        "beeld": "pommeau-de-douche",
+        "ex": "Le pommeau de douche est plein de calcaire.",
+        "exnl": "De douchekop zit vol kalk."
+      },
+      {
+        "fr": "fuite",
+        "g": "f",
+        "nl": "lek",
+        "beeld": "fuite",
+        "ex": "J'ai une fuite d'eau sous l'évier.",
+        "exnl": "Ik heb een waterlek onder de gootsteen."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Où est le robinet d'arrêt général ?",
+        "nl": "Waar is de hoofdkraan?"
+      },
+      {
+        "fr": "C'est urgent, les clients arrivent samedi.",
+        "nl": "Het is dringend, de gasten komen zaterdag aan."
+      }
+    ]
+  },
+  {
+    "id": "schoonmaak",
+    "titel": "Gîte: schoonmaak en was",
+    "fr": "Le ménage et le linge",
+    "icoon": "🧺",
+    "intro": "Alles voor de grote schoonmaak tussen twee verhuringen en voor de was.",
+    "woorden": [
+      {
+        "fr": "aspirateur",
+        "g": "m",
+        "nl": "stofzuiger",
+        "beeld": "aspirateur",
+        "ex": "Passez l'aspirateur sous les lits aussi.",
+        "exnl": "Stofzuig ook onder de bedden."
+      },
+      {
+        "fr": "serpillière",
+        "g": "f",
+        "nl": "dweil",
+        "beeld": "serpilliere",
+        "ex": "Une serpillière propre pour chaque salle de bains.",
+        "exnl": "Een propere dweil voor elke badkamer."
+      },
+      {
+        "fr": "seau",
+        "g": "m",
+        "nl": "emmer",
+        "beeld": "seau",
+        "ex": "Le seau et la serpillière sont dans le placard.",
+        "exnl": "De emmer en de dweil staan in de kast."
+      },
+      {
+        "fr": "balai",
+        "g": "m",
+        "nl": "borstel, bezem",
+        "beeld": "balai",
+        "ex": "Le balai et la pelle sont près de la porte.",
+        "exnl": "De borstel en het blik staan bij de deur."
+      },
+      {
+        "fr": "nettoyeur vapeur",
+        "g": "m",
+        "nl": "stoomreiniger",
+        "beeld": "nettoyeur-vapeur",
+        "ex": "Le nettoyeur vapeur désinfecte sans produit.",
+        "exnl": "De stoomreiniger ontsmet zonder product."
+      },
+      {
+        "fr": "lessive",
+        "g": "f",
+        "nl": "wasmiddel",
+        "beeld": "lessive",
+        "ex": "La lessive liquide est dans le cellier.",
+        "exnl": "Het vloeibare wasmiddel staat in de berging."
+      },
+      {
+        "fr": "adoucissant",
+        "g": "m",
+        "nl": "wasverzachter",
+        "beeld": "adoucissant",
+        "ex": "Je ne mets pas d'adoucissant dans les serviettes.",
+        "exnl": "Ik doe geen wasverzachter bij de handdoeken."
+      },
+      {
+        "fr": "sèche-linge",
+        "g": "m",
+        "nl": "droogkast",
+        "beeld": "seche-linge",
+        "ex": "Le sèche-linge est à condensation.",
+        "exnl": "De droogkast is een condensdroger."
+      },
+      {
+        "fr": "fer à repasser",
+        "g": "m",
+        "nl": "strijkijzer",
+        "beeld": "fer-a-repasser",
+        "ex": "Un fer à repasser est à votre disposition.",
+        "exnl": "Er staat een strijkijzer tot uw beschikking."
+      },
+      {
+        "fr": "table à repasser",
+        "g": "f",
+        "nl": "strijkplank",
+        "beeld": "table-a-repasser",
+        "ex": "La table à repasser est derrière la porte.",
+        "exnl": "De strijkplank staat achter de deur."
+      },
+      {
+        "fr": "anticalcaire",
+        "g": "m",
+        "nl": "ontkalker",
+        "beeld": "anticalcaire",
+        "ex": "Un anticalcaire pour la douche, s'il vous plaît.",
+        "exnl": "Een ontkalker voor de douche, alstublieft."
+      },
+      {
+        "fr": "gants de ménage",
+        "g": "m",
+        "nl": "huishoudhandschoenen",
+        "beeld": "gants-de-menage",
+        "ex": "Mettez des gants de ménage pour l'eau de Javel.",
+        "exnl": "Doe huishoudhandschoenen aan voor het bleekwater.",
+        "lw": "les "
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Le ménage de fin de séjour est inclus.",
+        "nl": "De eindschoonmaak is inbegrepen."
+      },
+      {
+        "fr": "Vous connaissez une entreprise de ménage pour les locations ?",
+        "nl": "Kent u een poetsbedrijf voor vakantieverhuur?"
+      }
+    ]
+  },
+  {
+    "id": "vaklui",
+    "titel": "Gîte: werken met vaklui",
+    "fr": "Travailler avec les artisans",
+    "icoon": "🤝",
+    "intro": "Een offerte vragen, een voorschot betalen, een onderhoudscontract afsluiten: de woorden die je nodig hebt met de loodgieter, de tuinman of de poetshulp.",
+    "woorden": [
+      {
+        "fr": "devis",
+        "g": "m",
+        "nl": "offerte",
+        "beeld": "devis",
+        "ex": "Vous pouvez me faire un devis détaillé ?",
+        "exnl": "Kunt u me een gedetailleerde offerte maken?"
+      },
+      {
+        "fr": "acompte",
+        "g": "m",
+        "nl": "voorschot",
+        "beeld": "acompte",
+        "ex": "Il demande un acompte de trente pour cent.",
+        "exnl": "Hij vraagt een voorschot van dertig procent."
+      },
+      {
+        "fr": "facture",
+        "g": "f",
+        "nl": "factuur",
+        "beeld": "facture",
+        "ex": "Envoyez-moi la facture par e-mail, s'il vous plaît.",
+        "exnl": "Stuur me de factuur per e-mail, alstublieft."
+      },
+      {
+        "fr": "artisan",
+        "g": "m",
+        "nl": "vakman, zelfstandige",
+        "beeld": "artisan",
+        "ex": "Je cherche un artisan pour refaire la salle de bains.",
+        "exnl": "Ik zoek een vakman om de badkamer te vernieuwen."
+      },
+      {
+        "fr": "plombier",
+        "g": "m",
+        "nl": "loodgieter",
+        "beeld": "plombier",
+        "ex": "Le plombier passe demain matin.",
+        "exnl": "De loodgieter komt morgenvroeg langs."
+      },
+      {
+        "fr": "électricien",
+        "g": "m",
+        "nl": "elektricien",
+        "beeld": "electricien",
+        "ex": "L'électricien doit vérifier le tableau.",
+        "exnl": "De elektricien moet de zekeringkast nakijken."
+      },
+      {
+        "fr": "chauffagiste",
+        "g": "m",
+        "nl": "verwarmingsinstallateur",
+        "beeld": "chauffagiste",
+        "ex": "Le chauffagiste fait l'entretien de la chaudière.",
+        "exnl": "De verwarmingsinstallateur onderhoudt de ketel."
+      },
+      {
+        "fr": "pisciniste",
+        "g": "m",
+        "nl": "zwembadspecialist",
+        "beeld": "pisciniste",
+        "ex": "Le pisciniste ouvre la piscine en avril.",
+        "exnl": "De zwembadspecialist maakt het zwembad in april klaar."
+      },
+      {
+        "fr": "paysagiste",
+        "g": "m",
+        "nl": "tuinaannemer",
+        "beeld": "paysagiste",
+        "ex": "Le paysagiste taille les haies deux fois par an.",
+        "exnl": "De tuinaannemer snoeit de hagen twee keer per jaar."
+      },
+      {
+        "fr": "agent d'entretien",
+        "g": "m",
+        "nl": "schoonmaker, poetshulp",
+        "beeld": "femme-de-menage",
+        "ex": "L'agent d'entretien vient entre deux locations.",
+        "exnl": "De schoonmaker komt tussen twee verhuringen."
+      },
+      {
+        "fr": "contrat d'entretien",
+        "g": "m",
+        "nl": "onderhoudscontract",
+        "beeld": "contrat-d-entretien",
+        "ex": "On signe un contrat d'entretien pour toute l'année.",
+        "exnl": "We sluiten een onderhoudscontract af voor het hele jaar."
+      },
+      {
+        "fr": "garantie décennale",
+        "g": "f",
+        "nl": "tienjarige waarborg",
+        "beeld": "garantie-decennale",
+        "ex": "Vous avez une garantie décennale pour ces travaux ?",
+        "exnl": "Heeft u een tienjarige waarborg voor deze werken?"
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Quel est le délai pour commencer les travaux ?",
+        "nl": "Wanneer kunt u met de werken beginnen?"
+      },
+      {
+        "fr": "Le devis comprend la main-d'œuvre et le déplacement ?",
+        "nl": "Zitten het werkloon en de verplaatsing in de offerte?"
+      }
+    ]
   }
 ]

@@ -5,7 +5,7 @@ const el = document.getElementById("themakaart");
 const id = el.dataset.id;
 const alle = await fetch("/data/themakaarten.json").then((r) => r.json());
 const t = alle.find((x) => x.id === id);
-const lw = (w) => (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
+const lw = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
 const beeld = (w) => `/themakaarten/${id}/${w.beeld}.webp`;
 
 // Sterretjes juist zetten
