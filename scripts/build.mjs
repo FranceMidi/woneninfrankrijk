@@ -136,7 +136,7 @@ ${body}
   <div class="wrap foot-grid">
     <div>
       <a class="foot-fm" href="https://francemidi.com" title="Naar francemidi.com"><img class="foot-logo" src="/assets/img/logo-wit.svg" alt="France Midi" width="168" height="40"></a>
-      <p>Praktische uitleg in het Nederlands over het leven in Frankrijk, geschreven door Koen en Bieke, een Vlaams koppel dat sinds 2016 in de Gard woont.</p>
+      <p>Praktische uitleg in het Nederlands over het leven in Frankrijk, geschreven door Koenraad en Bieke, een Vlaams koppel dat sinds 2016 in de Gard woont.</p>
       <p class="foot-note">We controleren elke pagina bij de officiële bronnen (service-public.fr, impots.gouv.fr, ameli.fr) en vermelden de datum. Regels veranderen; bij twijfel heeft de officiële bron altijd gelijk.</p>
     </div>
     <div>
@@ -191,7 +191,7 @@ function loadArticles() {
 }
 
 // Nieuwsbriefblok (MailerLite via /api/nieuwsbrief). Toestemmingsvakje nooit vooraf aangevinkt.
-function nieuwsbrief(bron, { titel = "Blijf op de hoogte", tekst = "Ongeveer één keer per maand: nieuwe gidsen, Franse regels die veranderen en praktische tips van Koen en Bieke uit de Gard. Af en toe ook een aanbod van France Midi." } = {}) {
+function nieuwsbrief(bron, { titel = "Blijf op de hoogte", tekst = "Ongeveer één keer per maand: nieuwe gidsen, Franse regels die veranderen en praktische tips van Koenraad en Bieke uit de Gard. Af en toe ook een aanbod van France Midi." } = {}) {
   const id = "nb-" + Math.random().toString(36).slice(2, 7);
   return `<section class="nb" aria-labelledby="${id}-t"><div class="nb-in">
   <div class="nb-tekst"><p class="eyebrow">Nieuwsbrief</p><h2 id="${id}-t">${titel}</h2><p>${tekst}</p></div>
@@ -275,7 +275,7 @@ function homePage(articles) {
   <div>
     <p class="eyebrow" style="color:#ff9ea2">Praktische gids · in het Nederlands</p>
     <h1>Het Franse dagelijkse leven, <em>helder uitgelegd.</em></h1>
-    <p class="lead">Van je carte Vitale tot de borg van je huurhuis en de juiste zin aan het loket van de mairie. Geschreven door Koen en Bieke, Vlamingen in de Gard sinds 2016, en altijd nagekeken bij de officiële Franse bronnen.</p>
+    <p class="lead">Van je carte Vitale tot de borg van je huurhuis en de juiste zin aan het loket van de mairie. Geschreven door Koenraad en Bieke, Vlamingen in de Gard sinds 2016, en altijd nagekeken bij de officiële Franse bronnen.</p>
     <div class="ctas"><a class="btn btn-rouge" href="#onderwerpen">Bekijk de onderwerpen</a><a class="btn btn-line-light" href="/taal/">Frans oefenen</a></div>
   </div>
   <div class="hero-side">
@@ -503,7 +503,7 @@ write("over/index.html", layout({
   canonical: "/over/",
   crumbs: [{ name: "Over deze gids" }],
   body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Over ons</p><h1>Over deze gids</h1></header><div class="prose narrow">
-<p>Wonen in Frankrijk is de praktische gids van <a href="${FM}/">France Midi</a>. Wij zijn Koen en Bieke, een Vlaams koppel dat in 2016 naar de Gard verhuisde. Wat we hier schrijven, hebben we meestal zelf meegemaakt: de eerste aangifte bij de belastingen, wachten op een carte Vitale, een Belgische auto die een Franse nummerplaat moest krijgen.</p>
+<p>Wonen in Frankrijk is de praktische gids van <a href="${FM}/">France Midi</a>. Wij zijn Koenraad en Bieke, een Vlaams koppel dat in 2016 naar de Gard verhuisde. Wat we hier schrijven, hebben we meestal zelf meegemaakt: de eerste aangifte bij de belastingen, wachten op een carte Vitale, een Belgische auto die een Franse nummerplaat moest krijgen.</p>
 <h2>Hoe we werken</h2>
 <ul><li>Elke pagina controleren we bij de officiële Franse bronnen: service-public.fr, impots.gouv.fr, ameli.fr en de sites van de ministeries. De datum van die controle staat bovenaan.</li><li>We schrijven alles zelf, in gewone taal. Waar een Frans woord belangrijk is (omdat je het op een formulier of aan het loket tegenkomt), zetten we het erbij.</li><li>Regels veranderen. Zie je iets dat niet meer klopt? Laat het ons weten via <a href="${FM}/">francemidi.com</a>.</li></ul>
 <h2>Wat deze gids niet is</h2>
@@ -520,7 +520,7 @@ write("budget/index.html", layout({
   body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">🧮 Rekentool</p><h1>Hoeveel geld heb je nodig in Frankrijk?</h1><p class="lead">Vul je eigen bedragen in of start met een voorbeeld. Uitleg over elke post en de verschillen tussen stad en platteland lees je in <a href="/dagelijks-leven/hoeveel-geld-nodig/">onze gids</a>.</p></div></section>
 <section class="block"><div class="wrap"><div id="budget" class="tool-app"><noscript>Zet JavaScript aan om de rekentool te gebruiken.</noscript></div>
 <p class="bud-disclaimer">De voorbeelden zijn ruwe schattingen om je op weg te helpen, geen officiële cijfers. Prijzen verschillen sterk per huis, dorp en levensstijl.</p></div></section>
-<div class="wrap">${nieuwsbrief("budget-tool", { titel: "Plannen om te verhuizen?", tekst: "Schrijf je in en krijg ongeveer één keer per maand praktische tips over wonen, geld en papierwerk in Frankrijk, van Koen en Bieke uit de Gard." })}</div>`,
+<div class="wrap">${nieuwsbrief("budget-tool", { titel: "Plannen om te verhuizen?", tekst: "Schrijf je in en krijg ongeveer één keer per maand praktische tips over wonen, geld en papierwerk in Frankrijk, van Koenraad en Bieke uit de Gard." })}</div>`,
 }));
 urls.push("/budget/");
 
@@ -541,7 +541,7 @@ write("privacy/index.html", layout({
   crumbs: [{ name: "Privacy" }],
   body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Privacy</p><h1>Privacybeleid</h1><p class="lead">Wonen in Frankrijk is een gids van France Midi. We verzamelen zo weinig mogelijk gegevens, en nooit zonder dat je het weet.</p></header><div class="prose narrow">
 <h2>Wie is verantwoordelijk?</h2>
-<p>France Midi (Koen en Bieke), Cardet, Gard. De wettelijke gegevens staan in de <a href="${FM}/mentions-legales.html">mentions légales</a> van France Midi. Vragen over je gegevens: <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>.</p>
+<p>France Midi (Koenraad en Bieke), Cardet, Gard. De wettelijke gegevens staan in de <a href="${FM}/mentions-legales.html">mentions légales</a> van France Midi. Vragen over je gegevens: <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>.</p>
 <h2>Nieuwsbrief</h2>
 <ul>
 <li><b>Wat:</b> je e-mailadres, je voornaam als je die invult, de pagina waar je je inschreef, het tijdstip en je IP-adres als bewijs van je toestemming.</li>

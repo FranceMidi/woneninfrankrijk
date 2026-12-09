@@ -42,7 +42,7 @@ function kaart(v, { stemknop = false, beheer = false } = {}) {
       <h3>${esc(v.titel)}</h3>
       ${v.uitleg ? `<p class="cm-uitleg">${esc(v.uitleg)}</p>` : ""}
       ${!stemknop && v.status !== "nieuw" ? `<p class="cm-klein">${stemTekst(v.stemmen)}</p>` : ""}
-      ${v.antwoord ? `<p class="cm-antwoord"><b>Koen en Bieke:</b> ${esc(v.antwoord)}</p>` : ""}
+      ${v.antwoord ? `<p class="cm-antwoord"><b>Koenraad en Bieke:</b> ${esc(v.antwoord)}</p>` : ""}
       ${v.status === "klaar" && v.url ? `<p><a class="btn btn-line btn-small" href="${esc(v.url)}">Bekijk het →</a></p>` : ""}
       ${v.van_mij && v.status === "nieuw" && !beheer ? `<p><button type="button" class="chip" data-wis>Verwijderen</button></p>` : ""}
       ${beheer ? beheerVelden(v) : ""}

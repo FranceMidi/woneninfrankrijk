@@ -10,7 +10,7 @@ kort:
   - "La rentrée in september is het echte begin van het jaar"
   - "Discussiëren is een sport: een stevige mening is niet onbeleefd"
 bronnen:
-  - titel: "Eigen ervaring van Koen en Bieke, in de Gard sinds 2016"
+  - titel: "Eigen ervaring van Koenraad en Bieke, in de Gard sinds 2016"
     url: https://francemidi.com/
 francemidi:
   - titel: "Onderhandelen in Frankrijk"

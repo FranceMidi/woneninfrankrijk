@@ -18,7 +18,7 @@ for (const form of document.querySelectorAll("form[data-nieuwsbrief]")) {
       if (res.ok && data.ok) {
         form.reset();
         form.classList.add("nb-klaar");
-        msg.textContent = "Merci, je bent ingeschreven! Je krijgt voortaan ongeveer één keer per maand de nieuwsbrief van Koen en Bieke.";
+        msg.textContent = "Merci, je bent ingeschreven! Je krijgt voortaan ongeveer één keer per maand de nieuwsbrief van Koenraad en Bieke.";
       } else {
         msg.textContent = data.fout || "Er ging iets mis. Probeer het later opnieuw.";
       }
