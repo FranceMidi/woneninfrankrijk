@@ -57,7 +57,7 @@ async function renderList() {
   };
 }
 
-if (supabaseEnabled) { const sb = await getClient(); sb.auth.onAuthStateChange(async (ev) => { if (ev === "SIGNED_IN") {
+if (supabaseEnabled) { const sb = await getClient(); sb?.auth.onAuthStateChange(async (ev) => { if (ev === "SIGNED_IN") {
   await syncLocalToAccount(); renderAccount(); renderList();
   nieuwsbriefNaGoogle();
 } }); }

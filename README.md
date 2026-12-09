@@ -38,3 +38,12 @@ npm i --no-save playwright && node scripts/deelkaarten.mjs
 ```
 
 Zolang een nieuw artikel nog geen eigen kaart heeft, gebruikt het de algemene kaart. Het favicon is `static/assets/img/favicon.svg`: een terracotta huisje met tricolore. Het script maakt daar ook de PNG-versies van.
+
+## Offline-app (PWA)
+
+De site is ook een installeerbare app die zonder internet werkt (`/app/`).
+
+- `scripts/build.mjs` maakt bij elke build `dist/manifest.webmanifest`, `dist/offline-lijst.json` en `dist/sw.js` (uit `scripts/sw-template.js`, met de build-versie bovenaan).
+- **Kern** (taaltools, SOS, startpagina, CSS/JS/data) wordt bij het eerste bezoek bewaard. **Alle artikels en de opgenomen uitspraak** pas als de gebruiker op `/app/` "Alles offline bewaren" kiest of de app installeert. Na elke deploy werkt de app wat bewaard is zelf bij.
+- Nieuwe pagina's en audio komen automatisch in de lijst; daar hoef je niets voor te doen.
+- `/sos/waar-ben-ik/` gebruikt gps (werkt offline) en, met internet, de adresdienst van IGN (`data.geopf.fr/geocodage/reverse`) en `geo.api.gouv.fr`. Daarvoor staat `geolocation=(self)` in `static/_headers`.
