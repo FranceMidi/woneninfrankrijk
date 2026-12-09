@@ -9,6 +9,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const DIST = path.join(ROOT, "dist");
 const SITE = "https://woneninfrankrijk.fr";
 const FM = "https://francemidi.com";
+const STEUN = JSON.parse(fs.readFileSync(new URL("../data/steun.json", import.meta.url), "utf8"));
 
 const CATEGORIES = [
   { slug: "huis", name: "Huis", icon: "🏡", intro: "Huren, verzekeren, energie en water: alles rond je dak boven je hoofd." },
@@ -156,7 +157,7 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/community/">💡 Community</a> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
+  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/community/">💡 Community</a> ${STEUN.url ? `<a href="/steun/">☕ Steun deze gids</a> ` : ""}<a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
 </footer>
 <script src="/assets/js/config.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/account.js?v=${BUILD_ID}"></script>
@@ -563,6 +564,40 @@ write("privacy/index.html", layout({
 }));
 urls.push("/privacy/");
 
+
+// ---------- steun deze gids (alleen als er een betaallink is) ----------
+if (STEUN.url) {
+  write("steun/index.html", layout({
+    title: "Steun deze gids",
+    description: "Wonen in Frankrijk is gratis en blijft gratis. Met een kleine bijdrage help je de site, de app en de themakaarten draaiende te houden.",
+    canonical: "/steun/",
+    crumbs: [{ name: "Steun deze gids" }],
+    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Vrijwillig</p><h1>Steun deze gids</h1><p class="lead">Alles op Wonen in Frankrijk is gratis en blijft gratis: de artikels, het woordenboek, het leerpad, de themakaarten en de offline app. Geen reclame, geen betaalmuur.</p></div></section>
+<section class="block"><div class="wrap steun">
+  <div class="steun-tekst">
+    <h2>Wat kost het om dit te maken?</h2>
+    <ul>
+      <li><b>Nakijken:</b> elke pagina controleren we bij de officiële Franse bronnen, en opnieuw als de regels veranderen.</li>
+      <li><b>Franse stemmen:</b> steeds meer woorden krijgen een natuurlijk klinkende Franse stem (ElevenLabs, betaald per opname) in plaats van de computerstem van je toestel.</li>
+      <li><b>Tekeningen:</b> elke themakaart heeft eigen tekeningen.</li>
+      <li><b>Hosting en app:</b> de site, de offline app en je bewaarde woorden draaien op servers die we betalen.</li>
+    </ul>
+    <p>Heb je iets aan deze gids gehad? Trakteer ons op een croissant of een koffie. Elke bijdrage, klein of groot, helpt om de gids gratis te houden.</p>
+    <p><a class="btn btn-rouge" href="${esc(STEUN.url)}" target="_blank" rel="noopener">☕ Geef een bijdrage</a></p>
+    <p class="steun-klein">Je kiest zelf het bedrag en betaalt veilig via Stripe. Je krijgt er niets extra voor: het is een bedankje, geen aankoop. Ontvanger: ${esc(STEUN.ontvanger)}.</p>
+  </div>
+</div></section>`,
+  }));
+  urls.push("/steun/");
+  // bedankpagina: Stripe stuurt hierheen na betaling (niet in de sitemap, noindex)
+  write("steun/bedankt/index.html", layout({
+    title: "Merci beaucoup !",
+    description: "Bedankt voor je bijdrage aan Wonen in Frankrijk.",
+    canonical: "/steun/bedankt/",
+    crumbs: [{ name: "Steun deze gids", href: "/steun/" }, { name: "Bedankt" }],
+    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Merci</p><h1>Merci beaucoup !</h1><p class="lead">Je bijdrage is goed aangekomen. Daarmee houden we Wonen in Frankrijk gratis voor iedereen. Je krijgt van Stripe een ontvangstbewijs per e-mail.</p><p><a class="btn btn-rouge" href="/">Terug naar de gids</a> <a class="btn btn-line" href="/taal/themakaarten/">Naar de themakaarten</a></p></div></section>`,
+  }).replace("<head>", '<head><meta name="robots" content="noindex">'));
+}
 
 // ---------- app & offline ----------
 const WOORDEN_TOTAAL = readJSON("woorden.json").length + readJSON("zinnen.json").reduce((n, g) => n + g.zinnen.length, 0);

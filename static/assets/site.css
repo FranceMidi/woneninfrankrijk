@@ -480,3 +480,7 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .cm-band h2 { margin: 6px 0 8px; }
 .cm-band p { margin: 0; }
 @media (max-width: 760px) { .cm-band { grid-template-columns: 1fr; padding: 22px; } }
+.steun { max-width: 760px; }
+.steun ul { padding-left: 1.1em; } .steun li { margin: 8px 0; }
+.steun-klein { font-size: 14px; color: #5a6275; }
+.steun-regel { margin: 14px 0 0; font-size: 15px; color: #5a6275; }
