@@ -1,5 +1,6 @@
 // Themakaart: uitspraak, woorden bewaren, snel overhoren, opslaan als PNG en printen op A4.
 import { speak, toggleWord, isSavedLocal, esc } from "./store.js";
+import { quizPunt } from "./punten.js";
 
 const el = document.getElementById("themakaart");
 const id = el.dataset.id;
@@ -51,7 +52,7 @@ function quiz() {
       <div class="tk-keuzes">${keuzes.map((k) => `<button class="btn btn-line" type="button" data-k="${esc(k.fr)}" lang="fr">${esc(lw(k) + k.fr)}</button>`).join("")}</div><p class="quiz-feedback" aria-live="polite"></p></div>`;
     box.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => {
       const ok = b.dataset.k === w.fr;
-      if (ok) score++;
+      if (ok) { score++; quizPunt(); }
       box.querySelectorAll("[data-k]").forEach((x) => (x.disabled = true));
       const fb = box.querySelector(".quiz-feedback");
       fb.className = "quiz-feedback " + (ok ? "ok" : "ko");

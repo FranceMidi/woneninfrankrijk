@@ -8,7 +8,7 @@ export const REGELS = [
   ["Les in het leerpad geslaagd (80% of meer)", 50],
   ["Elk procent van je beste score per les", "½"],
   ["Woord bewaard in Mijn woorden", 2],
-  ["Juist antwoord in de quiz Le of la?", 1],
+  ["Juist antwoord in de quiz Le of la? of bij een themakaart", 1],
   ["Voorstel in de community goedgekeurd", 25],
   ["Je voorstel is gemaakt (extra)", 100],
   ["Stem op een voorstel van iemand anders", 1],
