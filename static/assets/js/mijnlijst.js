@@ -45,9 +45,9 @@ async function renderList() {
   if (!words.length) { el.innerHTML = `<p class="empty">Nog geen woorden bewaard. Ga naar het <a href="/taal/woordenboek/">woordenboek</a> en klik op ☆ bij een woord.</p>`; return; }
   el.innerHTML = `<p class="count">${words.length} woorden · <button class="chip" type="button" data-csv>Download als lijst (CSV)</button></p><ul class="words">${words.map((w, i) => `
     <li class="word"><span class="word-fr ${w.gender ? "g-" + w.gender : ""}">${esc(w.fr)}</span><span class="word-nl">${esc(w.nl)}</span>
-    <span class="word-actions"><button class="icon-btn" type="button" data-say="${esc(w.fr)}" aria-label="Uitspraak">🔊</button><button class="icon-btn" type="button" data-del="${i}" aria-pressed="true" aria-label="Verwijder ${esc(w.fr)}">★</button></span></li>`).join("")}</ul>`;
+    <span class="word-actions"><button class="icon-btn" type="button" data-say="${esc(w.fr)}" data-g="${esc(w.gender || "")}" aria-label="Uitspraak">🔊</button><button class="icon-btn" type="button" data-del="${i}" aria-pressed="true" aria-label="Verwijder ${esc(w.fr)}">★</button></span></li>`).join("")}</ul>`;
   el.onclick = async (e) => {
-    const s = e.target.closest("[data-say]"); if (s) speak(s.dataset.say);
+    const s = e.target.closest("[data-say]"); if (s) speak(s.dataset.say, { geslacht: s.dataset.g });
     const d = e.target.closest("[data-del]"); if (d) { const w = words[+d.dataset.del]; await toggleWord({ fr: w.fr, nl: w.nl, g: w.gender }); renderList(); }
     if (e.target.closest("[data-csv]")) {
       const csv = "frans;nederlands;geslacht\n" + words.map((w) => [w.fr, w.nl, w.gender || ""].map((x) => `"${String(x).replace(/"/g, '""')}"`).join(";")).join("\n");

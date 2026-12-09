@@ -1452,6 +1452,491 @@
     ]
   },
   {
+    "id": "boiler",
+    "titel": "Elektrische boiler (cumulus)",
+    "fr": "Le chauffe-eau électrique",
+    "icoon": "🚿",
+    "intro": "Elke opslagboiler in Frankrijk heeft een groupe de sécurité op de koudwaterleiding (soms hoor je 'vanne de sécurité'): afsluitkraan, terugslagklep en overdrukventiel van 7 bar in één stuk. Dat druppelen tijdens het opwarmen is normaal, want het water zet uit. Draai de knop één keer per maand even open tegen kalk.",
+    "woorden": [
+      {
+        "fr": "cumulus",
+        "g": "m",
+        "nl": "elektrische boiler (spreektaal)",
+        "beeld": "cumulus",
+        "ex": "Le cumulus fait deux cents litres.",
+        "exnl": "De boiler is tweehonderd liter."
+      },
+      {
+        "fr": "groupe de sécurité",
+        "g": "m",
+        "nl": "veiligheidsgroep (op de koudwaterleiding)",
+        "beeld": "groupe-de-securite",
+        "ex": "Le groupe de sécurité goutte pendant la chauffe, c'est normal.",
+        "exnl": "De veiligheidsgroep druppelt tijdens het opwarmen, dat is normaal."
+      },
+      {
+        "fr": "soupape de sécurité",
+        "g": "f",
+        "nl": "overdrukventiel",
+        "beeld": "soupape-de-securite",
+        "ex": "La soupape s'ouvre au-dessus de sept bars.",
+        "exnl": "Het overdrukventiel gaat open boven zeven bar."
+      },
+      {
+        "fr": "entonnoir siphonné",
+        "g": "m",
+        "nl": "trechter met sifon (afvoer veiligheidsgroep)",
+        "beeld": "entonnoir-siphonne",
+        "ex": "L'eau du groupe de sécurité coule dans l'entonnoir siphonné.",
+        "exnl": "Het water van de veiligheidsgroep loopt in de trechter met sifon."
+      },
+      {
+        "fr": "réducteur de pression",
+        "g": "m",
+        "nl": "drukverminderaar",
+        "beeld": "reducteur-de-pression",
+        "ex": "La pression est trop forte, il faut un réducteur de pression.",
+        "exnl": "De waterdruk is te hoog, er moet een drukverminderaar komen."
+      },
+      {
+        "fr": "résistance",
+        "g": "f",
+        "nl": "verwarmingselement",
+        "beeld": "resistance",
+        "ex": "La résistance est grillée, l'eau reste froide.",
+        "exnl": "Het verwarmingselement is doorgebrand, het water blijft koud."
+      },
+      {
+        "fr": "anode",
+        "g": "f",
+        "nl": "anode (tegen roest in de tank)",
+        "beeld": "anode",
+        "ex": "Il faut contrôler l'anode en magnésium.",
+        "exnl": "De magnesiumanode moet nagekeken worden."
+      },
+      {
+        "fr": "thermostat",
+        "g": "m",
+        "nl": "thermostaat",
+        "beeld": "thermostat",
+        "ex": "Le thermostat est réglé sur soixante degrés.",
+        "exnl": "De thermostaat staat op zestig graden."
+      },
+      {
+        "fr": "tartre",
+        "g": "m",
+        "nl": "kalkaanslag, ketelsteen",
+        "beeld": "tartre",
+        "ex": "Le ballon est plein de tartre.",
+        "exnl": "De boiler zit vol kalkaanslag."
+      },
+      {
+        "fr": "raccord diélectrique",
+        "g": "m",
+        "nl": "diëlektrische koppeling (tegen roest tussen metalen)",
+        "beeld": "raccord-dielectrique",
+        "ex": "Sur la sortie d'eau chaude, on met un raccord diélectrique.",
+        "exnl": "Op de warmwateruitgang komt een diëlektrische koppeling."
+      },
+      {
+        "fr": "contacteur jour/nuit",
+        "g": "m",
+        "nl": "dag/nachtschakelaar (in de elektriciteitskast)",
+        "beeld": "contacteur-jour-nuit",
+        "ex": "Le contacteur jour/nuit lance la chauffe en heures creuses.",
+        "exnl": "De dag/nachtschakelaar laat de boiler opwarmen tijdens de daluren."
+      },
+      {
+        "fr": "vidange",
+        "g": "f",
+        "nl": "leegmaken, aftappen",
+        "beeld": "vidange",
+        "ex": "Coupez le courant avant la vidange du cumulus.",
+        "exnl": "Zet de stroom af voor je de boiler leegmaakt."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Le groupe de sécurité coule sans arrêt, même quand le cumulus ne chauffe pas.",
+        "nl": "De veiligheidsgroep loopt voortdurend, ook als de boiler niet opwarmt."
+      },
+      {
+        "fr": "Il faut manœuvrer le groupe de sécurité une fois par mois.",
+        "nl": "Je moet de veiligheidsgroep één keer per maand even bedienen."
+      }
+    ],
+    "zoek": "groupe de sécurité chauffe-eau",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
+    ]
+  },
+  {
+    "id": "boiler-warmtepomp",
+    "titel": "Boiler op warmtepomp (thermodynamique)",
+    "fr": "Le chauffe-eau thermodynamique",
+    "icoon": "♨️",
+    "intro": "Een boiler op warmtepomp haalt warmte uit de lucht: met 1 kWh stroom maakt hij 3 tot 4 kWh warmte. Staat hij binnen, dan wil hij een onverwarmde ruimte van minstens 20 m³ die het hele jaar boven 7 à 10 °C blijft. Of hij krijgt luchtkanalen of een buitenunit. Ook hier zit een groupe de sécurité op de koudwaterleiding.",
+    "woorden": [
+      {
+        "fr": "chauffe-eau thermodynamique",
+        "g": "m",
+        "nl": "boiler op warmtepomp",
+        "beeld": "chauffe-eau-thermodynamique",
+        "ex": "On remplace le vieux cumulus par un chauffe-eau thermodynamique.",
+        "exnl": "We vervangen de oude boiler door een boiler op warmtepomp."
+      },
+      {
+        "fr": "pompe à chaleur",
+        "g": "f",
+        "nl": "warmtepomp",
+        "beeld": "pompe-a-chaleur",
+        "ex": "La pompe à chaleur prend les calories de l'air.",
+        "exnl": "De warmtepomp haalt de warmte uit de lucht."
+      },
+      {
+        "fr": "compresseur",
+        "g": "m",
+        "nl": "compressor",
+        "beeld": "compresseur",
+        "ex": "On entend le compresseur quand il chauffe.",
+        "exnl": "Je hoort de compressor als hij opwarmt."
+      },
+      {
+        "fr": "ventilateur",
+        "g": "m",
+        "nl": "ventilator",
+        "beeld": "ventilateur",
+        "ex": "Le ventilateur aspire l'air de la pièce.",
+        "exnl": "De ventilator zuigt de lucht uit de ruimte aan."
+      },
+      {
+        "fr": "évaporateur",
+        "g": "m",
+        "nl": "verdamper",
+        "beeld": "evaporateur",
+        "ex": "L'évaporateur est plein de poussière, il faut le nettoyer.",
+        "exnl": "De verdamper zit vol stof, hij moet gereinigd worden."
+      },
+      {
+        "fr": "fluide frigorigène",
+        "g": "m",
+        "nl": "koelmiddel",
+        "beeld": "fluide-frigorigene",
+        "ex": "Seul un professionnel certifié peut toucher au fluide frigorigène.",
+        "exnl": "Alleen een erkende vakman mag aan het koelmiddel komen."
+      },
+      {
+        "fr": "gaine",
+        "g": "f",
+        "nl": "luchtkanaal",
+        "beeld": "gaine",
+        "ex": "Avec deux gaines, il prend l'air dehors et le rejette dehors.",
+        "exnl": "Met twee luchtkanalen haalt hij de lucht buiten en blaast hij ze weer buiten."
+      },
+      {
+        "fr": "appoint électrique",
+        "g": "m",
+        "nl": "elektrische bijverwarming",
+        "beeld": "appoint-electrique",
+        "ex": "Quand il fait trop froid, l'appoint électrique prend le relais.",
+        "exnl": "Als het te koud is, neemt de elektrische bijverwarming het over."
+      },
+      {
+        "fr": "condensats",
+        "g": "m",
+        "nl": "condenswater",
+        "beeld": "condensats",
+        "ex": "Il faut un tuyau pour évacuer les condensats.",
+        "exnl": "Er is een buisje nodig om het condenswater af te voeren.",
+        "lw": "les "
+      },
+      {
+        "fr": "local non chauffé",
+        "g": "m",
+        "nl": "onverwarmde ruimte",
+        "beeld": "local-non-chauffe",
+        "ex": "On l'installe dans un local non chauffé d'au moins vingt mètres cubes.",
+        "exnl": "Je plaatst hem in een onverwarmde ruimte van minstens twintig kubieke meter."
+      },
+      {
+        "fr": "unité extérieure",
+        "g": "f",
+        "nl": "buitenunit",
+        "beeld": "unite-exterieure",
+        "ex": "Le modèle split a une unité extérieure, comme une clim.",
+        "exnl": "Het split-model heeft een buitenunit, zoals een airco."
+      },
+      {
+        "fr": "COP",
+        "g": "m",
+        "nl": "rendementsfactor (COP)",
+        "beeld": "cop",
+        "ex": "Avec un COP de trois, un kilowattheure d'électricité donne trois kilowattheures de chaleur.",
+        "exnl": "Met een COP van drie geeft één kilowattuur stroom drie kilowattuur warmte."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Est-ce que la pièce reste au-dessus de sept degrés en hiver ?",
+        "nl": "Blijft de ruimte in de winter boven zeven graden?"
+      },
+      {
+        "fr": "Il fait du bruit, il ne faut pas le mettre à côté d'une chambre.",
+        "nl": "Hij maakt lawaai, zet hem niet naast een slaapkamer."
+      }
+    ],
+    "zoek": "chauffe-eau thermodynamique",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
+    ]
+  },
+  {
+    "id": "elektriciteitskast",
+    "titel": "Elektriciteitskast (tableau électrique)",
+    "fr": "Le tableau électrique",
+    "icoon": "⚡",
+    "intro": "Wat zit er in een elektriciteitskast volgens de norm NF C 15-100 (herzien in 2024, sinds september 2025 verplicht bij renovatie en sinds april 2026 bij nieuwbouw)? Minstens twee verliesstroomschakelaars van 30 mA, waarvan minstens één type A (voor wasmachine, kookplaat en laadpunt), hoogstens acht kringen per schakelaar, een eigen automaat per kring en 20% vrije plaats. Nieuw: type F voor toestellen met een frequentieregelaar zoals een warmtepomp of zwembadpomp. Een Consuel-attest is verplicht bij een nieuwe aansluiting, of na een renovatie waarbij de netbeheerder de stroom had afgesloten.",
+    "woorden": [
+      {
+        "fr": "tableau électrique",
+        "g": "m",
+        "nl": "elektriciteitskast, verdeelbord",
+        "beeld": "tableau-electrique",
+        "ex": "Le tableau électrique est dans l'entrée.",
+        "exnl": "De elektriciteitskast hangt in de inkom."
+      },
+      {
+        "fr": "disjoncteur de branchement",
+        "g": "m",
+        "nl": "hoofdschakelaar (van de aansluiting)",
+        "beeld": "disjoncteur-de-branchement",
+        "ex": "Le disjoncteur de branchement a sauté, tout est coupé.",
+        "exnl": "De hoofdschakelaar is gesprongen, alles ligt plat."
+      },
+      {
+        "fr": "compteur Linky",
+        "g": "m",
+        "nl": "digitale elektriciteitsmeter",
+        "beeld": "compteur-linky",
+        "ex": "Le compteur Linky envoie les index à distance.",
+        "exnl": "De Linky-meter stuurt de meterstanden op afstand door."
+      },
+      {
+        "fr": "interrupteur différentiel",
+        "g": "m",
+        "nl": "verliesstroomschakelaar",
+        "beeld": "interrupteur-differentiel",
+        "ex": "Il faut au moins deux interrupteurs différentiels de trente milliampères.",
+        "exnl": "Er zijn minstens twee verliesstroomschakelaars van dertig milliampère nodig."
+      },
+      {
+        "fr": "disjoncteur divisionnaire",
+        "g": "m",
+        "nl": "automaat (één per kring)",
+        "beeld": "disjoncteur-divisionnaire",
+        "ex": "Chaque circuit a son propre disjoncteur divisionnaire.",
+        "exnl": "Elke kring heeft zijn eigen automaat."
+      },
+      {
+        "fr": "circuit",
+        "g": "m",
+        "nl": "kring, stroomkring",
+        "beeld": "circuit",
+        "ex": "Pas plus de huit prises sur ce circuit.",
+        "exnl": "Niet meer dan acht stopcontacten op deze kring."
+      },
+      {
+        "fr": "peigne de raccordement",
+        "g": "m",
+        "nl": "kamrail (verbindt de automaten)",
+        "beeld": "peigne-de-raccordement",
+        "ex": "Le peigne relie les disjoncteurs d'une même rangée.",
+        "exnl": "De kamrail verbindt de automaten van dezelfde rij."
+      },
+      {
+        "fr": "parafoudre",
+        "g": "m",
+        "nl": "overspanningsbeveiliging (bliksem)",
+        "beeld": "parafoudre",
+        "ex": "Avec les orages d'ici, un parafoudre protège les appareils.",
+        "exnl": "Met de onweders hier beschermt een overspanningsbeveiliging de toestellen."
+      },
+      {
+        "fr": "barrette de terre",
+        "g": "f",
+        "nl": "aardingsklem, meetbrug",
+        "beeld": "barrette-de-terre",
+        "ex": "La barrette de terre permet de mesurer la prise de terre.",
+        "exnl": "Met de aardingsklem kun je de aarding meten."
+      },
+      {
+        "fr": "prise de terre",
+        "g": "f",
+        "nl": "aarding (aardpen)",
+        "beeld": "prise-de-terre",
+        "ex": "Sans prise de terre, l'installation n'est pas conforme.",
+        "exnl": "Zonder aarding is de installatie niet conform."
+      },
+      {
+        "fr": "GTL",
+        "g": "f",
+        "nl": "technische koker (gaine technique logement)",
+        "beeld": "gtl",
+        "ex": "La GTL fait au moins soixante centimètres de large.",
+        "exnl": "De technische koker is minstens zestig centimeter breed."
+      },
+      {
+        "fr": "Consuel",
+        "g": "m",
+        "nl": "keuring, conformiteitsattest",
+        "beeld": "consuel",
+        "ex": "Pour une nouvelle installation, il faut l'attestation du Consuel.",
+        "exnl": "Voor een nieuwe installatie heb je het Consuel-attest nodig."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Le différentiel saute dès que je branche le lave-linge.",
+        "nl": "De verliesstroomschakelaar springt zodra ik de wasmachine aansluit."
+      },
+      {
+        "fr": "Est-ce que le tableau est aux normes ?",
+        "nl": "Is de elektriciteitskast volgens de norm?"
+      }
+    ],
+    "zoek": "tableau électrique",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
+    ]
+  },
+  {
+    "id": "kabels-en-draden",
+    "titel": "Elektrische kabels en draden",
+    "fr": "Les câbles et les fils",
+    "icoon": "🔌",
+    "intro": "Welke kabel neem je? Verlichting in 1,5 mm² op een automaat van 16 A, stopcontacten in 1,5 mm² (16 A, max. 8) of 2,5 mm² (20 A, max. 12), boiler, wasmachine en oven elk op een eigen kring in 2,5 mm² (20 A), de kookplaat in 6 mm² (32 A). Aarde is altijd geel-groen, de nulleider blauw.",
+    "woorden": [
+      {
+        "fr": "câble R2V",
+        "g": "m",
+        "nl": "installatiekabel met mantel",
+        "beeld": "cable-r2v",
+        "ex": "Un câble R2V trois G deux virgule cinq, s'il vous plaît.",
+        "exnl": "Een R2V-kabel 3G2,5, alstublieft."
+      },
+      {
+        "fr": "fil H07V-U",
+        "g": "m",
+        "nl": "stijve installatiedraad (één ader)",
+        "beeld": "fil-h07v-u",
+        "ex": "On tire des fils H07V-U dans la gaine.",
+        "exnl": "We trekken stijve draden door de buis."
+      },
+      {
+        "fr": "fil H07V-K",
+        "g": "m",
+        "nl": "soepele draad (veeldradig)",
+        "beeld": "fil-h07v-k",
+        "ex": "Le fil H07V-K est souple, il faut des embouts pour le serrer.",
+        "exnl": "Soepele draad is veeldradig, je hebt adereindhulzen nodig om hem vast te zetten."
+      },
+      {
+        "fr": "gaine ICTA",
+        "g": "f",
+        "nl": "flexibele geribde buis (in muur of vloer)",
+        "beeld": "gaine-icta",
+        "ex": "La gaine ICTA passe dans la cloison.",
+        "exnl": "De flexibele buis loopt door de scheidingswand."
+      },
+      {
+        "fr": "conduit IRL",
+        "g": "m",
+        "nl": "stijve pvc-buis (opbouw)",
+        "beeld": "conduit-irl",
+        "ex": "Dans le garage, on fixe un conduit IRL au mur.",
+        "exnl": "In de garage zetten we een stijve buis tegen de muur."
+      },
+      {
+        "fr": "section",
+        "g": "f",
+        "nl": "sectie, draaddikte (mm²)",
+        "beeld": "section",
+        "ex": "Pour les prises, la section est de deux virgule cinq millimètres carrés.",
+        "exnl": "Voor de stopcontacten is de sectie tweeënhalve vierkante millimeter."
+      },
+      {
+        "fr": "fil de terre",
+        "g": "m",
+        "nl": "aardingsdraad",
+        "beeld": "fil-de-terre",
+        "ex": "Le fil de terre est toujours vert et jaune.",
+        "exnl": "De aardingsdraad is altijd groen-geel."
+      },
+      {
+        "fr": "neutre",
+        "g": "m",
+        "nl": "nulleider",
+        "beeld": "neutre",
+        "ex": "Le neutre est bleu.",
+        "exnl": "De nulleider is blauw."
+      },
+      {
+        "fr": "phase",
+        "g": "f",
+        "nl": "fase",
+        "beeld": "phase",
+        "ex": "La phase est souvent marron, noire ou rouge.",
+        "exnl": "De fase is meestal bruin, zwart of rood."
+      },
+      {
+        "fr": "boîte de dérivation",
+        "g": "f",
+        "nl": "aftakdoos",
+        "beeld": "boite-de-derivation",
+        "ex": "Les connexions se font dans une boîte de dérivation accessible.",
+        "exnl": "De verbindingen zitten in een bereikbare aftakdoos."
+      },
+      {
+        "fr": "borne automatique",
+        "g": "f",
+        "nl": "lasklem (Wago-klem)",
+        "beeld": "borne-automatique",
+        "ex": "Je préfère les bornes automatiques aux dominos.",
+        "exnl": "Ik heb liever lasklemmen dan kroonsteentjes."
+      },
+      {
+        "fr": "boîte d'encastrement",
+        "g": "f",
+        "nl": "inbouwdoos",
+        "beeld": "boite-d-encastrement",
+        "ex": "Il faut une boîte d'encastrement pour chaque prise.",
+        "exnl": "Voor elk stopcontact is een inbouwdoos nodig."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Quelle section pour le circuit du chauffe-eau ?",
+        "nl": "Welke sectie voor de kring van de boiler?"
+      },
+      {
+        "fr": "Deux virgule cinq, avec un disjoncteur de vingt ampères.",
+        "nl": "Tweeënhalf, met een automaat van twintig ampère."
+      }
+    ],
+    "zoek": "câble électrique",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
+    ]
+  },
+  {
     "id": "schoonmaak",
     "titel": "Gîte: schoonmaak en was",
     "fr": "Le ménage et le linge",
