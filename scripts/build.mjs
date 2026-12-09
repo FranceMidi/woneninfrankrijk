@@ -286,8 +286,8 @@ function homePage(articles) {
     <a href="/vervoer/rijbewijs/">Je rijbewijs in Frankrijk</a>
     <a href="/huis/huren-in-frankrijk/">Een woning huren</a>
     <a class="hero-sos" href="/sos/">🚨 Noodnummers</a>
-    <a href="/app/">📲 Installeer de gratis app (werkt offline)</a>
-    <a href="/community/">💡 Community: stel voor en stem mee</a>
+    <a href="/app/">📲 Gratis app, werkt ook offline</a>
+    <a href="/community/">💡 Community: stel voor, stem mee</a>
   </div>
 </div></section>
 
