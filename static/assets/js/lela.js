@@ -1,4 +1,5 @@
 import { esc, speak } from "./store.js";
+import { quizPunt } from "./punten.js";
 const el = document.getElementById("lela");
 const all = (await fetch("/data/woorden.json").then((r) => r.json())).filter((w) => w.g && !w.pl);
 let round = [], i = 0, score = 0, answered = false;
@@ -21,7 +22,7 @@ el.addEventListener("click", (e) => {
   const b = e.target.closest("[data-g]"); if (!b || answered) return;
   answered = true;
   const w = round[i], ok = b.dataset.g === w.g, fb = el.querySelector(".quiz-feedback");
-  if (ok) score++;
+  if (ok) { score++; quizPunt(); }
   fb.className = "quiz-feedback " + (ok ? "ok" : "ko");
   fb.textContent = (ok ? "Juist! " : "Helaas: ") + (w.g === "m" ? "le " : "la ") + w.fr + (w.tip ? " · " + w.tip : "");
   speak((w.g === "m" ? "le " : "la ") + w.fr);

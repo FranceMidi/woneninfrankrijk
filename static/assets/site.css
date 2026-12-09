@@ -362,3 +362,21 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .wbi-zinnen { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 8px; }
 .wbi-zinnen li { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
 .wbi-tips ul { padding-left: 18px; }
+
+/* ---------- profiel: punten en beloningen ---------- */
+.profiel { margin-bottom: 24px; }
+.prof-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.prof-kaart { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.prof-punten { background: #fff8e6; border-color: #f0d68a; }
+.prof-totaal { margin: 4px 0; color: #9a5b12; font-size: 18px; }
+.prof-totaal b { font-family: var(--font-display); font-size: 48px; color: #b26a10; line-height: 1; }
+.prof-klein { font-size: 14px; color: var(--ink-soft); margin: 6px 0; }
+.prof-regels summary { cursor: pointer; font-size: 15px; color: var(--bleu); margin-top: 8px; }
+.prof-regels ul { font-size: 14px; padding-left: 18px; }
+.prof-bel { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
+.prof-bel li { display: flex; gap: 12px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.prof-bel li > span:nth-child(2) { flex: 1; }
+.prof-bel li.open { border-color: #9fd3b1; background: #f1faf4; }
+.prof-bel-icoon { font-size: 24px; }
+.prof-nodig { font-weight: 700; color: var(--ink-soft); font-size: 14px; white-space: nowrap; }
+.prof-h2 { font-size: 26px; margin: 28px 0 12px; }

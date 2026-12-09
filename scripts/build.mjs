@@ -432,9 +432,9 @@ write("mijn-lijst/index.html", layout({
   description: "Je eigen lijst met bewaarde Franse woorden.",
   canonical: "/mijn-lijst/",
   crumbs: [{ name: "Mijn woorden" }],
-  scripts: ["/assets/js/mijnlijst.js"],
-  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">⭐ Inloggen en mijn woorden</p><h1>Je eigen woordenlijst</h1><p class="lead">Woorden die je in het woordenboek bewaart, komen hier. Zonder account blijven ze op dit toestel; met een gratis account heb je ze op je gsm én je computer.</p></div></section>
-<section class="block"><div class="wrap"><div id="account-box" class="account-box"></div><div id="mijnlijst" class="tool-app"></div></div></section>`,
+  scripts: ["/assets/js/mijnlijst.js", "/assets/js/profiel.js"],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">⭐ Mijn profiel</p><h1>Je punten en je woordenlijst</h1><p class="lead">Oefen en verdien punten. Woorden die je in het woordenboek bewaart, komen hier. Zonder account blijven ze op dit toestel; met een gratis account heb je ze op je gsm én je computer.</p></div></section>
+<section class="block"><div class="wrap"><div id="profiel" class="profiel"></div><div id="account-box" class="account-box"></div><h2 class="prof-h2">Mijn woorden</h2><div id="mijnlijst" class="tool-app"></div></div></section>`,
 }));
 
 write("over/index.html", layout({
