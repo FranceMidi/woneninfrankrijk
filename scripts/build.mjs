@@ -155,7 +155,7 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
+  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/community/">💡 Community</a> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
 </footer>
 <script src="/assets/js/config.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/account.js?v=${BUILD_ID}"></script>
@@ -542,6 +542,37 @@ write("app/index.html", layout({
 </div></section>`,
 }));
 urls.push("/app/");
+
+// Community: voorstellen en stemmen (static/assets/js/community.js, supabase/community.sql).
+// Geen datums en geen aankondigingen: de roadmap toont alleen wat in de maak en wat klaar is.
+write("community/index.html", layout({
+  title: "Community: stel voor en stem mee",
+  description: "Welke themakaart, welke woorden of welk onderwerp wil jij op Wonen in Frankrijk? Doe een voorstel, stem op dat van anderen en verdien punten.",
+  canonical: "/community/",
+  crumbs: [{ name: "Community" }],
+  scripts: ["/assets/js/community.js"],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">💡 Community</p><h1>Stel voor en stem mee</h1><p class="lead">Welke themakaart, welke woorden of welk onderwerp mist er nog? Doe een voorstel en stem op dat van anderen. Wij bekijken de lijst en kiezen wat we uitwerken.</p>
+  <ul class="cm-hoe"><li><b>25 punten</b> als je voorstel goedgekeurd is</li><li><b>+100 punten</b> als we het maken</li><li><b>1 punt</b> per stem op een voorstel van iemand anders</li></ul></div></section>
+<section class="block"><div class="wrap cm-grid">
+  <div>
+    <p id="cm-msg" class="cm-msg" role="status" hidden></p>
+    <div class="cm-kop"><h2>Open voor stemmen</h2>
+      <div id="cm-filter" class="chips" role="group" aria-label="Filter op soort"><button class="chip" type="button" data-soort="alle" aria-pressed="true">Alles</button><button class="chip" type="button" data-soort="themakaart" aria-pressed="false">🗂️ Themakaarten</button><button class="chip" type="button" data-soort="woorden" aria-pressed="false">🔤 Woorden</button><button class="chip" type="button" data-soort="onderwerp" aria-pressed="false">📄 Onderwerpen</button><button class="chip" type="button" data-soort="anders" aria-pressed="false">💡 Iets anders</button></div>
+    </div>
+    <div id="cm-stemmen" class="cm-lijst"><p class="empty">Laden…</p></div>
+    <div id="cm-eigen" class="cm-lijst cm-eigen" hidden></div>
+    <h2 class="cm-roadmap-titel" id="roadmap">Roadmap</h2>
+    <div class="cm-roadmap">
+      <div><h3 class="cm-h3">🛠️ In de maak</h3><div id="cm-in-de-maak" class="cm-lijst"></div></div>
+      <div><h3 class="cm-h3">✅ Klaar</h3><div id="cm-klaar" class="cm-lijst"></div></div>
+    </div>
+    <div id="cm-beheer" class="cm-beheer" hidden></div>
+  </div>
+  <aside class="side"><div class="box box-kort cm-voorstel"><p class="box-title">Doe een voorstel</p><div id="cm-form"><p>Voorstellen en stemmen kan met internet en een gratis account.</p></div></div>
+  <div class="box"><p class="box-title">Wat past hier?</p><ul><li>Een <b>themakaart</b> voor een plek of situatie (de bakker, de garage, de dokter…)</li><li><b>Woorden</b> of zinnen die je mist in het woordenboek</li><li>Een <b>onderwerp</b> dat we moeten uitleggen</li><li>Iets anders dat het leven in Frankrijk makkelijker maakt</li></ul></div></aside>
+</div></section>`,
+}));
+urls.push("/community/");
 
 {
   const n = readJSON("noodnummers.json");

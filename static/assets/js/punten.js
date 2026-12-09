@@ -9,6 +9,9 @@ export const REGELS = [
   ["Elk procent van je beste score per les", "½"],
   ["Woord bewaard in Mijn woorden", 2],
   ["Juist antwoord in de quiz Le of la?", 1],
+  ["Voorstel in de community goedgekeurd", 25],
+  ["Je voorstel is gemaakt (extra)", 100],
+  ["Stem op een voorstel van iemand anders", 1],
 ];
 
 const leesJSON = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -21,13 +24,22 @@ export function quizPunt(n = 1) {
   window.dispatchEvent(new CustomEvent("wif-punten"));
 }
 
+// Communitypunten komen uit Supabase (mijn_community_punten) en worden hier bewaard,
+// zodat ze ook offline en op elke pagina meetellen. Bij afmelden blijven ze tot de volgende sync.
+const COMMUNITY = "wif-community-punten";
+export function bewaarCommunityPunten(p) {
+  localStorage.setItem(COMMUNITY, JSON.stringify({ punten: p.punten || 0, voorstellen: p.voorstellen || 0, klaar: p.klaar || 0, stemmen: p.stemmen || 0 }));
+  window.dispatchEvent(new CustomEvent("wif-punten"));
+}
+
 export function berekenPunten() {
   const lp = leesJSON("wif-leerpad", { lessen: {} });
   const lessen = Object.values(lp.lessen || {});
   const leerpad = lessen.reduce((n, l) => n + Math.round((l.best || 0) / 2) + (l.voltooid ? 50 : 0), 0);
   const woorden = leesJSON("wif-woorden", []).length * 2;
   const quiz = extraPunten().quiz || 0;
-  return { totaal: leerpad + woorden + quiz, leerpad, woorden, quiz, geslaagd: lessen.filter((l) => l.voltooid).length };
+  const community = leesJSON(COMMUNITY, { punten: 0 }).punten || 0;
+  return { totaal: leerpad + woorden + quiz + community, leerpad, woorden, quiz, community, geslaagd: lessen.filter((l) => l.voltooid).length };
 }
 
 let beloningen = null;

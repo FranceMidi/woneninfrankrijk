@@ -1,6 +1,6 @@
 // Profielblok op /mijn-lijst/: punten, beloningen en (als je bent aangemeld) de nieuwsbrief.
-import { esc, supabaseEnabled, getUser } from "./store.js";
-import { berekenPunten, laadBeloningen, REGELS } from "./punten.js";
+import { esc, supabaseEnabled, getUser, getClient } from "./store.js";
+import { berekenPunten, laadBeloningen, REGELS, bewaarCommunityPunten } from "./punten.js";
 
 const el = document.getElementById("profiel");
 
@@ -13,9 +13,9 @@ async function toon() {
     <div class="prof-kaart prof-punten">
       <p class="box-title">Jouw punten</p>
       <p class="prof-totaal"><b>${p.totaal}</b> pt</p>
-      <p class="prof-klein">Verdiend met oefenen: leerpad ${p.leerpad} · woorden ${p.woorden} · quiz ${p.quiz}</p>
+      <p class="prof-klein">Verdiend met oefenen: leerpad ${p.leerpad} · woorden ${p.woorden} · quiz ${p.quiz}${p.community ? ` · community ${p.community}` : ""}</p>
       ${volgende ? `<div class="app-balk"><div style="width:${Math.min(100, Math.round((p.totaal / volgende.punten) * 100))}%"></div></div><p class="prof-klein">Nog ${volgende.punten - p.totaal} punten tot <b>${esc(volgende.titel)}</b>.</p>` : ""}
-      <details class="prof-regels"><summary>Hoe verdien je punten?</summary><ul>${REGELS.map(([t, n]) => `<li>${esc(t)}: <b>${n}</b></li>`).join("")}</ul><p class="prof-klein">Begin met het <a href="/taal/leerpad/">leerpad</a> of de quiz <a href="/taal/le-la/">Le of la?</a>.</p></details>
+      <details class="prof-regels"><summary>Hoe verdien je punten?</summary><ul>${REGELS.map(([t, n]) => `<li>${esc(t)}: <b>${n}</b></li>`).join("")}</ul><p class="prof-klein">Begin met het <a href="/taal/leerpad/">leerpad</a> of de quiz <a href="/taal/le-la/">Le of la?</a>, of doe een voorstel in de <a href="/community/">community</a>.</p></details>
     </div>
     <div class="prof-kaart">
       <p class="box-title">Vrij te spelen</p>
@@ -55,4 +55,15 @@ async function nieuwsbrief() {
 
 toon();
 addEventListener("wif-punten", toon);
+// Communitypunten ophalen voor wie is aangemeld (voorstellen en stemmen op /community/).
+(async () => {
+  if (!supabaseEnabled) return;
+  const u = await getUser().catch(() => null);
+  if (!u) return;
+  const sb = await getClient();
+  try {
+    const { data } = await sb.rpc("mijn_community_punten");
+    if (data?.[0]) bewaarCommunityPunten(data[0]);
+  } catch { /* offline: bewaarde punten blijven staan */ }
+})();
 addEventListener("storage", toon);
