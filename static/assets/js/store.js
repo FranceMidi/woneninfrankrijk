@@ -111,13 +111,25 @@ const laadOpnames = () => (opnames ??= fetch("/data/uitspraak.json").then((r) =>
 laadOpnames();
 let speler = null;
 
-export async function speak(text) {
-  const id = (await laadOpnames())[text];
+export async function speak(text, { stukken, geslacht } = {}) {
+  const o = await laadOpnames();
   if (speler) speler.pause();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
-  if (id) {
-    speler = new Audio(`/audio/fr/${id}.mp3`);
-    try { await speler.play(); return; } catch { /* terugvallen op browserstem */ }
+  // Mijn lijst bewaart woorden zonder lidwoord: zoek de opname met le/la/l'/les.
+  let id = o[text];
+  if (!id && geslacht) for (const lw of geslacht === "f" ? ["la ", "l'", "les "] : ["le ", "l'", "les "]) if (o[lw + text]) { id = o[lw + text]; break; }
+  // Teksten die uit vaste stukjes bestaan (telefoonnummers): de opnames na elkaar afspelen.
+  const ids = id ? [id] : stukken?.every((t) => o[t]) ? stukken.map((t) => o[t]) : null;
+  if (ids) {
+    try {
+      for (const x of ids) {
+        const a = (speler = new Audio(`/audio/fr/${x}.mp3`));
+        await a.play();
+        await new Promise((ok) => { a.onended = a.onpause = ok; });
+        if (speler !== a) return; // intussen op een andere knop gedrukt
+      }
+      return;
+    } catch { /* terugvallen op browserstem */ }
   }
   if (!("speechSynthesis" in window)) return;
   const u = new SpeechSynthesisUtterance(spreektekst(text));
