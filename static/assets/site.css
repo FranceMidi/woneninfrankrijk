@@ -394,11 +394,11 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
   @page { size: A4; margin: 10mm; }
   .tricolore, .skip, .nav, .crumbs, .cat-head, .foot, #offline-balk, .tk-quiz, .tk-bewaarblok, .wbi-h2, .wbi-zinnen, .tk-knoppen, .tk-ex { display: none !important; }
   .block { padding: 0 !important; }
-  .tk-printtitel { display: block; text-align: center; font-size: 14pt; margin: 0 0 4mm; }
-  .tk-kaarten { grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .tk-printtitel { display: block; text-align: center; font-size: 13pt; margin: 0 0 3mm; }
+  .tk-kaarten { grid-template-columns: repeat(3, 1fr); gap: 3mm; }
   .tk-kaart { break-inside: avoid; padding: 2mm; }
-  .tk-kaart img { max-width: 38mm; margin: 1mm auto; }
-  .tk-kaart h2 { font-size: 16pt; }
-  .tk-nl { font-size: 11pt; margin: 1mm 0; }
+  .tk-kaart img { max-width: 33mm; margin: 0 auto; }
+  .tk-kaart h2 { font-size: 14pt; line-height: 1.15; }
+  .tk-nl { font-size: 11pt; margin: .5mm 0; }
 }
 .tk-quiz { scroll-margin-top: 110px; } .tk-quiz .quiz { margin-inline: auto; }
