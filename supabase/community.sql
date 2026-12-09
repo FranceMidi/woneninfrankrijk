@@ -152,3 +152,40 @@ select (select count(*) from information_schema.tables where table_schema = 'pub
           and table_name in ('voorstellen','voorstel_stemmen','community_beheerders')) as tabellen,
        exists (select 1 from pg_proc where proname = 'community_lijst') as lijst,
        exists (select 1 from pg_proc where proname = 'mijn_community_punten') as punten;
+
+-- Beheerders beheren vanop /community/ (toegevoegd 9/12/2026).
+-- Alleen een beheerder mag de lijst zien en iemand toevoegen of verwijderen.
+-- De persoon moet al een account hebben (één keer ingelogd op de site).
+create or replace function public.community_beheerders_lijst()
+returns table (user_id uuid, email text, ik boolean)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.is_community_beheerder() then raise exception 'Alleen voor beheerders'; end if;
+  return query select b.user_id, u.email::text, b.user_id = auth.uid()
+    from public.community_beheerders b join auth.users u on u.id = b.user_id order by u.email;
+end $$;
+
+create or replace function public.community_beheerder_toevoegen(mail text)
+returns text language plpgsql security definer set search_path = public as $$
+declare uid uuid;
+begin
+  if not public.is_community_beheerder() then raise exception 'Alleen voor beheerders'; end if;
+  select id into uid from auth.users where lower(email) = lower(trim(mail)) limit 1;
+  if uid is null then return 'geen_account'; end if;
+  insert into public.community_beheerders (user_id) values (uid) on conflict do nothing;
+  return 'ok';
+end $$;
+
+create or replace function public.community_beheerder_verwijderen(uid uuid)
+returns text language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_community_beheerder() then raise exception 'Alleen voor beheerders'; end if;
+  if uid = auth.uid() then return 'jezelf'; end if;
+  delete from public.community_beheerders where user_id = uid;
+  return 'ok';
+end $$;
+
+revoke execute on function public.community_beheerders_lijst(), public.community_beheerder_toevoegen(text),
+  public.community_beheerder_verwijderen(uuid) from public, anon;
+grant execute on function public.community_beheerders_lijst(), public.community_beheerder_toevoegen(text),
+  public.community_beheerder_verwijderen(uuid) to authenticated;
