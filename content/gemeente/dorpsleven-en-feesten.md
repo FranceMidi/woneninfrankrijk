@@ -10,7 +10,7 @@ kort:
   - Het bulletin municipal en de mairie houden je op de hoogte
   - Meedoen is de snelste weg naar nieuwe vrienden en beter Frans
 bronnen:
-  - titel: "Eigen ervaring van Koen en Bieke, in de Gard sinds 2016"
+  - titel: "Eigen ervaring van Koenraad en Bieke, in de Gard sinds 2016"
     url: https://francemidi.com/
 francemidi:
   - titel: "Thrive: je leven in het zuiden uitbouwen"

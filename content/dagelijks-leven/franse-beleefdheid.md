@@ -10,7 +10,7 @@ kort:
   - La bise is in het zuiden meestal twee kussen, maar vraag gerust
   - Uitgenodigd voor een apéro? Neem iets kleins mee en kom niet te vroeg
 bronnen:
-  - titel: "Eigen ervaring van Koen en Bieke, in de Gard sinds 2016"
+  - titel: "Eigen ervaring van Koenraad en Bieke, in de Gard sinds 2016"
     url: https://francemidi.com/
 francemidi:
   - titel: "Onderhandelen in Frankrijk"
