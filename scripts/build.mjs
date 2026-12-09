@@ -336,6 +336,8 @@ for (const f of fs.readdirSync(path.join(ROOT, "data"))) fs.copyFileSync(path.jo
 
 const articles = loadArticles();
 const urls = ["/", "/taal/", "/over/", "/mijn-lijst/"];
+// lastmod in de sitemap: voor artikels de controledatum (zodat Google ziet welke echt veranderden), anders de builddatum.
+const lastmods = {};
 
 write("index.html", homePage(articles));
 for (const cat of CATEGORIES) {
@@ -345,6 +347,7 @@ for (const cat of CATEGORIES) {
   for (const a of items) {
     write(`${cat.slug}/${a.slug}/index.html`, articlePage(a, items));
     urls.push(`/${cat.slug}/${a.slug}/`);
+    lastmods[`/${cat.slug}/${a.slug}/`] = isoDate(a.gecontroleerd);
   }
 }
 
@@ -484,7 +487,7 @@ write("privacy/index.html", layout({
 <h2>Je woordenlijst en account</h2>
 <p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres, je woordenlijst en je vooruitgang in het leerpad bij Supabase (servers in de EU), om alles op al je toestellen te tonen. Log je in met Google, dan krijgen we van Google alleen je naam en e-mailadres; Google ziet niet wat je op deze site doet. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
 <h2>Bezoekersstatistieken en cookies</h2>
-<p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden.</p>
+<p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden. Om te zien welke pagina's gelezen worden, gebruiken we Cloudflare Web Analytics: dat telt bezoeken zonder cookies, zonder iets op je toestel te bewaren en zonder je IP-adres te gebruiken om je te volgen. We zien alleen totalen (zoals aantal bezoeken per pagina, land en type toestel), nooit wie je bent.</p>
 <h2>Je rechten</h2>
 <p>Je kan je gegevens altijd inkijken, laten verbeteren of wissen, en je toestemming intrekken. Mail ons op <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>. Ben je niet tevreden over ons antwoord, dan kan je klacht indienen bij de CNIL (cnil.fr).</p>
 </div></article>`,
@@ -498,7 +501,7 @@ write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in Wonen
 write("404.html", layout({ title: "Pagina niet gevonden", description: "Deze pagina bestaat niet.", canonical: "/404", body: `<section class="cat-head"><div class="wrap"><h1>Oeps, deze pagina bestaat niet</h1><p class="lead">Probeer de <a href="/">startpagina</a> of de zoekfunctie bovenaan.</p></div></section>` }));
 
 const today = isoDate(new Date());
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmods[u] || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`Klaar: ${articles.length} artikels, ${urls.length} pagina's in dist/`);

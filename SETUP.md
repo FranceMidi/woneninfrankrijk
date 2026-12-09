@@ -65,3 +65,31 @@ In Cloudflare (Workers & Pages → woneninfrankrijk → Settings → Variables a
 Daarna opnieuw deployen. Zolang die twee ontbreken, toont het formulier "Inschrijven lukt nog niet".
 
 Het privacybeleid staat op `/privacy/` (gemaakt in `scripts/build.mjs`). Pas het aan als er iets verandert aan wat we bewaren.
+
+## 6. Statistiekenpagina /stats/
+
+Net als op francemidi.com/stats/ is er een interne pagina met bezoekers, meest gelezen pagina's, cijfers per rubriek, herkomst, landen, toestellen en het aantal nieuwsbriefinschrijvers. De code staat in `worker/stats.js`. De pagina is beveiligd met een code, krijgt `noindex` en staat niet in de sitemap.
+
+1. **Web Analytics aanzetten:** Cloudflare → **Analytics & Logs → Web Analytics → Add a site** → `woneninfrankrijk.fr` → automatische installatie (het domein loopt via Cloudflare, dus er hoeft niets in de code). Cijfers verschijnen vanaf dan, niet met terugwerkende kracht.
+2. In de Worker → **Settings → Variables and Secrets**, telkens type **Secret**:
+
+| Naam | Waarde |
+|---|---|
+| `STATS_CODE` | een wachtwoord naar keuze om /stats/ te openen (mag hetzelfde zijn als op francemidi.com) |
+| `CF_API_TOKEN` | API-token met enkel *Account › Account Analytics › Read* (hetzelfde token als bij francemidi.com werkt) |
+| `CF_ACCOUNT_ID` | je Cloudflare account-ID |
+| `CF_SITE_TAG` | optioneel: de site tag van Web Analytics voor woneninfrankrijk.fr |
+
+3. Opnieuw deployen en naar https://woneninfrankrijk.fr/stats/ gaan. De browser onthoudt de code 90 dagen.
+
+Het nieuwsbriefblok gebruikt de bestaande `MAILERLITE_API_KEY` en `MAILERLITE_GROUP_ID` (alleen lezen).
+
+## 7. Google Search Console
+
+De sitemap (`/sitemap.xml`) en `robots.txt` worden bij elke build gemaakt in `scripts/build.mjs`. Artikels krijgen als `lastmod` hun controledatum.
+
+1. https://search.google.com/search-console → **Property toevoegen** → **Domein** → `woneninfrankrijk.fr`.
+2. Google toont een TXT-record. Cloudflare herkent dit meestal en biedt aan het record automatisch toe te voegen; anders: Cloudflare → woneninfrankrijk.fr → DNS → Add record → type `TXT`, naam `@`, de waarde van Google.
+3. Terug in Search Console op **Verifiëren** klikken.
+4. **Sitemaps** → `https://woneninfrankrijk.fr/sitemap.xml` indienen.
+5. Optioneel: **URL-inspectie** → `https://woneninfrankrijk.fr/` → **Indexering aanvragen**, om de startpagina sneller te laten crawlen.

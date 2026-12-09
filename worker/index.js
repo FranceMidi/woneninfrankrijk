@@ -1,5 +1,5 @@
-// Cloudflare Worker: serveert de statische site (dist/) en één API-route
-// voor de nieuwsbrief. Inschrijvingen gaan naar MailerLite.
+// Cloudflare Worker: serveert de statische site (dist/), de API-route voor de
+// nieuwsbrief en de interne statistiekenpagina /stats/ (zie stats.js). Inschrijvingen gaan naar MailerLite.
 //
 // Nodige instellingen in Cloudflare (Worker → Settings → Variables and Secrets):
 //   MAILERLITE_API_KEY   (secret)  API-token uit MailerLite → Integrations → API
@@ -7,6 +7,8 @@
 //
 // Zonder die instellingen antwoordt de route met 503 en toont het formulier
 // een nette foutmelding.
+
+import { stats } from "./stats.js";
 
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
@@ -62,6 +64,7 @@ export default {
     }
 
     if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
+    if (url.pathname === "/stats" || url.pathname.startsWith("/stats/")) return stats(request, env);
 
     const res = await env.ASSETS.fetch(request);
 
