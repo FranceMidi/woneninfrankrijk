@@ -388,11 +388,14 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .tk-keuzes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-width: 520px; margin: 10px auto 0; }
 .tk-bewaarblok { margin-top: 30px; border-radius: var(--radius); background: var(--sable); border: 1px solid #efe1cc; padding: 22px 24px; }
 .tk-bewaarblok h2 { font-size: 26px; }
+.tk-winkels { margin-top: 18px; border-radius: var(--radius); border: 1px solid var(--line); padding: 18px 24px; }
+.tk-winkels h2 { font-size: 22px; }
+.tk-melding { font-size: 13px; color: #5a6275; margin: 10px 0 0; }
 .tk-acties { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .tk-printtitel { display: none; }
 @media print {
   @page { size: A4; margin: 10mm; }
-  .tricolore, .skip, .nav, .crumbs, .cat-head, .foot, #offline-balk, .tk-quiz, .tk-bewaarblok, .wbi-h2, .wbi-zinnen, .tk-knoppen, .tk-ex { display: none !important; }
+  .tricolore, .skip, .nav, .crumbs, .cat-head, .foot, #offline-balk, .tk-quiz, .tk-bewaarblok, .tk-winkels, .wbi-h2, .wbi-zinnen, .tk-knoppen, .tk-ex { display: none !important; }
   .block { padding: 0 !important; }
   .tk-printtitel { display: block; text-align: center; font-size: 13pt; margin: 0 0 3mm; }
   .tk-kaarten { grid-template-columns: repeat(3, 1fr); gap: 3mm; }

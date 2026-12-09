@@ -112,6 +112,12 @@
         "fr": "Vous avez ce modèle en plus petit ?",
         "nl": "Hebt u dit model kleiner?"
       }
+    ],
+    "zoek": "outillage à main",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -227,6 +233,12 @@
         "fr": "Où est-ce que je trouve l'outillage à main ?",
         "nl": "Waar vind ik het handgereedschap?"
       }
+    ],
+    "zoek": "clé six pans",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -342,6 +354,12 @@
         "fr": "Je voudrais louer un perforateur pour la journée.",
         "nl": "Ik wil een boorhamer huren voor een dag."
       }
+    ],
+    "zoek": "outillage électroportatif",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -457,6 +475,12 @@
         "fr": "Quelle cheville pour une cloison en placo ?",
         "nl": "Welke plug voor een gipskartonwand?"
       }
+    ],
+    "zoek": "visserie fixation",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -572,6 +596,12 @@
         "fr": "Vous avez ces vis en inox, pour l'extérieur ?",
         "nl": "Heeft u deze schroeven in roestvrij staal, voor buiten?"
       }
+    ],
+    "zoek": "cheville",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -687,6 +717,12 @@
         "fr": "Combien de pots pour vingt mètres carrés ?",
         "nl": "Hoeveel potten voor twintig vierkante meter?"
       }
+    ],
+    "zoek": "peinture accessoires",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -802,6 +838,12 @@
         "fr": "Vous pouvez analyser un échantillon de mon eau ?",
         "nl": "Kunt u een staal van mijn water testen?"
       }
+    ],
+    "zoek": "entretien piscine",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -918,6 +960,11 @@
         "fr": "Vous faites un prix pour une blanchisserie professionnelle ?",
         "nl": "Heeft u een prijs voor een professionele wasserij?"
       }
+    ],
+    "zoek": "linge de lit",
+    "winkels": [
+      "amazon",
+      "conforama"
     ]
   },
   {
@@ -1033,6 +1080,12 @@
         "fr": "Est-ce que vous louez une débroussailleuse à la journée ?",
         "nl": "Verhuurt u een bosmaaier per dag?"
       }
+    ],
+    "zoek": "matériel de jardin",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -1149,6 +1202,11 @@
         "fr": "Je cherche de la vaisselle qui va au lave-vaisselle et au micro-ondes.",
         "nl": "Ik zoek servies dat in de vaatwasser en de microgolf mag."
       }
+    ],
+    "zoek": "ustensiles de cuisine",
+    "winkels": [
+      "amazon",
+      "conforama"
     ]
   },
   {
@@ -1264,6 +1322,12 @@
         "fr": "C'est urgent, les clients arrivent samedi.",
         "nl": "Het is dringend, de gasten komen zaterdag aan."
       }
+    ],
+    "zoek": "robinetterie",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -1379,6 +1443,12 @@
         "fr": "Il me faut un raccord pour passer du cuivre au PER.",
         "nl": "Ik heb een overgangsstuk nodig van koper naar PER."
       }
+    ],
+    "zoek": "raccord plomberie",
+    "winkels": [
+      "leroymerlin",
+      "manomano",
+      "amazon"
     ]
   },
   {
@@ -1495,6 +1565,11 @@
         "fr": "Vous connaissez une entreprise de ménage pour les locations ?",
         "nl": "Kent u een poetsbedrijf voor vakantieverhuur?"
       }
+    ],
+    "zoek": "entretien maison",
+    "winkels": [
+      "amazon",
+      "conforama"
     ]
   },
   {

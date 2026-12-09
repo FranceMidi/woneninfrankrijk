@@ -378,6 +378,20 @@ function leerpadBand() {
 
 // ---------- themakaarten ----------
 const THEMAKAARTEN = readJSON("themakaarten.json");
+const WINKELS = readJSON("winkels.json");
+// Winkellink: zoekpagina, eventueel verpakt in partnertracking (zie data/winkels.json).
+const winkelLink = (id, q) => {
+  const w = WINKELS.winkels[id];
+  const url = w.zoek.replace("{q}", encodeURIComponent(q));
+  if (!w.partner) return url;
+  return w.partner.includes("{url}") ? w.partner.replace("{url}", encodeURIComponent(url)) : url + (url.includes("?") ? "&" : "?") + w.partner;
+};
+const winkelBlok = (t) => {
+  const ids = (t.winkels || []).filter((id) => WINKELS.winkels[id]);
+  if (!ids.length) return "";
+  const partner = ids.some((id) => WINKELS.winkels[id].partner);
+  return `<div class="tk-winkels"><p class="eyebrow">Zelf kopen</p><h2>Dit vind je bij</h2><div class="tk-acties">${ids.map((id) => `<a class="btn btn-line btn-small" href="${esc(winkelLink(id, t.zoek || t.fr))}" target="_blank" rel="${partner && WINKELS.winkels[id].partner ? "sponsored noopener" : "noopener"}">${esc(WINKELS.winkels[id].naam)} ↗</a>`).join("")}</div>${partner ? `<p class="tk-melding">${esc(WINKELS.melding)}</p>` : ""}</div>`;
+};
 const lidwoord = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
 {
   const body = `
@@ -408,6 +422,7 @@ THEMAKAARTEN.forEach((t, idx) => {
     <div><p class="eyebrow">Voor op je gsm of de koelkast</p><h2>Bewaar deze themakaart</h2><p>Als afbeelding op je telefoon, of afgedrukt op één A4 aan de koelkast of in de garage.</p>
     <div class="tk-acties"><button class="btn btn-rouge btn-small" type="button" data-png>⬇️ Opslaan als afbeelding</button><a class="btn btn-line btn-small" href="https://wa.me/?text=${deel}" target="_blank" rel="noopener">Deel via WhatsApp</a><button class="btn btn-line btn-small" type="button" data-print>🖨️ Print op A4</button></div></div>
   </div>
+  ${winkelBlok(t)}
 </div></section>`;
   write(`taal/themakaarten/${t.id}/index.html`, layout({ title: `${t.titel}: Franse themakaart`, description: `${t.titel} in het Frans: ${t.woorden.slice(0, 6).map((w) => lidwoord(w) + w.fr).join(", ")}… met tekening, uitspraak en voorbeeldzin.`, canonical: `/taal/themakaarten/${t.id}/`, body, scripts: ["/assets/js/themakaart.js"], crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Themakaarten", href: "/taal/themakaarten/" }, { name: t.titel }] }));
   urls.push(`/taal/themakaarten/${t.id}/`);
