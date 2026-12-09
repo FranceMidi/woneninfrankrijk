@@ -589,7 +589,7 @@ if (STEUN.url) {
       <li><b>Hosting en app:</b> de site, de offline app en je bewaarde woorden draaien op servers die we betalen.</li>
     </ul>
     <p>Heb je iets aan deze gids gehad? Trakteer ons op een croissant of een koffie. Elke bijdrage, klein of groot, helpt om de gids gratis te houden.</p>
-    <p><a class="btn btn-rouge" href="${esc(STEUN.url)}" target="_blank" rel="noopener">☕ Geef een bijdrage</a></p>
+    <p class="steun-knop"><a class="btn btn-rouge" href="${esc(STEUN.url)}" target="_blank" rel="noopener">☕ Geef een bijdrage</a></p>
     <p class="steun-klein">Je kiest zelf het bedrag en betaalt veilig via Stripe. Je krijgt er niets extra voor: het is een bedankje, geen aankoop. Ontvanger: ${esc(STEUN.ontvanger)}.</p>
   </div>
 </div></section>`,

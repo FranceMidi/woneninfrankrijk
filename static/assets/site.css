@@ -86,7 +86,9 @@ nav.links .nav-sos:hover { background: #b81e25; color: #fff; }
 .hero-side a { color: #fff; text-decoration: none; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.12); font-weight: 500; }
 .hero-side a:hover { color: #ff9ea2; }
 .hero-side a::after { content: "\00a0→"; white-space: nowrap; opacity: .6; }
-.hero-side .hero-sos { border: 0; color: #ff9ea2; }
+.hero-side .hero-sos { margin: 12px 0; padding: 11px 16px; border: 0; border-radius: 999px; background: var(--rouge); color: #fff; font-weight: 700; text-align: center; }
+.hero-side .hero-sos:hover { background: #b81e25; color: #fff; }
+.hero-side .hero-sos::after { opacity: .9; }
 @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; padding-block: 44px; gap: 28px; } }
 
 /* Blokken */
@@ -505,3 +507,4 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
   nav.links { gap: 14px; }
   .nav-account span { display: none; }
 }
+.steun-knop { margin: 28px 0 22px; }
