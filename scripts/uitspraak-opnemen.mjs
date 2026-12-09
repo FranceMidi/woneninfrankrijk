@@ -1,5 +1,6 @@
 // Neemt ontbrekende Franse uitspraak op via de ElevenLabs TTS-API (stem Clémence).
-// Gebruik: node scripts/uitspraak-opnemen.mjs <lijst.json> [max]
+// Gebruik: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=~/.ccr/ca-bundle.crt node scripts/uitspraak-opnemen.mjs <lijst.json> [max]
+// (Node-fetch gaat anders niet via de proxy en krijgt dan 401 "no xi-api-key".)
 // De API-sleutel wordt door de netwerkproxy toegevoegd (Network secret voor api.elevenlabs.io).
 // id = eerste 12 hex tekens van sha1(tekst), zoals de bestaande opnames.
 import fs from "fs"; import crypto from "crypto";
