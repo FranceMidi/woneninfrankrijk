@@ -82,8 +82,20 @@ function toon() {
     el.beheer.hidden = false;
     el.beheer.innerHTML = `<h2>Beheer</h2><p class="cm-klein">Alleen jij ziet dit blok.</p>
       <h3 class="cm-h3">Wacht op goedkeuring (${wacht.length})</h3>${wacht.map((v) => kaart(v, { beheer: true })).join("") || `<p class="empty">Niets te keuren.</p>`}
-      <details><summary class="cm-h3">Alle andere voorstellen (${rest.length})</summary>${rest.map((v) => kaart(v, { beheer: true })).join("")}</details>`;
+      <details><summary class="cm-h3">Alle andere voorstellen (${rest.length})</summary>${rest.map((v) => kaart(v, { beheer: true })).join("")}</details>
+      <div class="cm-beheerders"><h3 class="cm-h3">Beheerders</h3><ul id="cm-beheerders-lijst"><li class="cm-klein">Laden…</li></ul>
+      <form data-beheerder class="cm-beheerder-form"><label for="cm-bh-mail">Beheerder toevoegen</label><input id="cm-bh-mail" type="email" required placeholder="e-mailadres"><button class="btn btn-rouge btn-small" type="submit">Toevoegen</button></form>
+      <p class="cm-klein">De persoon moet al één keer ingelogd zijn op de site, met dat e-mailadres.</p></div>`;
+    laadBeheerders();
   }
+}
+
+async function laadBeheerders() {
+  const ul = document.getElementById("cm-beheerders-lijst");
+  if (!ul) return;
+  const { data, error } = await sb.rpc("community_beheerders_lijst");
+  if (error) { ul.innerHTML = `<li class="cm-klein">Kon de lijst niet laden.</li>`; return; }
+  ul.innerHTML = (data || []).map((b) => `<li>${esc(b.email)}${b.ik ? " <small>(jij)</small>" : ` <button type="button" class="chip" data-bh-weg="${b.user_id}">Verwijderen</button>`}</li>`).join("");
 }
 
 async function laad() {
@@ -126,6 +138,15 @@ document.addEventListener("click", async (e) => {
     el.filter.querySelectorAll("[data-soort]").forEach((b) => b.setAttribute("aria-pressed", String(b === f)));
     toon();
     return;
+  }
+
+  const weg = e.target.closest("[data-bh-weg]");
+  if (weg && beheerder) {
+    if (!weg.dataset.zeker) { weg.dataset.zeker = "1"; weg.textContent = "Zeker? Klik nog eens"; return; }
+    const { error } = await sb.rpc("community_beheerder_verwijderen", { uid: weg.dataset.bhWeg });
+    if (error) { melding("Verwijderen lukte niet.", "fout"); return; }
+    melding("Beheerder verwijderd.");
+    return laadBeheerders();
   }
 
   const kaartEl = e.target.closest(".cm-kaart");
@@ -173,6 +194,16 @@ document.addEventListener("click", async (e) => {
 });
 
 document.addEventListener("submit", async (e) => {
+  const bh = e.target.closest("[data-beheerder]");
+  if (bh && beheerder) {
+    e.preventDefault();
+    const mail = bh.querySelector("input").value.trim();
+    const { data, error } = await sb.rpc("community_beheerder_toevoegen", { mail });
+    if (error) { melding("Toevoegen lukte niet.", "fout"); return; }
+    if (data === "geen_account") { melding(`Er is nog geen account met ${mail}. Laat die persoon eerst één keer inloggen op woneninfrankrijk.fr/mijn-lijst/.`, "fout"); return; }
+    bh.reset(); melding(`${mail} is nu beheerder.`);
+    return laadBeheerders();
+  }
   const form = e.target.closest("[data-voorstel]");
   if (!form) return;
   e.preventDefault();

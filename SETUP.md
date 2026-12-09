@@ -102,6 +102,6 @@ De sitemap (`/sitemap.xml`) en `robots.txt` worden bij elke build gemaakt in `sc
    insert into public.community_beheerders (user_id)
    select id from auth.users where email = 'JOUW@EMAILADRES' on conflict do nothing;
    ```
-3. Op /community/ zie je dan onderaan het blok **Beheer**: nieuwe voorstellen goedkeuren of niet kiezen, en gekozen voorstellen op *In de maak* en *Klaar* (met link) zetten.
+3. Op /community/ zie je dan onderaan het blok **Beheer**. Daar voeg je ook andere beheerders toe (bv. Bieke) met hun e-mailadres; zij moeten wel al één keer ingelogd zijn. Alleen de allereerste beheerder gaat via SQL. In het blok Beheer kan je verder nieuwe voorstellen goedkeuren of niet kiezen, en gekozen voorstellen op *In de maak* en *Klaar* (met link) zetten.
 
 Punten: 25 per goedgekeurd voorstel, +100 als het klaar is, 1 per stem op een voorstel van iemand anders. Ze tellen mee in het profiel op /mijn-lijst/.

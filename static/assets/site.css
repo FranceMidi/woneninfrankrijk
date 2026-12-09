@@ -428,3 +428,9 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .cm-beheer summary { cursor: pointer; }
 .cm-beheer-velden { display: grid; gap: 8px; margin-top: 10px; font-size: 14px; }
 .cm-beheer-velden label { display: grid; gap: 4px; }
+.cm-beheerders { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.cm-beheerders ul { padding-left: 18px; }
+.cm-beheerders li { margin-bottom: 6px; }
+.cm-beheerder-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cm-beheerder-form label { width: 100%; font-weight: 600; font-size: 15px; }
+.cm-beheerder-form input { flex: 1; min-width: 200px; font: inherit; font-size: 15px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; }
