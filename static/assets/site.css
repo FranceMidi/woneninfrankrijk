@@ -61,7 +61,8 @@ header.nav .wrap { display: flex; align-items: center; gap: 22px; min-height: 70
 nav.links { display: flex; gap: 20px; flex-wrap: wrap; }
 nav.links a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: 15px; }
 nav.links a:hover { color: var(--rouge); }
-nav.links .nav-sos { color: var(--rouge); font-weight: 600; }
+nav.links .nav-sos { background: var(--rouge); color: #fff; font-weight: 700; padding: 4px 14px; border-radius: 999px; text-decoration: none; letter-spacing: .04em; }
+nav.links .nav-sos:hover { background: #b81e25; color: #fff; }
 .search input { font: inherit; font-size: 15px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; width: 260px; background: var(--ciel); }
 @media (max-width: 860px) {
   .logo img { height: 40px; }
@@ -310,3 +311,54 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
 .lp-band-tekst b { font-family: var(--font-display); font-size: 22px; color: var(--bleu-deep); }
 .lp-band-tekst span:last-child { color: var(--ink-soft); }
 @media (max-width: 700px) { .lp-band { flex-direction: column; align-items: flex-start; padding: 20px; } }
+
+/* ---------- offline-app (/app/) ---------- */
+.offline-balk { background: var(--bleu-deep); color: #fff; font-size: 14px; text-align: center; padding: 8px 16px; }
+.offline-balk a { color: #ffd2d4; }
+.app-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 20px; align-items: start; }
+@media (max-width: 860px) { .app-grid { grid-template-columns: 1fr; } }
+.app-kaart { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; background: #fff; }
+.app-kaart h2 { font-size: 24px; margin-bottom: 8px; }
+.app-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.app-pill { font-size: 14px; font-weight: 600; padding: 5px 14px; border-radius: 999px; background: var(--ciel); color: var(--ink-soft); }
+.app-pill-ok { background: #e3f3e8; color: var(--ok); }
+.app-pill-ok::before { content: "● "; }
+.app-pill-half { background: #fdf0dc; color: #9a5b12; }
+.app-rij { display: flex; justify-content: space-between; font-size: 15px; color: var(--ink-soft); }
+.app-rij b { color: var(--ok); font-size: 18px; }
+.app-balk { height: 10px; background: var(--ciel); border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
+.app-balk div { height: 100%; width: 0; background: linear-gradient(90deg, #2f9a5b, var(--ok)); transition: width .3s; }
+.app-tellers { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.app-tellers div { border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-align: center; }
+.app-tellers b { display: block; font-family: var(--font-display); font-size: 22px; color: var(--bleu-deep); }
+.app-tellers span { font-size: 13px; color: var(--ink-soft); }
+.app-knoppen { margin-top: 16px; }
+.app-melding { min-height: 1.5em; font-size: 15px; color: var(--bleu); margin: 10px 0 0; }
+.app-klein { font-size: 14px; color: var(--ink-soft); }
+.app-ok { color: var(--ok); font-weight: 600; }
+#installeren-uitleg details { border-top: 1px solid var(--line); padding: 10px 0; }
+#installeren-uitleg ol { margin: 8px 0 0; padding-left: 20px; font-size: 15px; }
+
+/* ---------- SOS: Waar ben ik? ---------- */
+.sos-waar { display: flex; gap: 14px; align-items: center; margin-top: 16px; background: #fff; color: var(--ink); text-decoration: none; border-radius: 12px; padding: 14px 18px; font-size: 16px; }
+.sos-waar > span:first-child { font-size: 30px; }
+.sos-waar b { color: var(--rouge); }
+.cat-head-sos .sos-bel { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 18px; }
+.cat-head-sos .sos-num { border: 2px solid var(--rouge); }
+.btn-groot { font-size: 20px; padding: 18px 30px; }
+.wbi-melding { min-height: 1.5em; color: var(--rouge); font-weight: 600; }
+.wbi-resultaat { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 28px; }
+.wbi-blok { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.wbi-coord { margin: 10px 0 0; display: flex; justify-content: space-between; gap: 10px; }
+.wbi-coord span { color: var(--ink-soft); }
+.wbi-coord b { font-family: var(--font-display); font-size: 26px; color: var(--bleu-deep); }
+.wbi-fr { margin: 0; font-style: italic; color: var(--bleu); font-size: 15px; }
+.wbi-klein { font-size: 14px; color: var(--ink-soft); }
+.wbi-knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.wbi-adres { font-size: 19px; font-weight: 600; }
+.wbi-zin { background: var(--sable); border-color: #efe1cc; grid-column: 1 / -1; }
+.wbi-zin [data-zin] { font-size: 19px; }
+.wbi-h2 { font-size: 26px; margin: 10px 0 12px; }
+.wbi-zinnen { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 8px; }
+.wbi-zinnen li { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.wbi-tips ul { padding-left: 18px; }

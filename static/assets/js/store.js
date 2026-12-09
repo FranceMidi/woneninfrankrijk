@@ -9,7 +9,7 @@ export function getClient() {
   if (!clientPromise) {
     clientPromise = import("https://esm.sh/@supabase/supabase-js@2").then(({ createClient }) =>
       createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth: { persistSession: true, detectSessionInUrl: true } })
-    );
+    ).catch(() => { clientPromise = null; return null; }); // offline zonder bewaarde bibliotheek: lokaal verder
   }
   return clientPromise;
 }
@@ -17,8 +17,10 @@ export function getClient() {
 export async function getUser() {
   const sb = await getClient();
   if (!sb) return null;
-  const { data } = await sb.auth.getSession();
-  return data.session?.user ?? null;
+  try {
+    const { data } = await sb.auth.getSession();
+    return data.session?.user ?? null;
+  } catch { return null; }
 }
 
 const readLocal = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };

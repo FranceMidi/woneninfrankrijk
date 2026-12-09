@@ -94,6 +94,9 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#c8643b">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wonen in FR">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILD_ID}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wonen in Frankrijk">
@@ -117,7 +120,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
       <a href="/taal/leerpad/" class="nav-leerpad">Leerpad</a>
-      <a href="/sos/" class="nav-sos">SOS</a>
+      <a href="/sos/" class="nav-sos" title="Noodnummers en Waar ben ik?">SOS</a>
       <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
     <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg, rijbewijs…"></form>
@@ -152,11 +155,12 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
+  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
 </footer>
 <script src="/assets/js/config.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/account.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/nieuwsbrief.js?v=${BUILD_ID}"></script>
+<script src="/assets/js/app.js?v=${BUILD_ID}" defer></script>
 ${scripts.map((s) => `<script type="module" src="${s}?v=${BUILD_ID}"></script>`).join("\n")}
 </body>
 </html>`;
@@ -257,6 +261,7 @@ function sosCard() {
   return `<section class="sos-band"><div class="wrap">
   <p class="eyebrow" style="color:#fff">Bij nood: bel meteen</p>
   <div class="sos-grid">${n.nood.map((x) => `<a class="sos-num" href="tel:${x.nummer.replace(/\s/g, "")}"><b>${x.nummer}</b><span>${esc(x.wat)}</span></a>`).join("")}</div>
+  <a class="sos-waar" href="/sos/waar-ben-ik/"><span aria-hidden="true">📍</span><span><b>Waar ben ik?</b> Toon je gps-positie en adres, en laat ze in het Frans voorlezen. Werkt ook zonder internet.</span></a>
   <p class="sos-tip">Zeg eerst rustig: <em>« Je m'appelle …, j'habite à … »</em>, dan wat er gebeurd is. Vind je de woorden niet: bel 112, daar spreken ze vaak ook Engels.</p>
 </div></section>`;
 }
@@ -280,6 +285,7 @@ function homePage(articles) {
     <a href="/vervoer/rijbewijs/">Je rijbewijs in Frankrijk</a>
     <a href="/huis/huren-in-frankrijk/">Een woning huren</a>
     <a class="hero-sos" href="/sos/">🚨 Noodnummers</a>
+    <a href="/app/">📲 Installeer de gratis app (werkt offline)</a>
   </div>
 </div></section>
 
@@ -484,6 +490,10 @@ write("privacy/index.html", layout({
 <li><b>Hoe lang:</b> tot je je uitschrijft. Daarna wissen we je gegevens, behalve wat we wettelijk moeten bewaren als bewijs van je eerdere toestemming.</li>
 <li><b>Uitschrijven:</b> met één klik onderaan elke mail, of met een mailtje aan ons.</li>
 </ul>
+<h2>Je locatie (SOS "Waar ben ik?")</h2>
+<p>Op de pagina <a href="/sos/waar-ben-ik/">Waar ben ik?</a> vraagt je browser of hij je locatie mag gebruiken. Je positie blijft op je toestel en wij bewaren ze nergens. Alleen als je internet hebt, sturen we je coördinaten naar de officiële Franse adresdiensten (IGN Géoplateforme en geo.api.gouv.fr) om er een adres bij te zoeken. Je positie gaat alleen naar iemand anders als je zelf op Delen drukt.</p>
+<h2>De app en offline opslag</h2>
+<p>Installeer je de app of druk je op "Alles offline bewaren", dan bewaart je browser de pagina's, de taaltools en de uitspraak op je toestel. Dat zijn alleen bestanden van deze site, geen persoonlijke gegevens. Je wist ze via de instellingen van je browser (sitegegevens wissen) of door de app te verwijderen.</p>
 <h2>Je woordenlijst en account</h2>
 <p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres, je woordenlijst en je vooruitgang in het leerpad bij Supabase (servers in de EU), om alles op al je toestellen te tonen. Log je in met Google, dan krijgen we van Google alleen je naam en e-mailadres; Google ziet niet wat je op deze site doet. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
 <h2>Bezoekersstatistieken en cookies</h2>
@@ -494,6 +504,107 @@ write("privacy/index.html", layout({
 }));
 urls.push("/privacy/");
 
+
+// ---------- app & offline ----------
+const WOORDEN_TOTAAL = readJSON("woorden.json").length + readJSON("zinnen.json").reduce((n, g) => n + g.zinnen.length, 0);
+write("app/index.html", layout({
+  title: "De app: ook offline, zonder internet",
+  description: "Installeer Wonen in Frankrijk als gratis app op je gsm. Woordenboek, praktijkzinnen, SOS en alle artikels werken dan ook zonder internet: in de kelder, in de bouwmarkt of in de bergen.",
+  canonical: "/app/",
+  crumbs: [{ name: "App & offline" }],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">📲 Gratis app</p><h1>Werkt overal, ook zonder internet</h1><p class="lead">Ideaal in de kelder, in de bouwmarkt of in de Cevennen zonder 4G. Bewaar alles op je toestel en installeer de app op je beginscherm. Geen account nodig, geen app store nodig.</p></div></section>
+<section class="block"><div class="wrap app-grid">
+  <div class="app-kaart" id="app-status">
+    <div class="app-kop"><h2>Offline opslag</h2><span class="app-pill" data-status>Even kijken…</span></div>
+    <div class="app-rij"><span>Lokaal bewaard</span><b data-pct>0%</b></div>
+    <div class="app-balk"><div data-balk></div></div>
+    <div class="app-tellers">
+      <div><b data-paginas>–</b><span>Pagina's</span></div>
+      <div><b data-artikels>–</b><span>Artikels</span></div>
+      <div><b data-woorden>–</b><span>Woorden en zinnen</span></div>
+      <div><b data-audio>–</b><span>Opnames uitspraak</span></div>
+      <div><b data-opslag>–</b><span>Opslagruimte</span></div>
+    </div>
+    <div class="app-knoppen"><button class="btn btn-rouge" type="button" data-bewaar>Alles offline bewaren</button></div>
+    <p class="app-melding" data-melding aria-live="polite"></p>
+    <p class="app-klein">🔒 Alles blijft in je eigen browser. De taaltools, SOS en de startpagina worden meteen bewaard; met de knop komen alle artikels en de opgenomen uitspraak erbij (ongeveer __OFFLINE_MB__ MB, liefst via wifi).</p>
+  </div>
+  <div class="app-kaart" id="app-install">
+    <h2 id="installeren">Installeer de app</h2>
+    <p>Dan staat Wonen in Frankrijk als icoon op je beginscherm en opent het zonder adresbalk, net als een gewone app.</p>
+    <p><button class="btn btn-rouge" type="button" data-installeer hidden>📲 Installeer de app</button></p>
+    <div id="installeren-uitleg">
+      <details data-android open><summary><b>Android (Chrome, Samsung Internet)</b></summary><ol><li>Tik op de knop hierboven, of open het menu ⋮ rechtsboven.</li><li>Kies <b>App installeren</b> of <b>Toevoegen aan startscherm</b>.</li></ol></details>
+      <details data-ios><summary><b>iPhone en iPad (Safari)</b></summary><ol><li>Tik onderaan op de deelknop (vierkant met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li><li>Open de app één keer met internet, dan bewaart ze alles voor offline gebruik.</li></ol></details>
+      <details><summary><b>Computer (Chrome, Edge)</b></summary><ol><li>Klik rechts in de adresbalk op het icoon met het pijltje (Installeren).</li></ol></details>
+    </div>
+    <p class="app-klein">Binnenkort ook in Google Play.</p>
+  </div>
+</div></section>`,
+}));
+urls.push("/app/");
+
+{
+  const n = readJSON("noodnummers.json");
+  const ZINNEN = [
+    ["J'ai besoin d'aide.", "Ik heb hulp nodig."],
+    ["Il y a un blessé.", "Er is een gewonde."],
+    ["Quelqu'un a fait un malaise. Il ne respire plus.", "Iemand is onwel geworden. Hij ademt niet meer."],
+    ["Il y a un incendie.", "Er is brand."],
+    ["J'ai eu un accident de voiture.", "Ik heb een auto-ongeluk gehad."],
+    ["Je ne parle pas bien français. Parlez lentement, s'il vous plaît.", "Ik spreek niet goed Frans. Spreek traag, alstublieft."],
+    ["Je reste au téléphone.", "Ik blijf aan de lijn."],
+  ];
+  write("sos/waar-ben-ik/index.html", layout({
+    title: "Waar ben ik? Je locatie doorgeven aan de hulpdiensten",
+    description: "Toon je gps-positie en adres en laat ze in het Frans voorlezen, om door te geven aan de 112, 15, 17 of 18. Werkt ook zonder internet.",
+    canonical: "/sos/waar-ben-ik/",
+    crumbs: [{ name: "SOS", href: "/sos/" }, { name: "Waar ben ik?" }],
+    scripts: ["/assets/js/waarbenik.js"],
+    body: `<section class="cat-head cat-head-sos"><div class="wrap"><p class="eyebrow">🚨 SOS</p><h1>Waar ben ik?</h1><p class="lead">Bel eerst. Weet je niet precies waar je bent, dan toont deze pagina je positie en leest ze in het Frans voor. Gps werkt ook zonder internet.</p>
+<div class="sos-bel">${n.nood.filter((x) => ["112", "15", "17", "18"].includes(x.nummer)).map((x) => `<a class="sos-num" href="tel:${x.nummer}"><b>${x.nummer}</b><span>${esc(x.wat)}</span></a>`).join("")}</div></div></section>
+<section class="block"><div class="wrap" id="waarbenik">
+  <p><button class="btn btn-rouge btn-groot" type="button" data-bepaal>📍 Bepaal mijn locatie</button></p>
+  <p class="wbi-melding" data-melding aria-live="polite"></p>
+  <div class="wbi-resultaat" data-resultaat hidden>
+    <div class="wbi-blok">
+      <p class="box-title">Jouw gps-coördinaten</p>
+      <p class="wbi-coord"><span>Latitude</span> <b data-lat></b></p>
+      <p class="wbi-fr" lang="fr" data-lat-fr></p>
+      <p class="wbi-coord"><span>Longitude</span> <b data-lon></b></p>
+      <p class="wbi-fr" lang="fr" data-lon-fr></p>
+      <p class="wbi-klein" data-nauwkeurig></p>
+      <div class="wbi-knoppen">
+        <button class="btn btn-line btn-small" type="button" data-actie="spreek-coord">🔊 Lees voor</button>
+        <button class="btn btn-line btn-small" type="button" data-actie="kopieer">Kopieer</button>
+        <button class="btn btn-line btn-small" type="button" data-actie="deel">Deel</button>
+        <a class="btn btn-line btn-small" data-kaart href="#" target="_blank" rel="noopener">Kaart</a>
+      </div>
+    </div>
+    <div class="wbi-blok">
+      <p class="box-title">Adres</p>
+      <p class="wbi-adres" lang="fr" data-adres></p>
+    </div>
+    <div class="wbi-blok wbi-zin">
+      <p class="box-title">Zeg dit aan de telefoon</p>
+      <p lang="fr" data-zin></p>
+      <button class="btn btn-rouge btn-small" type="button" data-actie="spreek-zin">🔊 Lees de zin voor</button>
+    </div>
+  </div>
+  <h2 class="wbi-h2">Handige zinnen in nood</h2>
+  <ul class="wbi-zinnen">${ZINNEN.map(([fr, nl]) => `<li><button class="icon-btn" type="button" data-actie="spreek" data-tekst="${esc(fr)}" aria-label="Lees voor">🔊</button><span><b lang="fr">${esc(fr)}</b><br><span class="lp-nl">${esc(nl)}</span></span></li>`).join("")}</ul>
+  <div class="box box-kort wbi-tips"><p class="box-title">Goed om te weten</p><ul>
+    <li>Zeg altijd zelf waar je bent, ook als je telefoon je positie doorgeeft. Dan weten de hulpdiensten het zeker.</li>
+    <li>Doof of slechthorend? Gebruik de <b>114</b>: per sms, app of video, 24 uur op 24.</li>
+    <li>De hulpdiensten bellen je soms terug vanaf <b>0 800 112 112</b>. Neem dan op.</li>
+    <li>Coördinaten lezen Fransen met <i>virgule</i> en de cijfers erna per twee: 43,9812 wordt <i lang="fr">quarante-trois virgule quatre-vingt-dix-huit, douze</i>.</li>
+    <li>Je positie blijft op je toestel. Alleen om het adres op te zoeken (met internet) gaan je coördinaten naar de officiële Franse adresdienst.</li>
+  </ul><p class="wbi-klein">Noodnummers nagekeken op ${fmtDate(n.gecontroleerd)} bij <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F33954">service-public.gouv.fr</a>. Alle nummers staan op de pagina <a href="/sos/noodnummers/">Noodnummers</a>.</p></div>
+</div></section>`,
+  }));
+  urls.push("/sos/waar-ben-ik/");
+}
+
 // Zoekindex + zoekpagina
 write("zoek-index.json", JSON.stringify(articles.map((a) => ({ t: a.title, d: a.description, u: `/${a.cat.slug}/${a.slug}/`, c: a.cat.name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
 write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in Wonen in Frankrijk.", canonical: "/zoeken/", crumbs: [{ name: "Zoeken" }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>Zoeken</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` }));
@@ -503,6 +614,59 @@ write("404.html", layout({ title: "Pagina niet gevonden", description: "Deze pag
 const today = isoDate(new Date());
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmods[u] || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+
+
+// ---------- offline-app: manifest, lijst en service worker ----------
+// Wat de app bewaart: "kern" meteen (taaltools, SOS, startpagina), "paginas" en "audio" op vraag (/app/).
+const alleBestanden = (dir, base = "") => fs.readdirSync(path.join(DIST, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? alleBestanden(path.join(dir, e.name), `${base}/${e.name}`) : [`${base}/${e.name}`]));
+const paginaUrl = (f) => f.replace(/index\.html$/, "");
+const htmlPaginas = alleBestanden("").filter((f) => f.endsWith(".html") && !f.startsWith("/404")).map(paginaUrl);
+const isKern = (u) => u === "/" || /^\/(taal|sos|app|mijn-lijst|zoeken|budget)\//.test(u);
+const statisch = [
+  ...alleBestanden("assets").map((f) => "/assets" + f),
+  ...alleBestanden("data").map((f) => "/data" + f),
+  "/zoek-index.json", "/manifest.webmanifest", "/404.html",
+];
+const audio = alleBestanden("audio").map((f) => "/audio" + f);
+const grootte = (lst) => lst.reduce((n, u) => n + fs.statSync(path.join(DIST, u.endsWith("/") ? u + "index.html" : u)).size, 0) / 1048576;
+const artikelUrls = articles.map((a) => `/${a.cat.slug}/${a.slug}/`);
+const offline = {
+  versie: BUILD_ID,
+  kern: [...statisch, ...htmlPaginas.filter(isKern)],
+  paginas: htmlPaginas.filter((u) => !isKern(u)),
+  audio,
+  artikels: artikelUrls,
+  woorden: WOORDEN_TOTAAL,
+};
+write("offline-lijst.json", JSON.stringify(offline));
+write("sw.js", `const VERSIE = ${JSON.stringify(BUILD_ID)};\n` + fs.readFileSync(path.join(ROOT, "scripts/sw-template.js"), "utf8"));
+write("manifest.webmanifest", JSON.stringify({
+  name: "Wonen in Frankrijk",
+  short_name: "Wonen in FR",
+  description: "Praktische gids en Frans voor het dagelijkse leven in Frankrijk, ook offline.",
+  id: "/",
+  start_url: "/?bron=app",
+  scope: "/",
+  display: "standalone",
+  background_color: "#fbf6ee",
+  theme_color: "#c8643b",
+  lang: "nl",
+  dir: "ltr",
+  categories: ["education", "travel", "reference"],
+  icons: [
+    { src: "/assets/img/icon-192.png", sizes: "192x192", type: "image/png" },
+    { src: "/assets/img/icon-512.png", sizes: "512x512", type: "image/png" },
+    { src: "/assets/img/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+  ],
+  shortcuts: [
+    { name: "SOS: Waar ben ik?", short_name: "SOS", url: "/sos/waar-ben-ik/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Woordenboek", url: "/taal/woordenboek/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Praktijkzinnen", url: "/taal/zinnen/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Mijn woorden", url: "/mijn-lijst/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+  ],
+}, null, 1));
+{ const f = path.join(DIST, "app/index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("__OFFLINE_MB__", Math.ceil(grootte(offline.kern) + grootte(offline.paginas) + grootte(audio)))); }
+console.log(`Offline: kern ${offline.kern.length} bestanden (${grootte(offline.kern).toFixed(1)} MB), pagina's ${offline.paginas.length} (${grootte(offline.paginas).toFixed(1)} MB), audio ${audio.length} (${grootte(audio).toFixed(1)} MB)`);
 
 console.log(`Klaar: ${articles.length} artikels, ${urls.length} pagina's in dist/`);
 
