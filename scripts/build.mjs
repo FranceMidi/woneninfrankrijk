@@ -589,6 +589,14 @@ if (STEUN.url) {
 </div></section>`,
   }));
   urls.push("/steun/");
+  // bedankpagina: Stripe stuurt hierheen na betaling (niet in de sitemap, noindex)
+  write("steun/bedankt/index.html", layout({
+    title: "Merci beaucoup !",
+    description: "Bedankt voor je bijdrage aan Wonen in Frankrijk.",
+    canonical: "/steun/bedankt/",
+    crumbs: [{ name: "Steun deze gids", href: "/steun/" }, { name: "Bedankt" }],
+    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Merci</p><h1>Merci beaucoup !</h1><p class="lead">Je bijdrage is goed aangekomen. Daarmee houden we Wonen in Frankrijk gratis voor iedereen. Je krijgt van Stripe een ontvangstbewijs per e-mail.</p><p><a class="btn btn-rouge" href="/">Terug naar de gids</a> <a class="btn btn-line" href="/taal/themakaarten/">Naar de themakaarten</a></p></div></section>`,
+  }).replace("<head>", '<head><meta name="robots" content="noindex">'));
 }
 
 // ---------- app & offline ----------
