@@ -538,7 +538,6 @@ write("app/index.html", layout({
       <details data-ios><summary><b>iPhone en iPad (Safari)</b></summary><ol><li>Tik onderaan op de deelknop (vierkant met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li><li>Open de app één keer met internet, dan bewaart ze alles voor offline gebruik.</li></ol></details>
       <details><summary><b>Computer (Chrome, Edge)</b></summary><ol><li>Klik rechts in de adresbalk op het icoon met het pijltje (Installeren).</li></ol></details>
     </div>
-    <p class="app-klein">Binnenkort ook in Google Play.</p>
   </div>
 </div></section>`,
 }));

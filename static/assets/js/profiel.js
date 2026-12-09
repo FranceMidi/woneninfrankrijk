@@ -6,7 +6,7 @@ const el = document.getElementById("profiel");
 
 async function toon() {
   const p = berekenPunten();
-  const bel = await laadBeloningen();
+  const bel = (await laadBeloningen()).filter((b) => b.url); // alleen tonen wat echt te downloaden is
   const volgende = bel.find((b) => b.punten > p.totaal);
   el.innerHTML = `
   <div class="prof-grid">
@@ -21,8 +21,8 @@ async function toon() {
       <p class="box-title">Vrij te spelen</p>
       ${bel.length ? `<ul class="prof-bel">${bel.map((b) => {
         const open = p.totaal >= b.punten;
-        return `<li class="${open ? "open" : ""}"><span class="prof-bel-icoon" aria-hidden="true">${open ? "🎁" : "🔒"}</span><span><b>${esc(b.titel)}</b><br><small>${esc(b.tekst || "")}</small></span>${open ? (b.url ? `<a class="btn btn-rouge btn-small" href="${esc(b.url)}" download>Download</a>` : `<span class="prof-nodig">Vrijgespeeld! Binnenkort te downloaden</span>`) : `<span class="prof-nodig">${b.punten} pt</span>`}</li>`;
-      }).join("")}</ul>` : `<p class="prof-klein">Met je punten speel je binnenkort gratis gidsen en themakaarten vrij om te downloaden en af te drukken.</p>`}
+        return `<li class="${open ? "open" : ""}"><span class="prof-bel-icoon" aria-hidden="true">${open ? "🎁" : "🔒"}</span><span><b>${esc(b.titel)}</b><br><small>${esc(b.tekst || "")}</small></span>${open ? `<a class="btn btn-rouge btn-small" href="${esc(b.url)}" download>Download</a>` : `<span class="prof-nodig">${b.punten} pt</span>`}</li>`;
+      }).join("")}</ul>` : `<p class="prof-klein">Verzamel punten met het leerpad, de quiz en je woordenlijst. Met je punten speel je printbare themakaarten vrij.</p>`}
     </div>
     <div class="prof-kaart" id="prof-nb" hidden></div>
   </div>`;
