@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bouwmarkt",
+    "titel": "In de bouwmarkt",
+    "fr": "Au magasin de bricolage",
+    "icoon": "🔨",
+    "intro": "Twaalf werktuigen die je in elke Franse bouwmarkt (Leroy Merlin, Brico Dépôt, Castorama) nodig hebt. Met het lidwoord in kleur: blauw is le, rood is la.",
+    "woorden": [
+      { "fr": "marteau", "g": "m", "nl": "hamer", "beeld": "marteau", "ex": "Tu peux me passer le marteau ?", "exnl": "Kun je me de hamer geven?" },
+      { "fr": "tournevis", "g": "m", "nl": "schroevendraaier", "beeld": "tournevis", "ex": "J'ai besoin d'un tournevis plat.", "exnl": "Ik heb een platte schroevendraaier nodig." },
+      { "fr": "perceuse", "g": "f", "nl": "boormachine", "beeld": "perceuse", "ex": "La perceuse est sans fil.", "exnl": "De boormachine is snoerloos." },
+      { "fr": "scie", "g": "f", "nl": "zaag", "beeld": "scie", "ex": "Cette scie coupe le bois facilement.", "exnl": "Deze zaag zaagt het hout makkelijk." },
+      { "fr": "pince", "g": "f", "nl": "tang", "beeld": "pince", "ex": "Prends la pince pour couper le fil.", "exnl": "Neem de tang om de draad door te knippen." },
+      { "fr": "clé à molette", "g": "f", "nl": "Engelse sleutel", "beeld": "cle-a-molette", "ex": "Il faut une clé à molette pour ce robinet.", "exnl": "Voor deze kraan heb je een Engelse sleutel nodig." },
+      { "fr": "escabeau", "g": "m", "nl": "trapladder", "beeld": "escabeau", "ex": "Je monte sur l'escabeau pour changer l'ampoule.", "exnl": "Ik klim op de trapladder om de lamp te vervangen." },
+      { "fr": "pinceau", "g": "m", "nl": "penseel, kwast", "beeld": "pinceau", "ex": "Lavez le pinceau après la peinture.", "exnl": "Was de kwast na het schilderen." },
+      { "fr": "rouleau", "g": "m", "nl": "verfrol", "beeld": "rouleau", "ex": "Avec un rouleau, on peint plus vite.", "exnl": "Met een verfrol schilder je sneller." },
+      { "fr": "mètre", "g": "m", "nl": "rolmeter", "beeld": "metre", "ex": "Le mètre est dans le tiroir.", "exnl": "De rolmeter ligt in de lade." },
+      { "fr": "vis", "g": "f", "nl": "schroef", "beeld": "vis", "ex": "Où sont les vis pour le bois ?", "exnl": "Waar liggen de schroeven voor hout?" },
+      { "fr": "clou", "g": "m", "nl": "nagel", "beeld": "clou", "ex": "Je plante un clou dans le mur.", "exnl": "Ik sla een nagel in de muur." }
+    ],
+    "zinnen": [
+      { "fr": "Où se trouve le rayon outillage ?", "nl": "Waar is de afdeling gereedschap?" },
+      { "fr": "Vous avez ça en plus petit ?", "nl": "Hebt u dit kleiner?" },
+      { "fr": "Je voudrais louer une perceuse.", "nl": "Ik wil graag een boormachine huren." }
+    ]
+  }
+]
