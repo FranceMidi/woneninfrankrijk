@@ -1,0 +1,10 @@
+{
+  "_uitleg": "Winkels voor het blok 'Dit vind je bij' onderaan elke themakaart. zoek = zoekpagina, {q} wordt de zoekterm. partner leeg = gewone link. Partner invullen zodra een programma is goedgekeurd: met {url} erin wordt de hele link daarin gezet (bv. Affilae/Awin-trackinglink), anders wordt het achteraan de link geplakt (bv. tag=xxx-21 voor Amazon). Zodra één winkel een partner heeft, verschijnt de commissievermelding.",
+  "melding": "Sommige links zijn partnerlinks: koop je iets, dan krijgen wij een kleine commissie. Jij betaalt niets extra.",
+  "winkels": {
+    "leroymerlin": { "naam": "Leroy Merlin", "zoek": "https://www.leroymerlin.fr/resultats/?q={q}", "partner": "" },
+    "manomano": { "naam": "ManoMano", "zoek": "https://www.manomano.fr/recherche/{q}", "partner": "" },
+    "amazon": { "naam": "Amazon.fr", "zoek": "https://www.amazon.fr/s?k={q}", "partner": "" },
+    "conforama": { "naam": "Conforama", "zoek": "https://www.conforama.fr/recherche-conforama/{q}", "partner": "" }
+  }
+}

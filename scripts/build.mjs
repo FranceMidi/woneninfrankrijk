@@ -30,6 +30,7 @@ const TOOLS = [
   { href: "/taal/woordenboek/", name: "Woordenboek", icon: "📖", text: "Ruim 800 woorden Frans–Nederlands, met le of la en je eigen woordenlijst." },
   { href: "/taal/zinnen/", name: "Praktijkzinnen", icon: "💬", text: "Kant-en-klare zinnen voor de dokter, de mairie, de garage…" },
   { href: "/taal/werkwoorden/", name: "Werkwoorden", icon: "🔤", text: "De belangrijkste werkwoorden vervoegd in vier tijden." },
+  { href: "/taal/themakaarten/", name: "Themakaarten", icon: "🗂️", text: "Woorden per situatie met tekening, uitspraak en voorbeeldzin. Om af te drukken voor op de koelkast." },
   { href: "/taal/le-la/", name: "Le of la?", icon: "🎯", text: "Oefen het geslacht van Franse woorden met een snelle quiz." },
   { href: "/taal/getallen-en-tijd/", name: "Getallen, klok en telefoon", icon: "🕒", text: "Soixante-dix, quatre-vingts, het uur en telefoonnummers: oefen met je oren." },
 ];
@@ -285,8 +286,8 @@ function homePage(articles) {
     <a href="/vervoer/rijbewijs/">Je rijbewijs in Frankrijk</a>
     <a href="/huis/huren-in-frankrijk/">Een woning huren</a>
     <a class="hero-sos" href="/sos/">🚨 Noodnummers</a>
-    <a href="/app/">📲 Installeer de gratis app (werkt offline)</a>
-    <a href="/community/">💡 Community: stel voor en stem mee</a>
+    <a href="/app/">📲 Gratis app, werkt ook offline</a>
+    <a href="/community/">💡 Community: stel voor, stem mee</a>
   </div>
 </div></section>
 
@@ -380,6 +381,58 @@ function leerpadBand() {
   const lessen = LEERPAD.reduce((n, v) => n + v.lessen.length, 0);
   return `<a class="lp-band" href="/taal/leerpad/"><span class="lp-band-icon" aria-hidden="true">🎓</span><span class="lp-band-tekst"><span class="eyebrow">Nieuw · gratis</span><b>Leerpad Frans</b><span>${lessen} korte lessen met woorden, zinnen en een quiz. Begin bij les 1 en volg je vooruitgang.</span></span><span class="btn btn-rouge">Start het leerpad</span></a>`;
 }
+
+// ---------- themakaarten ----------
+const THEMAKAARTEN = readJSON("themakaarten.json");
+const WINKELS = readJSON("winkels.json");
+// Winkellink: zoekpagina, eventueel verpakt in partnertracking (zie data/winkels.json).
+const winkelLink = (id, q) => {
+  const w = WINKELS.winkels[id];
+  const url = w.zoek.replace("{q}", encodeURIComponent(q));
+  if (!w.partner) return url;
+  return w.partner.includes("{url}") ? w.partner.replace("{url}", encodeURIComponent(url)) : url + (url.includes("?") ? "&" : "?") + w.partner;
+};
+const winkelBlok = (t) => {
+  const ids = (t.winkels || []).filter((id) => WINKELS.winkels[id]);
+  if (!ids.length) return "";
+  const partner = ids.some((id) => WINKELS.winkels[id].partner);
+  return `<div class="tk-winkels"><p class="eyebrow">Zelf kopen</p><h2>Dit vind je bij</h2><div class="tk-acties">${ids.map((id) => `<a class="btn btn-line btn-small" href="${esc(winkelLink(id, t.zoek || t.fr))}" target="_blank" rel="${partner && WINKELS.winkels[id].partner ? "sponsored noopener" : "noopener"}">${esc(WINKELS.winkels[id].naam)} ↗</a>`).join("")}</div>${partner ? `<p class="tk-melding">${esc(WINKELS.melding)}</p>` : ""}</div>`;
+};
+const lidwoord = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : w.g === "m" ? "le " : "la ");
+{
+  const body = `
+<section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/">💬 Frans leren</a></p><h1>Themakaarten</h1><p class="lead">Per situatie de woorden die je nodig hebt, met een tekening, le of la in kleur, een voorbeeldzin en de uitspraak. Bewaar ze op je gsm of druk ze af voor op de koelkast.</p></div></section>
+<section class="block"><div class="wrap"><div class="tk-overzicht">${THEMAKAARTEN.map((t) => `<a class="tk-tegel" href="/taal/themakaarten/${t.id}/"><img src="/themakaarten/${t.id}/${t.woorden[0].beeld}.webp" alt="" width="96" height="96" loading="lazy"><span><b>${esc(t.titel)}</b><small lang="fr">${esc(t.fr)}</small><small>${t.woorden.length} woorden</small></span></a>`).join("")}</div></div></section>`;
+  write("taal/themakaarten/index.html", layout({ title: "Themakaarten Frans", description: "Franse woordkaarten per situatie, met tekening, le of la, voorbeeldzin en uitspraak. Om op je gsm te bewaren of af te drukken.", canonical: "/taal/themakaarten/", body, crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Themakaarten" }] }));
+  urls.push("/taal/themakaarten/");
+}
+THEMAKAARTEN.forEach((t, idx) => {
+  const vorige = THEMAKAARTEN[idx - 1], volgende = THEMAKAARTEN[idx + 1];
+  const deel = encodeURIComponent(`Handig als je in Frankrijk woont: de Franse themakaart "${t.titel}" met tekeningen en uitspraak ${SITE}/taal/themakaarten/${t.id}/`);
+  const body = `
+<section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/themakaarten/">🗂️ Themakaarten</a></p><h1>${t.icoon} ${esc(t.titel)}</h1><p class="lead">${esc(t.intro)}</p>
+<div class="tk-nav">${vorige ? `<a class="btn btn-line btn-small" href="/taal/themakaarten/${vorige.id}/">← ${esc(vorige.titel)}</a>` : ""}<a class="btn btn-line btn-small" href="/taal/themakaarten/">Alle kaarten</a>${volgende ? `<a class="btn btn-line btn-small" href="/taal/themakaarten/${volgende.id}/">${esc(volgende.titel)} →</a>` : ""}<button class="btn btn-rouge btn-small" type="button" data-overhoor>🎯 Snel overhoren</button></div></div></section>
+<section class="block"><div class="wrap" id="themakaart" data-id="${t.id}">
+  <div class="tk-quiz" data-quiz hidden></div>
+  <p class="tk-printtitel"><b>${esc(t.titel)}</b> · <i lang="fr">${esc(t.fr)}</i> · le = blauw, la = rood · woneninfrankrijk.fr</p>
+  <div class="tk-kaarten">${t.woorden.map((w) => `
+    <article class="tk-kaart">
+      <div class="tk-knoppen"><button class="icon-btn" type="button" data-bewaar="${esc(JSON.stringify({ fr: w.fr, nl: w.nl, g: w.g }))}" aria-pressed="false" aria-label="Bewaar ${esc(w.fr)} in Mijn woorden">☆</button><button class="icon-btn" type="button" data-say="${esc(lidwoord(w) + w.fr)}" aria-label="Luister">🔊</button></div>
+      <img src="/themakaarten/${t.id}/${w.beeld}.webp" alt="${esc(w.nl)}" width="240" height="240" loading="lazy">
+      <h2 lang="fr"><span class="tk-lw tk-${w.g}">${esc(lidwoord(w).trim())}</span>${lidwoord(w).endsWith("'") ? "" : " "}${esc(w.fr)}</h2>
+      <p class="tk-nl">${esc(w.nl)}</p>
+      <p class="tk-ex"><button class="tk-luister" type="button" data-say="${esc(w.ex)}" aria-label="Luister naar de zin">🔊</button> <b lang="fr">${esc(w.ex)}</b><br><span>${esc(w.exnl)}</span></p>
+    </article>`).join("")}</div>
+  ${t.zinnen?.length ? `<h2 class="wbi-h2">Handige zinnen</h2><ul class="wbi-zinnen">${t.zinnen.map((z) => `<li><button class="icon-btn" type="button" data-say="${esc(z.fr)}" aria-label="Lees voor">🔊</button><span><b lang="fr">${esc(z.fr)}</b><br><span class="lp-nl">${esc(z.nl)}</span></span></li>`).join("")}</ul>` : ""}
+  <div class="tk-bewaarblok">
+    <div><p class="eyebrow">Voor op je gsm of de koelkast</p><h2>Bewaar deze themakaart</h2><p>Als afbeelding op je telefoon, of afgedrukt op één A4 aan de koelkast of in de garage.</p>
+    <div class="tk-acties"><button class="btn btn-rouge btn-small" type="button" data-png>⬇️ Opslaan als afbeelding</button><a class="btn btn-line btn-small" href="https://wa.me/?text=${deel}" target="_blank" rel="noopener">Deel via WhatsApp</a><button class="btn btn-line btn-small" type="button" data-print>🖨️ Print op A4</button></div></div>
+  </div>
+  ${winkelBlok(t)}
+</div></section>`;
+  write(`taal/themakaarten/${t.id}/index.html`, layout({ title: `${t.titel}: Franse themakaart`, description: `${t.titel} in het Frans: ${t.woorden.slice(0, 6).map((w) => lidwoord(w) + w.fr).join(", ")}… met tekening, uitspraak en voorbeeldzin.`, canonical: `/taal/themakaarten/${t.id}/`, body, scripts: ["/assets/js/themakaart.js"], crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Themakaarten", href: "/taal/themakaarten/" }, { name: t.titel }] }));
+  urls.push(`/taal/themakaarten/${t.id}/`);
+});
 
 // ---------- leerpad ----------
 const WERKWOORDEN = JSON.parse(fs.readFileSync(path.join(ROOT, "data/werkwoorden.json"), "utf8"));
@@ -661,6 +714,7 @@ const isKern = (u) => u === "/" || /^\/(taal|sos|app|mijn-lijst|zoeken|budget)\/
 const statisch = [
   ...alleBestanden("assets").map((f) => "/assets" + f),
   ...alleBestanden("data").map((f) => "/data" + f),
+  ...alleBestanden("themakaarten").map((f) => "/themakaarten" + f),
   "/zoek-index.json", "/manifest.webmanifest", "/404.html",
 ];
 const audio = alleBestanden("audio").map((f) => "/audio" + f);
