@@ -167,6 +167,7 @@ ${body}
 <script type="module" src="/assets/js/nieuwsbrief.js?v=${BUILD_ID}"></script>
 <script src="/assets/js/app.js?v=${BUILD_ID}" defer></script>
 ${scripts.map((s) => `<script type="module" src="${s}?v=${BUILD_ID}"></script>`).join("\n")}
+<script>try{if(!localStorage.getItem("wif_nocount"))navigator.sendBeacon("/api/v",JSON.stringify({h:location.hostname,p:location.pathname}))}catch(e){}</script>
 </body>
 </html>`;
 }
@@ -563,7 +564,7 @@ write("privacy/index.html", layout({
 <h2>Je woordenlijst en account</h2>
 <p>Woorden die je bewaart zonder account, blijven alleen in je eigen browser. Maak je een account, dan bewaren we je e-mailadres, je woordenlijst en je vooruitgang in het leerpad bij Supabase (servers in de EU), om alles op al je toestellen te tonen. Log je in met Google, dan krijgen we van Google alleen je naam en e-mailadres; Google ziet niet wat je op deze site doet. Een account maakt je <b>niet</b> automatisch ingeschreven op de nieuwsbrief: daarvoor vink je apart een vakje aan.</p>
 <h2>Bezoekersstatistieken en cookies</h2>
-<p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden. Om te zien welke pagina's gelezen worden, gebruiken we Cloudflare Web Analytics: dat telt bezoeken zonder cookies, zonder iets op je toestel te bewaren en zonder je IP-adres te gebruiken om je te volgen. We zien alleen totalen (zoals aantal bezoeken per pagina, land en type toestel), nooit wie je bent.</p>
+<p>Deze site plaatst geen advertentiecookies en volgt je niet van site naar site. Onze hosting (Cloudflare) houdt technische logs bij om de site veilig en snel te houden. Om te zien welke pagina's gelezen worden, gebruiken we Cloudflare Web Analytics: dat telt bezoeken zonder cookies, zonder iets op je toestel te bewaren en zonder je IP-adres te gebruiken om je te volgen. We zien alleen totalen (zoals aantal bezoeken per pagina, land, gemeente bij benadering en type toestel), nooit wie je bent.</p>
 <h2>Je rechten</h2>
 <p>Je kan je gegevens altijd inkijken, laten verbeteren of wissen, en je toestemming intrekken. Mail ons op <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>. Ben je niet tevreden over ons antwoord, dan kan je klacht indienen bij de CNIL (cnil.fr).</p>
 </div></article>`,

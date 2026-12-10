@@ -14,5 +14,7 @@
     "html_handling": "auto-trailing-slash",
     "run_worker_first": true
   },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Eigen bezoekersteller (gemeenten) voor /stats/: Analytics Engine, gedeelde dataset van alle sites.
+  "analytics_engine_datasets": [{ "binding": "FC_VISITS", "dataset": "sites_visits" }]
 }

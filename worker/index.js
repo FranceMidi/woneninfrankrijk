@@ -9,6 +9,7 @@
 // een nette foutmelding.
 
 import { stats } from "./stats.js";
+import { countVisit } from "./visits.js";
 
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
@@ -64,6 +65,7 @@ export default {
     }
 
     if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
+    if (url.pathname === "/api/v") return countVisit(request, env, [HOOFDDOMEIN]);
     if (url.pathname === "/stats" || url.pathname.startsWith("/stats/")) return stats(request, env);
 
     const res = await env.ASSETS.fetch(request);

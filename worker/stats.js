@@ -61,6 +61,8 @@ async function cloudflare(env, days) {
   const query = `{ viewer { accounts(filter: { accountTag: ${JSON.stringify(String(env.CF_ACCOUNT_ID))} }) {
     total: rumPageloadEventsAdaptiveGroups(filter: ${f}, limit: 1) { count sum { visits } }
     ${g("perDay", "date", 200, "date_ASC")}
+
+    ${g("perHour", "datetimeHour", 5000, "datetimeHour_ASC")}
     ${Object.entries(DIMS).map(([a, d]) => g(a, d, a === "pages" ? 200 : 15, "count_DESC")).join("\n")}
   } } }`;
 
@@ -77,9 +79,30 @@ async function cloudflare(env, days) {
   const acc = (body.data && body.data.viewer && body.data.viewer.accounts && body.data.viewer.accounts[0]) || {};
   const rows = (list, dim) =>
     (list || []).map((r) => ({ key: dim ? r.dimensions[dim] : null, views: r.count, visits: (r.sum && r.sum.visits) || 0 }));
-  const out = { configured: true, from: iso(from), to: iso(to), total: rows(acc.total)[0] || { views: 0, visits: 0 }, perDay: rows(acc.perDay, "date") };
+  const out = { configured: true, from: iso(from), to: iso(to), total: rows(acc.total)[0] || { views: 0, visits: 0 }, perDay: rows(acc.perDay, "date"), perHour: rows(acc.perHour, 'datetimeHour') };
   for (const [a, d] of Object.entries(DIMS)) out[a] = rows(acc[a], d);
+  out.places = await places(env, days, HOST);
   return out;
+}
+
+// Steden en gemeenten uit de eigen teller (Analytics Engine, dataset sites_visits).
+async function places(env, days, host) {
+  if (!env.FC_VISITS) return { configured: false };
+  const h = String(host).replace(/^www\./, '').replace(/'/g, '');
+  const sql = `SELECT blob1 AS city, blob2 AS region, blob3 AS country, SUM(_sample_interval) AS views
+    FROM sites_visits WHERE index1 = '${h}' AND timestamp > NOW() - INTERVAL '${Number(days)}' DAY
+    GROUP BY city, region, country ORDER BY views DESC LIMIT 60 FORMAT JSON`;
+  try {
+    const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/analytics_engine/sql`, {
+      method: 'POST', headers: { authorization: `Bearer ${env.CF_API_TOKEN}` }, body: sql,
+    });
+    const txt = await res.text();
+    if (!res.ok) return { configured: true, error: txt.slice(0, 300) };
+    const data = (JSON.parse(txt).data || []).map((r) => ({ city: r.city, region: r.region, country: r.country, views: Number(r.views) || 0 }));
+    return { configured: true, rows: data };
+  } catch (e) {
+    return { configured: true, error: String(e).slice(0, 300) };
+  }
 }
 
 // Aantal inschrijvers in de MailerLite-groep "Wonen in Frankrijk" (alleen lezen).
@@ -169,6 +192,7 @@ function statsPage() {
 
 <script>
 (function () {
+  try { localStorage.setItem('wif_nocount', '1'); } catch (e) {}
   var nf = new Intl.NumberFormat('nl-BE');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var RUBRIEK = { '': 'Startpagina', huis: 'Huis', administratie: 'Administratie', gezondheid: 'Gezondheid', 'dagelijks-leven': 'Dagelijks leven', vervoer: 'Vervoer', werk: 'Werk', onderwijs: 'Onderwijs', gemeente: 'Gemeente', 'dieren-natuur': 'Dieren & natuur', 'streek-cultuur': 'Streek & cultuur', sos: 'SOS', taal: 'Frans leren (taaltools)', budget: 'Budget', zoeken: 'Zoeken', 'mijn-lijst': 'Mijn lijst', nieuwsbrief: 'Nieuwsbrief', over: 'Over', privacy: 'Privacy' };
@@ -213,6 +237,44 @@ function statsPage() {
       '<p class="st-note">Donkerblauw = bezoeken, terracotta = paginaweergaven. Beweeg over een dag voor de cijfers.</p>';
   }
 
+  function bars(vals, labels, aria, note) {
+    var W = 800, H = 150, pad = 18, max = Math.max.apply(null, vals) || 1, bw = W / vals.length;
+    var b = vals.map(function (v, i) {
+      var h = v / max * (H - pad - 14);
+      return '<g><title>' + labels[i] + ': ' + v + ' weergaven</title><rect x="' + (i * bw + 2) + '" y="' + (H - pad - h) + '" width="' + (bw - 4) + '" height="' + h + '" fill="#d9622b" rx="2"/>' +
+        '<text x="' + (i * bw + bw / 2) + '" y="' + (H - 4) + '" font-size="11" fill="#888" text-anchor="middle">' + labels[i] + '</text></g>';
+    }).join('');
+    return '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + aria + '">' + b + '</svg><p class="st-note">' + note + '</p>';
+  }
+  function timeCharts(rows) {
+    var hrs = new Array(24).fill(0), wd = new Array(7).fill(0);
+    var fH = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', hour12: false });
+    var fW = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', weekday: 'short' });
+    var wmap = { Mon: 0, Tue: 1, Wed: 2, Thu: 3, Fri: 4, Sat: 5, Sun: 6 };
+    (rows || []).forEach(function (r) {
+      var d = new Date(r.key); if (isNaN(d)) return;
+      hrs[parseInt(fH.format(d), 10) % 24] += r.views; wd[wmap[fW.format(d)]] += r.views;
+    });
+    if (!hrs.some(Boolean)) return '';
+    var hl = hrs.map(function (_, i) { return i + 'u'; });
+    var best = hrs.indexOf(Math.max.apply(null, hrs)), bestD = wd.indexOf(Math.max.apply(null, wd));
+    var dn = ['maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag'];
+    return '<div class="st-grid">' +
+      '<div class="st-card st-chart"><h2>Per uur van de dag</h2>' + bars(hrs, hl, 'Paginaweergaven per uur', 'Franse tijd. Drukst rond ' + best + 'u.') + '</div>' +
+      '<div class="st-card st-chart"><h2>Per dag van de week</h2>' + bars(wd, ['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo'], 'Paginaweergaven per weekdag', 'Drukste dag: ' + dn[bestD] + '.') + '</div>' +
+    '</div>';
+  }
+  function placesCard(p) {
+    if (!p || !p.configured) return '<div class="st-card"><h2>Steden en gemeenten</h2><p class="st-note">Nog niet gekoppeld: voeg in Cloudflare de Analytics Engine-binding FC_VISITS toe (dataset sites_visits). Daarna worden bezoeken per gemeente geteld.</p></div>';
+    if (p.error) return '<div class="st-card"><h2>Steden en gemeenten</h2><p class="st-note">Nog geen gegevens of fout: ' + esc(p.error) + '</p></div>';
+    var rows = (p.rows || []).map(function (r) {
+      var k = (r.city || 'Onbekend') + (r.region ? ' (' + r.region + ')' : '') + (r.country && r.country !== 'FR' ? ' · ' + r.country : '');
+      return { key: k, views: r.views };
+    });
+    return '<div class="st-card"><h2>Steden en gemeenten</h2>' + list(rows, null, 30) +
+      '<p class="st-note">Bij benadering, op basis van het netwerk van de bezoeker (bij mobiel internet soms de stad van de provider). Bezoeken vanuit een browser waarin je deze statistieken al eens opende, tellen niet mee.</p></div>';
+  }
+
   var devices = { desktop: 'Computer', mobile: 'Smartphone', tablet: 'Tablet' };
   var refLabel = function (h) { return h ? h.replace(/^www\\./, '') : 'Rechtstreeks / onbekend'; };
 
@@ -236,12 +298,14 @@ function statsPage() {
         '<div class="st-kpi"><b>' + pv + '</b><span>pagina’s per bezoek</span></div>' +
       '</div>' +
       '<div class="st-card st-chart"><h2>Per dag</h2>' + chart(cf.perDay, cf.from, cf.to) + '</div>' +
+      timeCharts(cf.perHour) +
       '<div class="st-grid">' +
         '<div class="st-card"><h2>Meest bekeken pagina’s</h2>' + list(cf.pages, null, 25, true) + '</div>' +
         '<div class="st-card"><h2>Per rubriek</h2>' + list(perRubriek(cf.pages), null, 20) + '</div>' +
       '</div>' +
       '<div class="st-grid">' +
         '<div class="st-card"><h2>Waar komen ze vandaan</h2>' + list(cf.referrers, refLabel) + '</div>' +
+        placesCard(cf.places) +
         '<div class="st-card"><h2>Landen</h2>' + list(cf.countries) + '</div>' +
         '<div class="st-card"><h2>Toestellen</h2>' + list(cf.devices, function (k) { return devices[k] || k; }) +
           '<h2 style="margin-top:18px">Browsers</h2>' + list(cf.browsers, null, 6) +
