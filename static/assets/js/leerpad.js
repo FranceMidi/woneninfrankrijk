@@ -128,7 +128,7 @@ async function startQuiz(el) {
     const idx = LESSEN.findIndex((l) => l.id === les.id), volg = LESSEN[idx + 1];
     el.innerHTML = `<div class="quiz lp-q"><p class="eyebrow">${pct >= GESLAAGD * 100 ? "Les geslaagd!" : "Bijna"}</p><p class="quiz-word">${score} / ${vragen.length}</p>
       <p class="quiz-nl">${pct >= GESLAAGD * 100 ? "Très bien ! Deze les staat op groen." : "Nog even oefenen: bekijk de woorden hierboven en probeer opnieuw."}${v.best > pct ? ` Je beste score blijft ${v.best}%.` : ""}</p>
-      <div class="quiz-btns"><button class="btn btn-line" type="button" data-start>Opnieuw</button>${volg && pct >= GESLAAGD * 100 ? `<a class="btn btn-rouge" href="/taal/leerpad/${volg.id}/">Volgende les →</a>` : ""}</div></div>`;
+      <div class="quiz-btns"><button class="btn btn-line" type="button" data-start>Opnieuw</button>${volg && pct >= GESLAAGD * 100 ? `<a class="btn btn-rouge" href="/nl/taal/leerpad/${volg.id}/">Volgende les →</a>` : ""}</div></div>`;
   }
   el.addEventListener("click", (e) => {
     if (e.target.closest("[data-start]")) { vragen = maakVragen(les, ww); i = 0; score = 0; return toon(); }

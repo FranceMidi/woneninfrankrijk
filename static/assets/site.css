@@ -54,7 +54,7 @@ p { margin: 0; }
 header.nav { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
 header.nav .wrap { display: flex; align-items: center; gap: 18px; min-height: 70px; flex-wrap: wrap; padding-block: 10px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
-.logo img { display: block; height: 56px; width: auto; }
+.logo img { display: block; height: 44px; width: auto; }
 .logo:hover img { opacity: .85; }
 .foot-fm { display: inline-block; margin-bottom: 10px; }
 .foot-logo { height: 40px; width: auto; display: block; }
@@ -65,7 +65,7 @@ nav.links .nav-sos { background: var(--rouge); color: #fff; font-weight: 700; pa
 nav.links .nav-sos:hover { background: #b81e25; color: #fff; }
 .search input { font: inherit; font-size: 15px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; width: 210px; background: var(--ciel); }
 @media (max-width: 860px) {
-  .logo img { height: 40px; }
+  .logo img { height: 28px; }
   nav.links { order: 3; width: 100%; gap: 14px; }
   .search { order: 4; width: 100%; }
   .search input { width: 100%; }

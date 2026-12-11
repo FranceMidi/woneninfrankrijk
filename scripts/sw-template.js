@@ -1,4 +1,4 @@
-// Service worker van woneninfrankrijk.fr (offline-app). Gebouwd door scripts/build.mjs:
+// Service worker van France Midi Café (cafe.francemidi.com) (offline-app). Gebouwd door scripts/build.mjs:
 // bovenaan zet de build `const VERSIE = "..."`. Niet rechtstreeks in dist/ aanpassen.
 //
 // Caches
@@ -97,7 +97,7 @@ async function pagina(request) {
     if (net.ok && net.type === "basic" && !net.redirected) cache.put(key, net.clone());
     return net;
   } catch {
-    return (await cache.match(key)) || (await cache.match(key.endsWith("/") ? key : key + "/")) || (await cache.match("/app/")) || Response.error();
+    return (await cache.match(key)) || (await cache.match(key.endsWith("/") ? key : key + "/")) || (await cache.match("/nl/app/")) || Response.error();
   }
 }
 

@@ -15,7 +15,7 @@ async function toon() {
       <p class="prof-totaal"><b>${p.totaal}</b> pt</p>
       <p class="prof-klein">Verdiend met oefenen: leerpad ${p.leerpad} · woorden ${p.woorden} · quiz ${p.quiz}${p.community ? ` · community ${p.community}` : ""}</p>
       ${volgende ? `<div class="app-balk"><div style="width:${Math.min(100, Math.round((p.totaal / volgende.punten) * 100))}%"></div></div><p class="prof-klein">Nog ${volgende.punten - p.totaal} punten tot <b>${esc(volgende.titel)}</b>.</p>` : ""}
-      <details class="prof-regels"><summary>Hoe verdien je punten?</summary><ul>${REGELS.map(([t, n]) => `<li>${esc(t)}: <b>${n}</b></li>`).join("")}</ul><p class="prof-klein">Begin met het <a href="/taal/leerpad/">leerpad</a> of de quiz <a href="/taal/le-la/">Le of la?</a>, of doe een voorstel in de <a href="/community/">community</a>.</p></details>
+      <details class="prof-regels"><summary>Hoe verdien je punten?</summary><ul>${REGELS.map(([t, n]) => `<li>${esc(t)}: <b>${n}</b></li>`).join("")}</ul><p class="prof-klein">Begin met het <a href="/nl/taal/leerpad/">leerpad</a> of de quiz <a href="/nl/taal/le-la/">Le of la?</a>, of doe een voorstel in de <a href="/nl/community/">community</a>.</p></details>
     </div>
     <div class="prof-kaart">
       <p class="box-title">Vrij te spelen</p>
@@ -38,7 +38,7 @@ async function nieuwsbrief() {
   box.hidden = false;
   box.innerHTML = `<p class="box-title">Nieuwsbrief en updates</p>
     ${al ? `<p>✓ Je bent ingeschreven met <b>${esc(u.email)}</b>. Uitschrijven doe je met één klik onderaan elke mail.</p>`
-      : `<label class="login-ok"><input type="checkbox" data-nb><span>Ja, stuur me de nieuwsbrief van Wonen in Frankrijk en France Midi op <b>${esc(u.email)}</b>: praktische tips, nieuwe onderwerpen en af en toe een aanbod. Uitschrijven kan altijd. <a href="/privacy/">Privacy</a></span></label>
+      : `<label class="login-ok"><input type="checkbox" data-nb><span>Ja, stuur me de nieuwsbrief van France Midi op <b>${esc(u.email)}</b>: praktische tips, nieuwe onderwerpen en af en toe een aanbod. Uitschrijven kan altijd. <a href="/nl/privacy/">Privacy</a></span></label>
          <p><button class="btn btn-rouge btn-small" type="button" data-nb-opslaan>Opslaan</button></p><p class="login-msg" aria-live="polite"></p>`}`;
   box.querySelector("[data-nb-opslaan]")?.addEventListener("click", async () => {
     const msg = box.querySelector(".login-msg");

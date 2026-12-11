@@ -5,14 +5,14 @@
 //   STATS_CODE     een wachtwoord naar keuze om /stats/ te openen
 //   CF_API_TOKEN   API-token met enkel "Account › Account Analytics › Read" (dezelfde als bij francemidi.com mag)
 //   CF_ACCOUNT_ID  je Cloudflare account-ID
-//   CF_SITE_TAG    (optioneel) de site tag van Web Analytics voor woneninfrankrijk.fr
+//   CF_SITE_TAG    (optioneel) de site tag van Web Analytics voor cafe.francemidi.com
 // Zonder CF_API_TOKEN toont /stats/ enkel de nieuwsbriefcijfers (als MailerLite gekoppeld is).
 //
 // Na de juiste code bewaart de browser een cookie (90 dagen, alleen voor /stats).
 // De pagina zelf staat niet in dist/, dus ook niet in de sitemap; ze krijgt noindex.
 
 const COOKIE = "wif_stats";
-const HOST = "woneninfrankrijk.fr";
+const HOST = "cafe.francemidi.com"; // tot december 2026: woneninfrankrijk.fr
 
 async function token(code) {
   const data = new TextEncoder().encode("woneninfrankrijk-stats|" + String(code).trim());
@@ -178,7 +178,7 @@ function statsPage() {
 <div class="tricolore" aria-hidden="true"></div>
 <main><div class="wrap st">
   <p class="eyebrow">Intern · niet geïndexeerd</p>
-  <h1>Bezoekers <span>woneninfrankrijk.fr</span></h1>
+  <h1>Bezoekers <span>cafe.francemidi.com</span></h1>
   <div class="st-bar" id="range">
     <button data-d="7">7 dagen</button>
     <button data-d="30" aria-pressed="true">30 dagen</button>
@@ -290,7 +290,7 @@ function statsPage() {
     }
     document.getElementById('period').textContent = cf.from.split('-').reverse().join('/') + ' – ' + cf.to.split('-').reverse().join('/');
     var t = cf.total, pv = t.visits ? (t.views / t.visits).toFixed(1).replace('.', ',') : '–';
-    var leeg = !t.views ? '<div class="st-card st-err"><h2>Nog geen bezoekers gemeten</h2><p class="st-note">Staat Web Analytics al aan voor woneninfrankrijk.fr? Cloudflare → Analytics &amp; Logs → Web Analytics → Add a site → woneninfrankrijk.fr (automatische installatie). Cijfers verschijnen vanaf dan, niet met terugwerkende kracht.</p></div>' : '';
+    var leeg = !t.views ? '<div class="st-card st-err"><h2>Nog geen bezoekers gemeten</h2><p class="st-note">Staat Web Analytics al aan voor cafe.francemidi.com? Cloudflare → Analytics &amp; Logs → Web Analytics → Add a site → francemidi.com (automatische installatie). Cijfers verschijnen vanaf dan, niet met terugwerkende kracht.</p></div>' : '';
     el.innerHTML = leeg +
       '<div class="st-kpis" id="kpis">' +
         '<div class="st-kpi"><b>' + nf.format(t.visits) + '</b><span>bezoeken</span></div>' +

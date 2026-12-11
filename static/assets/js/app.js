@@ -35,7 +35,7 @@ document.addEventListener("click", async (e) => {
     await installPrompt.userChoice;
     installPrompt = null;
   } else {
-    location.href = "/app/#installeren";
+    location.href = "/nl/app/#installeren";
   }
 });
 
@@ -48,7 +48,7 @@ let lijst = null;
 function toonInstallStatus() {
   const el = document.getElementById("app-install");
   if (!el) return;
-  if (standalone) el.innerHTML = `<p class="app-ok">✓ Je gebruikt Wonen in Frankrijk nu als app.</p>`;
+  if (standalone) el.innerHTML = `<p class="app-ok">✓ Je gebruikt France Midi Café nu als app.</p>`;
   else if (installPrompt) el.querySelector("[data-installeer]").hidden = false;
 }
 
@@ -124,7 +124,7 @@ function offlineBalk() {
   b = document.createElement("div");
   b.id = "offline-balk";
   b.className = "offline-balk";
-  b.innerHTML = `Je bent offline. Bewaarde pagina's en taaltools werken gewoon. <a href="/app/">Wat is bewaard?</a>`;
+  b.innerHTML = `Je bent offline. Bewaarde pagina's en taaltools werken gewoon. <a href="/nl/app/">Wat is bewaard?</a>`;
   document.body.prepend(b);
 }
 addEventListener("online", offlineBalk);

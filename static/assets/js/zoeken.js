@@ -12,4 +12,4 @@ const scored = idx.map((p) => {
 }).filter((p) => terms.length && p.s >= terms.length).sort((a, b) => b.s - a.s);
 el.innerHTML = !terms.length ? `<p class="empty">Typ een zoekterm bovenaan.</p>`
   : `<p class="count">${scored.length} resultaten voor “${esc(q)}”</p>` + (scored.map((p) => `<a class="result" href="${p.u}"><b>${esc(p.t)}</b><small>${esc(p.c)}</small><p>${esc(p.d)}</p></a>`).join("")
-  || `<p class="empty">Niets gevonden. Zoek je een Frans woord? Probeer het <a href="/taal/woordenboek/?q=${encodeURIComponent(q)}">woordenboek</a>.</p>`);
+  || `<p class="empty">Niets gevonden. Zoek je een Frans woord? Probeer het <a href="/nl/taal/woordenboek/?q=${encodeURIComponent(q)}">woordenboek</a>.</p>`);

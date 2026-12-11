@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><clipPath id="r"><rect width="64" height="64" rx="14"/></clipPath></defs>
-  <g clip-path="url(#r)">
-    <rect width="64" height="64" fill="#c8643b"/>
-    <path d="M32 9 L55 29 H49 V49 H15 V29 H9 Z" fill="#fff"/>
-    <rect x="27" y="35" width="10" height="14" rx="2" fill="#1b2f6e"/>
-    <rect x="0" y="55" width="21.5" height="9" fill="#1b2f6e"/>
-    <rect x="21.3" y="55" width="21.5" height="9" fill="#fff"/>
-    <rect x="42.6" y="55" width="21.4" height="9" fill="#d7262e"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>France Midi Café</title><defs><linearGradient id="tri" x1="0" x2="1"><stop offset="0" stop-color="#1a5fd0"/><stop offset=".333" stop-color="#1a5fd0"/><stop offset=".333" stop-color="#ffffff"/><stop offset=".667" stop-color="#ffffff"/><stop offset=".667" stop-color="#e93b33"/><stop offset="1" stop-color="#e93b33"/></linearGradient></defs><circle cx="256" cy="256" r="256" fill="#0b1934"/><g fill="#ffffff"><path transform="translate(62.20 268) scale(0.24286 -0.24286)" d="M70 0V700H619V547H268V0ZM254 240V393H577V240Z"/><path transform="translate(218.11 268) scale(0.24286 -0.24286)" d="M70 0V700H233L523 224H437L719 700H882L884 0H702L700 423H731L520 69H432L215 423H253V0Z"/></g><rect x="118" y="298" width="276" height="16" rx="3" fill="url(#tri)"/><g fill="#ffffff"><path transform="translate(106.76 410) scale(0.08857 -0.08857)" d="M419 -14Q336 -14 265.5 12.5Q195 39 143.5 88.0Q92 137 63.0 203.5Q34 270 34 350Q34 430 63.0 496.5Q92 563 143.5 612.0Q195 661 265.5 687.5Q336 714 419 714Q516 714 592.5 680.0Q669 646 720 582L594 468Q560 508 519.5 529.0Q479 550 429 550Q386 550 350.0 536.0Q314 522 288.5 495.5Q263 469 248.5 432.0Q234 395 234 350Q234 305 248.5 268.0Q263 231 288.5 204.5Q314 178 350.0 164.0Q386 150 429 150Q479 150 519.5 171.0Q560 192 594 232L720 118Q669 55 592.5 20.5Q516 -14 419 -14Z"/><path transform="translate(187.36 410) scale(0.08857 -0.08857)" d="M-14 0 295 700H490L800 0H594L352 603H430L188 0ZM155 136 206 282H548L599 136Z"/><path transform="translate(272.92 410) scale(0.08857 -0.08857)" d="M70 0V700H619V547H268V0ZM254 240V393H577V240Z"/><path transform="translate(345.72 410) scale(0.08857 -0.08857)" d="M70 0V700H619V547H266V153H632V0ZM252 281V429H577V281ZM247 757 381 909H571L383 757Z"/></g></svg>
