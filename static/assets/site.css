@@ -515,3 +515,21 @@ nav.talen a, nav.talen span { padding: 3px 8px; border-radius: 999px; text-decor
 nav.talen a:hover { color: var(--rouge); }
 nav.talen [aria-current] { background: var(--ink); color: #fff; }
 @media print { nav.talen { display: none; } }
+
+/* Rustiger hoofding (11/12/2026): zoeken en inloggen als icoon, Steun als gewone link */
+.nav-zoek, .nav-account { display: inline-flex; align-items: center; justify-content: center; color: var(--ink); text-decoration: none; }
+.nav-zoek { width: 38px; height: 38px; border-radius: 999px; }
+.nav-zoek:hover, .nav-account:hover { color: var(--rouge); background: var(--ciel); }
+nav.links .nav-account { padding: 6px; border-radius: 999px; }
+nav.links .nav-sos { font-size: 13px; padding: 3px 11px; }
+nav.links .nav-leerpad { color: var(--ink); font-weight: 500; }
+.nav-steun { background: none; border: 0; padding: 6px 4px; font-weight: 500; color: var(--ink-soft); }
+.nav-steun:hover { background: none; }
+nav.links { gap: 26px; align-items: center; }
+.search-groot { margin-top: 18px; max-width: 520px; }
+.search-groot input { width: 100%; font-size: 17px; padding: 12px 18px; background: #fff; }
+@media (max-width: 860px) {
+  nav.links { order: 3; gap: 18px; }
+  .nav-zoek { order: 2; }
+  .nav-steun { order: 2; }
+}

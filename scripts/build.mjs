@@ -236,16 +236,15 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
     ${nl ? `<nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
-      <a href="/taal/leerpad/" class="nav-leerpad">Leerpad</a>
       <a href="/sos/" class="nav-sos" title="Noodnummers en Waar ben ik?">SOS</a>
-      <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
+      <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">Inloggen</span></a>
     </nav>
-    <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg…"></form>${STEUN.url ? `
+    <a class="nav-zoek" href="/zoeken/" title="Zoeken in de gids"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">Zoeken</span></a>${STEUN.url ? `
     <a class="nav-steun" href="/steun/" title="France Midi Café is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}` : `<nav class="links" aria-label="${U.hoofdmenu}">
       <a href="/#onderwerpen">${U.onderwerpen}</a>
       <a href="/sos/" class="nav-sos" title="${U.sosTitel}">SOS</a>
     </nav>
-    <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">${U.zoeken}</label><input id="q" name="q" type="search" placeholder="${U.zoekPlaceholder}"></form>${STEUN.url ? `
+    <a class="nav-zoek" href="/zoeken/" title="${U.zoeken}"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">${U.zoeken}</span></a>${STEUN.url ? `
     <a class="nav-steun" href="/steun/" title="${U.steunTitel}">${U.steunKnop}</a>` : ""}`}<!--TAALKIEZER-->
   </div>
 </header>
@@ -869,7 +868,7 @@ urls.push("/community/");
 
 // Zoekindex + zoekpagina
 write("zoek-index.json", JSON.stringify(articles.map((a) => ({ t: a.title, d: a.description, u: `${PREFIX}/${a.cat.slug}/${a.slug}/`, c: a.cat.name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
-write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in France Midi Café.", canonical: "/zoeken/", crumbs: [{ name: "Zoeken" }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>Zoeken</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` }));
+write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in France Midi Café.", canonical: "/zoeken/", crumbs: [{ name: "Zoeken" }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>Zoeken</h1><form class="search search-groot" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg…" autofocus></form></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` }));
 
 write("404.html", layout({ title: "Pagina niet gevonden", description: "Deze pagina bestaat niet.", canonical: "/404", body: `<section class="cat-head"><div class="wrap"><h1>Oeps, deze pagina bestaat niet</h1><p class="lead">Probeer de <a href="/">startpagina</a> of de zoekfunctie bovenaan.</p></div></section>` }));
 
@@ -916,7 +915,7 @@ for (const taal of Object.keys(VERTAALD)) {
     lijst.push("/sos/waar-ben-ik/");
   }
   write(`zoek-index-${taal}.json`, JSON.stringify(arts.map((a) => ({ t: a.title, d: a.description, u: `/${taal}${ART_PADEN[taal].get(`/${a.cat.slug}/${a.slug}/`)}`, c: T.cats[a.cat.slug].name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
-  { const z = T.zoeken(); write("zoeken/index.html", layout({ ...z, canonical: "/zoeken/", crumbs: [{ name: z.title }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>${z.title}</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` })); }
+  { const z = T.zoeken(); write("zoeken/index.html", layout({ ...z, canonical: "/zoeken/", crumbs: [{ name: z.title }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>${z.title}</h1><form class="search search-groot" action="/zoeken/" role="search"><label class="sr" for="q">${T.ui.zoeken}</label><input id="q" name="q" type="search" placeholder="${T.ui.zoekPlaceholder}" autofocus></form></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` })); }
   write(`manifest-${taal}.webmanifest`, JSON.stringify({
     name: "France Midi Café", short_name: "FM Café", description: T.slogan, id: `/${taal}/`, start_url: `/${taal}/?bron=app`, scope: "/",
     display: "standalone", background_color: "#fbf6ee", theme_color: "#0b1934", lang: taal, dir: "ltr", categories: ["education", "travel", "reference"],
