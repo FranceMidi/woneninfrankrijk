@@ -16,11 +16,14 @@ document.addEventListener("click", (e) => {
 
 if (sw) {
   navigator.serviceWorker.register("/sw.js").catch((e) => console.warn("Service worker", e));
+  // De basis van deze taal (startpagina, SOS, app) offline bewaren. De service worker doet dat één keer per taal.
+  navigator.serviceWorker.ready.then((reg) => reg.active?.postMessage({ type: "taal", taal: TAAL }));
 }
 
-// Als app op het beginscherm: meteen alles offline bewaren (één keer).
-if (sw && standalone && !localStorage.getItem("wif-alles")) {
-  navigator.serviceWorker.ready.then((reg) => { reg.active?.postMessage({ type: "alles" }); localStorage.setItem("wif-alles", "1"); });
+// Als app op het beginscherm: meteen alles offline bewaren (één keer per taal).
+const ALLES_SLEUTEL = TAAL === "nl" ? "wif-alles" : `wif-alles-${TAAL}`;
+if (sw && standalone && !localStorage.getItem(ALLES_SLEUTEL)) {
+  navigator.serviceWorker.ready.then((reg) => { reg.active?.postMessage({ type: "alles", taal: TAAL }); localStorage.setItem(ALLES_SLEUTEL, "1"); });
 }
 
 addEventListener("beforeinstallprompt", (e) => {
@@ -30,8 +33,8 @@ addEventListener("beforeinstallprompt", (e) => {
 });
 addEventListener("appinstalled", () => {
   installPrompt = null;
-  localStorage.setItem("wif-alles", "1");
-  navigator.serviceWorker?.ready.then((reg) => reg.active?.postMessage({ type: "alles" }));
+  localStorage.setItem(ALLES_SLEUTEL, "1");
+  navigator.serviceWorker?.ready.then((reg) => reg.active?.postMessage({ type: "alles", taal: TAAL }));
   toonInstallStatus();
 });
 
@@ -63,7 +66,7 @@ function toonInstallStatus() {
 
 async function telBewaard() {
   if (!app || !("caches" in window)) return;
-  lijst ??= await fetch("/offline-lijst.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
+  lijst ??= await fetch("/offline-lijst.json", { cache: "no-store" }).then((r) => r.json()).then((l) => ({ basis: l.basis, ...(l.talen[TAAL] || l.talen.nl) })).catch(() => null);
   if (!lijst) return;
   const sleutels = async (naam) => new Set((await (await caches.open(naam)).keys()).map((r) => new URL(r.url).pathname));
   const kern = await sleutels("wif-kern");
@@ -73,8 +76,8 @@ async function telBewaard() {
   const blad = telIn(alleBlad, kern);
   const art = telIn(lijst.artikels, kern);
   const aud = telIn(lijst.audio, audio);
-  const totaal = lijst.kern.length + lijst.paginas.length + lijst.audio.length;
-  const bewaard = telIn([...lijst.kern, ...lijst.paginas], kern) + aud;
+  const totaal = lijst.basis.length + lijst.kern.length + lijst.paginas.length + lijst.audio.length;
+  const bewaard = telIn([...lijst.basis, ...lijst.kern, ...lijst.paginas], kern) + aud;
   const pct = Math.round((bewaard / totaal) * 100);
   $("[data-pct]").textContent = pct + "%";
   $("[data-balk]").style.width = pct + "%";
@@ -102,8 +105,8 @@ if (app) {
       const reg = await navigator.serviceWorker.ready;
       const vernieuwen = $("[data-bewaar]").textContent === t("Vernieuwen");
       navigator.storage?.persist?.();
-      localStorage.setItem("wif-alles", "1");
-      reg.active.postMessage({ type: "alles", vernieuwen });
+      localStorage.setItem(ALLES_SLEUTEL, "1");
+      reg.active.postMessage({ type: "alles", taal: TAAL, vernieuwen });
       $("[data-bewaar]").disabled = true;
       $("[data-melding]").textContent = t("Bezig met bewaren…");
     });

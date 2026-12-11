@@ -17,7 +17,7 @@ const SITE = "https://cafe.francemidi.com";
 import FR from "../i18n/fr.mjs";
 const TALEN = {
   nl: { live: true, locale: "nl-BE", ogLocale: "nl_BE", taalNaam: "Nederlands" },
-  fr: { live: false, ...FR },
+  fr: { live: true, ...FR },
 };
 const LIVE = Object.keys(TALEN).filter((t) => TALEN[t].live);
 let TAAL = "nl";
@@ -944,28 +944,33 @@ write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
 
 // ---------- offline-app: manifest, lijst en service worker ----------
-// Wat de app bewaart: "kern" meteen (taaltools, SOS, startpagina), "paginas" en "audio" op vraag (/app/).
+// Per taal: "kern" (startpagina, SOS, app, zoeken; voor NL ook de taaltools) bewaart de app zodra je
+// een pagina in die taal opent, "paginas" en "audio" pas op vraag (/app/). "basis" (CSS, JS, iconen)
+// is voor alle talen dezelfde.
 const alleBestanden = (dir, base = "") => fs.readdirSync(path.join(DIST, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? alleBestanden(path.join(dir, e.name), `${base}/${e.name}`) : [`${base}/${e.name}`]));
 const paginaUrl = (f) => f.replace(/index\.html$/, "");
-const htmlPaginas = alleBestanden(TAAL).map((f) => PREFIX + f).filter((f) => f.endsWith(".html")).map(paginaUrl);
-const isKern = (u) => u === PREFIX + "/" || new RegExp(`^${PREFIX}/(taal|sos|app|mijn-lijst|zoeken|budget)/`).test(u);
-const statisch = [
-  ...alleBestanden("assets").map((f) => "/assets" + f),
-  ...alleBestanden("data").map((f) => "/data" + f),
-  ...alleBestanden("themakaarten").map((f) => "/themakaarten" + f),
-  "/zoek-index.json", "/manifest.webmanifest", "/404.html",
-];
+const KERN_MAPPEN = { nl: ["taal", "sos", "app", "mijn-lijst", "zoeken", "budget"] };
+const basis = [...alleBestanden("assets").map((f) => "/assets" + f), "/404.html"];
 const audio = alleBestanden("audio").map((f) => "/audio" + f);
 const grootte = (lst) => lst.reduce((n, u) => n + fs.statSync(path.join(DIST, u.endsWith("/") ? u + "index.html" : u)).size, 0) / 1048576;
-const artikelUrls = articles.map((a) => `${PREFIX}/${a.cat.slug}/${a.slug}/`);
-const offline = {
-  versie: BUILD_ID,
-  kern: [...statisch, ...htmlPaginas.filter(isKern)],
-  paginas: htmlPaginas.filter((u) => !isKern(u)),
-  audio,
-  artikels: artikelUrls,
-  woorden: WOORDEN_TOTAAL,
-};
+const offline = { versie: BUILD_ID, basis, talen: {} };
+for (const t of Object.keys(TALEN)) {
+  const pre = "/" + t;
+  const htmlPaginas = alleBestanden(t).map((f) => pre + f).filter((f) => f.endsWith(".html")).map(paginaUrl);
+  const mappen = KERN_MAPPEN[t] || ["sos", "app", vertaalPad(t, "/zoeken/").split("/")[1]];
+  const isKern = (u) => u === pre + "/" || new RegExp(`^${pre}/(${mappen.join("|")})/`).test(u);
+  const nl = t === "nl";
+  const eigen = nl
+    ? [...alleBestanden("data").map((f) => "/data" + f), ...alleBestanden("themakaarten").map((f) => "/themakaarten" + f), "/zoek-index.json", "/manifest.webmanifest"]
+    : [`/zoek-index-${t}.json`, `/manifest-${t}.webmanifest`];
+  offline.talen[t] = {
+    kern: [...eigen, ...htmlPaginas.filter(isKern)],
+    paginas: htmlPaginas.filter((u) => !isKern(u)),
+    audio: nl ? audio : [],
+    artikels: (nl ? articles : VERTAALD[t]).map((a) => `${pre}${nl ? `/${a.cat.slug}/${a.slug}/` : ART_PADEN[t].get(`/${a.cat.slug}/${a.slug}/`)}`),
+    woorden: nl ? WOORDEN_TOTAAL : 0,
+  };
+}
 write("offline-lijst.json", JSON.stringify(offline));
 write("sw.js", `const VERSIE = ${JSON.stringify(BUILD_ID)};\n` + fs.readFileSync(path.join(ROOT, "scripts/sw-template.js"), "utf8"));
 write("manifest.webmanifest", JSON.stringify({
@@ -993,8 +998,11 @@ write("manifest.webmanifest", JSON.stringify({
     { name: "Mijn woorden", url: "/nl/mijn-lijst/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
   ],
 }, null, 1));
-{ const f = path.join(DIST, TAAL, "app/index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("__OFFLINE_MB__", Math.ceil(grootte(offline.kern) + grootte(offline.paginas) + grootte(audio)))); }
-console.log(`Offline: kern ${offline.kern.length} bestanden (${grootte(offline.kern).toFixed(1)} MB), pagina's ${offline.paginas.length} (${grootte(offline.paginas).toFixed(1)} MB), audio ${audio.length} (${grootte(audio).toFixed(1)} MB)`);
+for (const [t, l] of Object.entries(offline.talen)) {
+  const f = path.join(DIST, t, vertaalPad(t, "/app/").slice(1), "index.html");
+  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("__OFFLINE_MB__", Math.ceil(grootte(basis) + grootte(l.kern) + grootte(l.paginas) + grootte(l.audio))));
+  console.log(`Offline ${t}: kern ${l.kern.length} bestanden (${grootte(l.kern).toFixed(1)} MB), pagina's ${l.paginas.length} (${grootte(l.paginas).toFixed(1)} MB), audio ${l.audio.length} (${grootte(l.audio).toFixed(1)} MB)`);
+}
 
 console.log(`Klaar: ${articles.length} artikels, ${urls.length} pagina's in dist/`);
 

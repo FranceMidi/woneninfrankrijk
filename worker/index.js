@@ -55,7 +55,7 @@ const HOOFDDOMEIN = "cafe.francemidi.com";
 const OUDE_DOMEINEN = ["woneninfrankrijk.fr", "www.woneninfrankrijk.fr"];
 const TAAL = "nl"; // oorspronkelijke taal: oude adressen zonder taal gaan hierheen
 // Talen die af zijn en die de startpagina volgens de browser kiest. Zelfde lijst als `live` in scripts/build.mjs.
-const LIVE = ["nl"];
+const LIVE = ["nl", "fr"];
 // Bestanden die voor alle talen dezelfde zijn en dus niet onder /nl/ staan.
 const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
 
