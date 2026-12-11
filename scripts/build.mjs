@@ -234,7 +234,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <a class="skip" href="#inhoud">${nl ? "Naar de inhoud" : U.naarInhoud}</a>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/" title="${nl ? "Naar de startpagina van France Midi Café" : U.logoTitel}"><img src="/assets/img/logo-cafe.svg" alt="France Midi Café" width="641" height="87"></a>
+    <a class="logo" href="/" title="${nl ? "Naar de startpagina van France Midi Café" : U.logoTitel}"><img src="/assets/img/logo-cafe.svg" alt="France Midi Café" width="613" height="96"></a>
     ${nl ? `<nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
