@@ -15,9 +15,11 @@ const SITE = "https://cafe.francemidi.com";
 // live = in sitemap, hreflang, taalkiezer en de taalkeuze op /. Een taal die niet live is,
 // wordt wel gebouwd (om na te lezen) maar krijgt noindex. Zet ook LIVE in worker/index.js.
 import FR from "../i18n/fr.mjs";
+import EN from "../i18n/en.mjs";
 const TALEN = {
   nl: { live: true, locale: "nl-BE", ogLocale: "nl_BE", taalNaam: "Nederlands" },
   fr: { live: true, ...FR },
+  en: { live: false, ...EN },
 };
 const LIVE = Object.keys(TALEN).filter((t) => TALEN[t].live);
 let TAAL = "nl";
