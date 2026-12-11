@@ -1,12 +1,14 @@
 // Maakt de deelkaarten (og:image, 1200x630) en de favicon-PNG's.
 // Draai eerst `npm run build` (die schrijft .cache/deelkaarten.json), dan:
-//   npm i --no-save playwright && node scripts/deelkaarten.mjs
+//   npm i --no-save playwright && node scripts/deelkaarten.mjs   (ALLEEN=fr/ voor alleen de Franse kaarten)
 // Zet CHROME=/pad/naar/chrome als Playwright geen eigen browser heeft.
 // De PNG's komen in static/og/ en static/assets/img/ en gaan mee in git.
 import { chromium } from "playwright";
 import fs from "node:fs"; import path from "node:path";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-const list = JSON.parse(fs.readFileSync(path.join(ROOT, ".cache/deelkaarten.json"), "utf8"));
+// ALLEEN=fr/ maakt alleen de kaarten waarvan het bestand zo begint (en slaat de favicons over).
+const ALLEEN = process.env.ALLEEN || "";
+const list = JSON.parse(fs.readFileSync(path.join(ROOT, ".cache/deelkaarten.json"), "utf8")).filter((it) => it.file.startsWith(ALLEEN));
 const fontUrl = (f) => "data:font/woff2;base64," + fs.readFileSync(path.join(ROOT, "static/assets/fonts", f)).toString("base64");
 const logo = fs.readFileSync(path.join(ROOT, "static/assets/img/logo-cafe.svg"), "utf8").replace(/#0b1934|#0b1a34/g, "#ffffff");
 const fav = fs.readFileSync(path.join(ROOT, "static/assets/img/favicon.svg"), "utf8");
@@ -32,7 +34,7 @@ const browser = await chromium.launch(process.env.CHROME ? { executablePath: pro
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 for (const it of list) {
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
-  <div class="l"><div class="cat">${esc(it.cat)}</div><div class="gids">Wegwijs<br>in Frankrijk</div></div><div class="tri"></div>
+  <div class="l"><div class="cat">${esc(it.cat)}</div><div class="gids">${it.slogan || "Wegwijs<br>in Frankrijk"}</div></div><div class="tri"></div>
   <div class="r"><div class="midden"><h1>${esc(it.title)}</h1></div>
   <div class="f"><div class="logo">${logo}</div><div class="url">cafe.francemidi.com</div></div></div>
   </body></html>`;
@@ -52,6 +54,7 @@ for (const it of list) {
   await page.screenshot({ path: out, type: "png" });
 }
 // favicons
+if (ALLEEN) { await browser.close(); process.exit(0); }
 const fp = await browser.newPage({ deviceScaleFactor: 1 });
 for (const [n, s] of [["icon-32.png", 32], ["apple-touch-icon.png", 180], ["icon-192.png", 192], ["icon-512.png", 512]]) {
   await fp.setViewportSize({ width: s, height: s });

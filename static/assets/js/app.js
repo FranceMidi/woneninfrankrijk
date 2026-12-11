@@ -4,6 +4,15 @@ const sw = "serviceWorker" in navigator;
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 let installPrompt = null;
+const TAAL = document.documentElement.lang || "nl";
+const LOCALE = TAAL === "nl" ? "nl-BE" : TAAL;
+const t = (s, ...a) => ((window.WIF_T || {})[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[i]);
+
+// Taalkiezer: de keuze onthouden voor de startpagina (cafe.francemidi.com/ volgt anders de browser).
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("[data-taal]");
+  if (a) document.cookie = `taal=${a.dataset.taal}; path=/; max-age=31536000; samesite=lax`;
+});
 
 if (sw) {
   navigator.serviceWorker.register("/sw.js").catch((e) => console.warn("Service worker", e));
@@ -35,20 +44,20 @@ document.addEventListener("click", async (e) => {
     await installPrompt.userChoice;
     installPrompt = null;
   } else {
-    location.href = "/nl/app/#installeren";
+    location.href = `/${TAAL}/app/#installeren`;
   }
 });
 
 // ---------- statuspagina /app/ ----------
 const app = document.getElementById("app-status");
 const $ = (sel) => app?.querySelector(sel);
-const mb = (b) => (b / 1048576).toLocaleString("nl-BE", { maximumFractionDigits: 1 }) + " MB";
+const mb = (b) => (b / 1048576).toLocaleString(LOCALE, { maximumFractionDigits: 1 }) + " MB";
 let lijst = null;
 
 function toonInstallStatus() {
   const el = document.getElementById("app-install");
   if (!el) return;
-  if (standalone) el.innerHTML = `<p class="app-ok">✓ Je gebruikt France Midi Café nu als app.</p>`;
+  if (standalone) el.innerHTML = `<p class="app-ok">${t("✓ Je gebruikt France Midi Café nu als app.")}</p>`;
   else if (installPrompt) el.querySelector("[data-installeer]").hidden = false;
 }
 
@@ -72,42 +81,42 @@ async function telBewaard() {
   $("[data-paginas]").textContent = `${blad} / ${alleBlad.length}`;
   $("[data-artikels]").textContent = `${art} / ${lijst.artikels.length}`;
   $("[data-audio]").textContent = `${aud} / ${lijst.audio.length}`;
-  $("[data-woorden]").textContent = lijst.woorden.toLocaleString("nl-BE");
+  $("[data-woorden]").textContent = lijst.woorden.toLocaleString(LOCALE);
   const est = await navigator.storage?.estimate?.();
   $("[data-opslag]").textContent = est?.usage ? mb(est.usage) : "–";
   const status = $("[data-status]");
-  if (pct === 100) { status.textContent = "100% offline"; status.className = "app-pill app-pill-ok"; }
-  else if (bewaard > 0) { status.textContent = "Gedeeltelijk offline"; status.className = "app-pill app-pill-half"; }
-  else { status.textContent = "Nog niet offline"; status.className = "app-pill"; }
-  $("[data-bewaar]").textContent = pct === 100 ? "Vernieuwen" : "Alles offline bewaren";
+  if (pct === 100) { status.textContent = t("100% offline"); status.className = "app-pill app-pill-ok"; }
+  else if (bewaard > 0) { status.textContent = t("Gedeeltelijk offline"); status.className = "app-pill app-pill-half"; }
+  else { status.textContent = t("Nog niet offline"); status.className = "app-pill"; }
+  $("[data-bewaar]").textContent = pct === 100 ? t("Vernieuwen") : t("Alles offline bewaren");
 }
 
 if (app) {
   toonInstallStatus();
   if (!sw || !("caches" in window)) {
-    app.innerHTML = `<p>Je browser ondersteunt geen offline opslag. Probeer Chrome, Edge, Firefox of Safari.</p>`;
+    app.innerHTML = `<p>${t("Je browser ondersteunt geen offline opslag. Probeer Chrome, Edge, Firefox of Safari.")}</p>`;
   } else {
     telBewaard();
     $("[data-bewaar]").addEventListener("click", async () => {
-      if (!navigator.onLine) { $("[data-melding]").textContent = "Je bent nu offline. Probeer opnieuw als je internet hebt."; return; }
+      if (!navigator.onLine) { $("[data-melding]").textContent = t("Je bent nu offline. Probeer opnieuw als je internet hebt."); return; }
       const reg = await navigator.serviceWorker.ready;
-      const vernieuwen = $("[data-bewaar]").textContent === "Vernieuwen";
+      const vernieuwen = $("[data-bewaar]").textContent === t("Vernieuwen");
       navigator.storage?.persist?.();
       localStorage.setItem("wif-alles", "1");
       reg.active.postMessage({ type: "alles", vernieuwen });
       $("[data-bewaar]").disabled = true;
-      $("[data-melding]").textContent = "Bezig met bewaren…";
+      $("[data-melding]").textContent = t("Bezig met bewaren…");
     });
     navigator.serviceWorker.addEventListener("message", (e) => {
       const d = e.data || {};
       if (d.type === "voortgang") {
-        const wat = { kern: "basis", paginas: "pagina's", audio: "uitspraak" }[d.soort] || "";
-        $("[data-melding]").textContent = d.af ? `Klaar met ${wat}.` : `Bezig met ${wat}: ${d.klaar} van ${d.totaal}…`;
+        const wat = t({ kern: "basis", paginas: "pagina's", audio: "uitspraak" }[d.soort] || "");
+        $("[data-melding]").textContent = d.af ? t("Klaar met {0}.", wat) : t("Bezig met {0}: {1} van {2}…", wat, d.klaar, d.totaal);
         telBewaard();
       }
       if (d.type === "alles-klaar") {
         $("[data-bewaar]").disabled = false;
-        $("[data-melding]").textContent = "Alles is bewaard. De app werkt nu ook zonder internet.";
+        $("[data-melding]").textContent = t("Alles is bewaard. De app werkt nu ook zonder internet.");
         telBewaard();
       }
     });
@@ -124,7 +133,7 @@ function offlineBalk() {
   b = document.createElement("div");
   b.id = "offline-balk";
   b.className = "offline-balk";
-  b.innerHTML = `Je bent offline. Bewaarde pagina's en taaltools werken gewoon. <a href="/nl/app/">Wat is bewaard?</a>`;
+  b.innerHTML = `${t("Je bent offline. Bewaarde pagina's en taaltools werken gewoon.")} <a href="/${TAAL}/app/">${t("Wat is bewaard?")}</a>`;
   document.body.prepend(b);
 }
 addEventListener("online", offlineBalk);

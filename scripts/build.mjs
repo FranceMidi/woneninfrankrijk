@@ -8,15 +8,26 @@ import { marked } from "marked";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(ROOT, "dist");
 const SITE = "https://cafe.francemidi.com";
-// Taal van deze build. Alle pagina's staan onder /nl/; gedeelde bestanden (assets, data, audio,
-// deelkaarten…) blijven bovenaan. Later komen /fr/, /en/ en /de/ erbij.
-const TAAL = "nl";
-const PREFIX = "/" + TAAL;
-const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest\.webmanifest|offline-lijst\.json|zoek-index\.json|sitemap\.xml|robots\.txt|404\.html|__wif)/;
-const metPrefix = (u) => (u.startsWith("/") && !u.startsWith("//") && !GEDEELD.test(u) && !u.startsWith(PREFIX + "/") ? PREFIX + u : u);
+// Talen. Elke pagina heeft een Nederlandse sleutel (bv. /gezondheid/mutuelle/): templates linken
+// altijd met die sleutel, en bij het wegschrijven wordt elke link naar het pad in de taal van de
+// pagina vertaald (/fr/sante/mutuelle/). Bestaat een pagina niet in die taal, dan wordt de link
+// gewone tekst. Gedeelde bestanden (assets, data, audio, deelkaarten…) staan bovenaan.
+// live = in sitemap, hreflang, taalkiezer en de taalkeuze op /. Een taal die niet live is,
+// wordt wel gebouwd (om na te lezen) maar krijgt noindex. Zet ook LIVE in worker/index.js.
+import FR from "../i18n/fr.mjs";
+const TALEN = {
+  nl: { live: true, locale: "nl-BE", ogLocale: "nl_BE", taalNaam: "Nederlands" },
+  fr: { live: false, ...FR },
+};
+const LIVE = Object.keys(TALEN).filter((t) => TALEN[t].live);
+let TAAL = "nl";
+let PREFIX = "/" + TAAL;
+let T = TALEN.nl;
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|__wif)/;
 const FM = "https://francemidi.com";
 const STEUN = JSON.parse(fs.readFileSync(new URL("../data/steun.json", import.meta.url), "utf8"));
-const steunBox = STEUN.url ? `<div class="box box-steun"><p class="box-title">☕ Steun deze gids</p><p>Alles hier is gratis en zonder reclame. Een kleine bijdrage helpt om dat zo te houden.</p><p><a class="btn btn-rouge" href="/steun/">Trakteer ons op een koffie</a></p></div>` : "";
+const steunBoxNL = STEUN.url ? `<div class="box box-steun"><p class="box-title">☕ Steun deze gids</p><p>Alles hier is gratis en zonder reclame. Een kleine bijdrage helpt om dat zo te houden.</p><p><a class="btn btn-rouge" href="/steun/">Trakteer ons op een koffie</a></p></div>` : "";
+const steunBox = () => (!STEUN.url ? "" : TAAL === "nl" ? steunBoxNL : T.ui.steunBox);
 
 const CATEGORIES = [
   { slug: "huis", name: "Huis", icon: "🏡", intro: "Huren, verzekeren, energie en water: alles rond je dak boven je hoofd." },
@@ -45,15 +56,73 @@ const TOOLS = [
 
 // ---------- helpers ----------
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// ---------- talen en paden ----------
+// Vertaald pad (zonder taalprefix) van een Nederlandse sleutel, bv. fr + /gezondheid/mutuelle/ → /sante/mutuelle/.
+const ART_PADEN = {}; // taal → Map(sleutel → pad), gevuld door loadArticles
+function vertaalPad(taal, sleutel) {
+  if (taal === "nl" || sleutel === "/") return sleutel;
+  const L = TALEN[taal];
+  if (ART_PADEN[taal]?.has(sleutel)) return ART_PADEN[taal].get(sleutel);
+  if (L.paden?.[sleutel]) return L.paden[sleutel];
+  const m = sleutel.match(/^\/([^/]+)\/(.*)$/);
+  if (m && L.cats?.[m[1]]) return `/${L.cats[m[1]].slug}/${m[2]}`;
+  return sleutel;
+}
+const BESTAAT = {}; // taal → Set van sleutels die gebouwd zijn
+const isPagina = (u) => !GEDEELD.test(u) && !/^\/(nl|fr|en|de)(\/|$)/.test(u) && !/\.[a-z0-9]{2,5}$/i.test(u.split(/[?#]/)[0]);
+// Absoluut pad van een sleutel in een taal (null als die pagina in die taal niet bestaat).
+function lokaal(u, taal = TAAL) {
+  if (!u.startsWith("/") || u.startsWith("//") || !isPagina(u)) return u;
+  const [, p, rest] = u.match(/^([^?#]*)(.*)$/);
+  if (taal === "nl") return "/nl" + u;
+  if (!BESTAAT[taal]?.has(p)) return null;
+  return "/" + taal + vertaalPad(taal, p) + rest;
+}
+const canon = (sleutel) => "/" + TAAL + vertaalPad(TAAL, sleutel);
+
+// Pagina's worden eerst verzameld en pas op het einde weggeschreven, zodat links en hreflang
+// weten welke pagina's in welke taal bestaan.
+const UIT = [];
 const write = (rel, html) => {
   const isHtml = rel.endsWith(".html");
-  const file = path.join(DIST, isHtml && rel !== "404.html" ? path.join(TAAL, rel) : rel);
+  if (isHtml && rel !== "404.html") {
+    const sleutel = "/" + rel.replace(/index\.html$/, "");
+    (BESTAAT[TAAL] ??= new Set()).add(sleutel);
+    UIT.push({ taal: TAAL, sleutel, html });
+    return;
+  }
+  const file = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, isHtml ? externeLinks(linksMetPrefix(html)) : html);
+  fs.writeFileSync(file, isHtml ? externeLinks(linksLokaal(html.replace("<!--ALT-->\n", "").replace("<!--TAALKIEZER-->", ""), "nl")) : html);
 };
-// Interne links (href, src, action) naar pagina's krijgen /nl ervoor; gedeelde bestanden niet.
-function linksMetPrefix(html) {
-  return html.replace(/\b(href|src|action)="(\/[^"]*)"/g, (m, attr, url) => `${attr}="${metPrefix(url)}"`);
+// Interne links (href, src, action) naar pagina's krijgen hun taalpad; gedeelde bestanden niet.
+// Een link naar een pagina die in deze taal niet bestaat, wordt gewone tekst.
+function linksLokaal(html, taal) {
+  if (taal !== "nl") {
+    html = html.replace(/<a\s([^>]*?)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, voor, url, na, tekst) => (isPagina(url) && lokaal(url, taal) === null ? tekst : m));
+  }
+  return html.replace(/\b(href|src|action)="(\/[^"]*)"/g, (m, attr, url) => `${attr}="${lokaal(url, taal) ?? url}"`);
+}
+// hreflang en taalkiezer: alle live talen waarin deze pagina bestaat.
+function talenVan(sleutel, taal) {
+  return Object.keys(TALEN).filter((t) => (TALEN[t].live || t === taal) && BESTAAT[t]?.has(sleutel));
+}
+function afwerken({ taal, sleutel, html }) {
+  const talen = talenVan(sleutel, taal);
+  const url = (t) => `${SITE}/${t}${vertaalPad(t, sleutel)}`;
+  const alt = TALEN[taal].live && talen.length > 1
+    ? talen.filter((t) => TALEN[t].live).map((t) => `<link rel="alternate" hreflang="${t}" href="${url(t)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${SITE}/">\n`
+    : "";
+  const kiezer = talen.length > 1
+    ? `<nav class="talen" aria-label="${taal === "nl" ? "Taal" : TALEN[taal].ui.taal}">${talen.map((t) => (t === taal ? `<span aria-current="true" lang="${t}" title="${TALEN[t].taalNaam}">${t.toUpperCase()}</span>` : `<a href="${url(t).slice(SITE.length)}" hreflang="${t}" lang="${t}" title="${TALEN[t].taalNaam}" data-taal="${t}">${t.toUpperCase()}</a>`)).join("")}</nav>`
+    : "";
+  html = html.replace("<!--ALT-->\n", alt).replace("<!--TAALKIEZER-->", kiezer);
+  if (!TALEN[taal].live) html = html.replace("<head>", '<head><meta name="robots" content="noindex">');
+  // Franse typografie: vaste spatie voor : ; ? ! » en na «, alleen in tekst (niet in tags).
+  if (taal === "fr") html = html.replace(/>([^<]+)</g, (m, t) => ">" + t.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0").replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0") + "<");
+  const file = path.join(DIST, taal, vertaalPad(taal, sleutel), "index.html");
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, externeLinks(linksLokaal(html, taal)));
 }
 // Links naar andere sites (France Midi, officiële bronnen…) openen in een nieuw venster.
 function externeLinks(html) {
@@ -71,7 +140,7 @@ const copyDir = (from, to) => {
     e.isDirectory() ? copyDir(a, b) : fs.copyFileSync(a, b);
   }
 };
-const fmtDate = (d) => new Date(d).toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
+const fmtDate = (d) => new Date(d).toLocaleDateString(T.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
 const isoDate = (d) => new Date(d).toISOString().slice(0, 10);
 const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
 
@@ -80,35 +149,69 @@ const readJSON = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "
 // Ontbreekt er een (bv. nieuw artikel), dan valt de pagina terug op de algemene kaart.
 const DEELKAARTEN = [];
 function ogBeeld(canonical, title, description, crumbs) {
-  const naam = canonical === "/" ? "algemeen" : canonical.replace(/^\/|\/$/g, "") || "algemeen";
+  // Nederlands: static/og/<pad>.png; andere talen: static/og/<taal>/<vertaald pad>.png
+  const pad = TAAL === "nl" ? canonical : `/${TAAL}${canonical === "/" ? "/algemeen/" : vertaalPad(TAAL, canonical)}`;
+  const naam = pad === "/" ? "algemeen" : pad.replace(/^\/|\/$/g, "") || "algemeen";
+  const algemeen = TAAL === "nl" ? "algemeen" : `${TAAL}/algemeen`;
   // links = terracotta kolom (categorie), title = grote titel rechts
   const kaart = canonical === "/"
-    ? { cat: "France Midi Café", title: "Leven in Frankrijk, helder uitgelegd" }
+    ? (TAAL === "nl" ? { cat: "France Midi Café", title: "Leven in Frankrijk, helder uitgelegd" } : T.kaartHome)
     : crumbs.length > 1 ? { cat: crumbs[0].name, title } : { cat: title, title: description };
-  if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, ...kaart });
+  if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, ...kaart, ...(TAAL === "nl" ? {} : { slogan: T.sloganKaart }) });
   const bestaat = fs.existsSync(path.join(ROOT, "static/og", `${naam}.png`));
-  return `/og/${bestaat ? naam : "algemeen"}.png`;
+  const algBestaat = fs.existsSync(path.join(ROOT, "static/og", `${algemeen}.png`));
+  return `/og/${bestaat ? naam : algBestaat ? algemeen : "algemeen"}.png`;
 }
+
+// Voettekst voor andere talen dan Nederlands (geen taaltools, nieuwsbrief en community).
+function voetAnders() {
+  const U = T.ui;
+  return `<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="foot-fm" href="https://francemidi.com" title="francemidi.com"><img class="foot-logo" src="/assets/img/logo-wit.svg" alt="France Midi" width="168" height="40"></a>
+      <p>${U.footTekst}</p>
+      <p class="foot-note">${U.footNoot}</p>
+    </div>
+    <div>
+      <p class="foot-title">${U.onderwerpen}</p>
+      <ul>${CATEGORIES.filter((c) => VERTAALD[TAAL].some((a) => a.cat.slug === c.slug)).map((c) => `<li><a href="/${c.slug}/">${catNaam(c)}</a></li>`).join("")}</ul>
+    </div>
+    <div>
+      <p class="foot-title">France Midi</p>
+      <ul>
+        ${U.footFM.map(([u, t]) => `<li><a href="${u}">${t}</a></li>`).join("")}${STEUN.url ? `
+        <li><a href="/steun/">${U.steunGids}</a></li>` : ""}
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">${U.appOffline}</a> ${STEUN.url ? `<a href="/steun/">${U.steunGids}</a> ` : ""}<a href="/over/">${U.overGids}</a> <a href="/privacy/">${U.privacy}</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
+</footer>`;
+}
+const catNaam = (c) => (TAAL === "nl" ? c.name : T.cats[c.slug].name);
+const catIntro = (c) => (TAAL === "nl" ? c.intro : T.cats[c.slug].intro);
 
 function layout({ title, description, canonical, body, scripts = [], crumbs = [] }) {
   const ogImg = ogBeeld(canonical, title, description, crumbs);
-  const fullTitle = title ? `${title} · France Midi Café` : "Leven in Frankrijk, helder uitgelegd | France Midi Café";
+  const nl = TAAL === "nl", U = T.ui || {};
+  const fullTitle = title ? `${title} · France Midi Café` : nl ? "Leven in Frankrijk, helder uitgelegd | France Midi Café" : T.titelHome;
   const crumbHtml = crumbs.length
-    ? `<nav class="crumbs wrap" aria-label="Kruimelpad"><a href="/">Home</a>${crumbs.map((c) => (c.href ? ` <span aria-hidden="true">›</span> <a href="${c.href}">${esc(c.name)}</a>` : ` <span aria-hidden="true">›</span> <span>${esc(c.name)}</span>`)).join("")}</nav>`
+    ? `<nav class="crumbs wrap" aria-label="${nl ? "Kruimelpad" : U.kruimel}"><a href="/">${nl ? "Home" : U.home}</a>${crumbs.map((c) => (c.href ? ` <span aria-hidden="true">›</span> <a href="${c.href}">${esc(c.name)}</a>` : ` <span aria-hidden="true">›</span> <span>${esc(c.name)}</span>`)).join("")}</nav>`
     : "";
   return `<!doctype html>
-<html lang="nl">
+<html lang="${TAAL}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${SITE}${metPrefix(canonical)}">
+<link rel="canonical" href="${SITE}${canon(canonical)}">
+<!--ALT-->
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0b1934">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="manifest" href="/manifest${nl ? "" : "-" + TAAL}.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FM Café">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILD_ID}">
@@ -116,8 +219,8 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <meta property="og:site_name" content="France Midi Café">
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:url" content="${SITE}${metPrefix(canonical)}">
-<meta property="og:locale" content="nl_BE">
+<meta property="og:url" content="${SITE}${canon(canonical)}">
+<meta property="og:locale" content="${T.ogLocale}">
 <meta property="og:image" content="${SITE}${ogImg}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -126,11 +229,11 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 </head>
 <body>
 <div class="tricolore" aria-hidden="true"></div>
-<a class="skip" href="#inhoud">Naar de inhoud</a>
+<a class="skip" href="#inhoud">${nl ? "Naar de inhoud" : U.naarInhoud}</a>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/" title="Naar de startpagina van France Midi Café"><img src="/assets/img/logo-cafe.svg" alt="France Midi Café" width="641" height="87"></a>
-    <nav class="links" aria-label="Hoofdmenu">
+    <a class="logo" href="/" title="${nl ? "Naar de startpagina van France Midi Café" : U.logoTitel}"><img src="/assets/img/logo-cafe.svg" alt="France Midi Café" width="641" height="87"></a>
+    ${nl ? `<nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
       <a href="/taal/leerpad/" class="nav-leerpad">Leerpad</a>
@@ -138,14 +241,19 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
       <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
     <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg…"></form>${STEUN.url ? `
-    <a class="nav-steun" href="/steun/" title="France Midi Café is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}
+    <a class="nav-steun" href="/steun/" title="France Midi Café is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}` : `<nav class="links" aria-label="${U.hoofdmenu}">
+      <a href="/#onderwerpen">${U.onderwerpen}</a>
+      <a href="/sos/" class="nav-sos" title="${U.sosTitel}">SOS</a>
+    </nav>
+    <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">${U.zoeken}</label><input id="q" name="q" type="search" placeholder="${U.zoekPlaceholder}"></form>${STEUN.url ? `
+    <a class="nav-steun" href="/steun/" title="${U.steunTitel}">${U.steunKnop}</a>` : ""}`}<!--TAALKIEZER-->
   </div>
 </header>
 ${crumbHtml}
 <main id="inhoud">
 ${body}
 </main>
-<footer class="foot">
+${nl ? `<footer class="foot">
   <div class="wrap foot-grid">
     <div>
       <a class="foot-fm" href="https://francemidi.com" title="Naar francemidi.com"><img class="foot-logo" src="/assets/img/logo-wit.svg" alt="France Midi" width="168" height="40"></a>
@@ -172,10 +280,10 @@ ${body}
     </div>
   </div>
   <div class="wrap foot-legal"><span>© ${new Date().getFullYear()} France Midi</span> <a href="/app/">📲 App &amp; offline</a> <a href="/community/">💡 Community</a> ${STEUN.url ? `<a href="/steun/">☕ Steun deze gids</a> ` : ""}<a href="/over/">Over deze gids</a> <a href="/nieuwsbrief/">Nieuwsbrief</a> <a href="/privacy/">Privacy</a> <a href="${FM}/mentions-legales.html">Mentions légales</a></div>
-</footer>
-<script src="/assets/js/config.js?v=${BUILD_ID}"></script>
+</footer>` : voetAnders()}
+${nl ? `<script src="/assets/js/config.js?v=${BUILD_ID}"></script>
 <script type="module" src="/assets/js/account.js?v=${BUILD_ID}"></script>
-<script type="module" src="/assets/js/nieuwsbrief.js?v=${BUILD_ID}"></script>
+<script type="module" src="/assets/js/nieuwsbrief.js?v=${BUILD_ID}"></script>` : `<script>window.WIF_T=${JSON.stringify(T.js).replace(/</g, "\\u003c")}</script>`}
 <script src="/assets/js/app.js?v=${BUILD_ID}" defer></script>
 ${scripts.map((s) => `<script type="module" src="${s}?v=${BUILD_ID}"></script>`).join("\n")}
 <script>try{if(!localStorage.getItem("wif_nocount"))navigator.sendBeacon("/api/v",JSON.stringify({h:location.hostname,p:location.pathname}))}catch(e){}</script>
@@ -186,10 +294,13 @@ ${scripts.map((s) => `<script type="module" src="${s}?v=${BUILD_ID}"></script>`)
 const BUILD_ID = Date.now().toString(36);
 
 // ---------- content ----------
-function loadArticles() {
+// Nederlands: content/<categorie>/<slug>.md. Vertalingen: vertaling/<taal>/<categorie>/<zelfde bestandsnaam>.md,
+// met in de frontmatter `slug:` voor het vertaalde adres (categorienamen komen uit i18n/<taal>.mjs).
+function loadArticles(taal = "nl") {
   const out = [];
+  ART_PADEN[taal] = new Map();
   for (const cat of CATEGORIES) {
-    const dir = path.join(ROOT, "content", cat.slug);
+    const dir = taal === "nl" ? path.join(ROOT, "content", cat.slug) : path.join(ROOT, "vertaling", taal, cat.slug);
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
       const { data, content } = matter(fs.readFileSync(path.join(dir, f), "utf8"));
@@ -199,10 +310,15 @@ function loadArticles() {
       // YAML leest "Tekst: meer tekst" als object en "112" als getal; maak er altijd tekst van.
       const asText = (x) => (x && typeof x === "object" ? Object.entries(x).map(([k, v]) => `${k}: ${v}`).join(", ") : String(x));
       for (const k of ["kort", "trefwoorden"]) if (Array.isArray(data[k])) data[k] = data[k].map(asText);
-      out.push({ ...data, cat, slug: f.replace(/\.md$/, ""), html: marked.parse(content), text: content });
+      const slug = f.replace(/\.md$/, "");
+      if (taal !== "nl") {
+        if (!fs.existsSync(path.join(ROOT, "content", cat.slug, f))) throw new Error(`vertaling/${taal}/${cat.slug}/${f}: geen Nederlands origineel met die naam`);
+        ART_PADEN[taal].set(`/${cat.slug}/${slug}/`, `/${TALEN[taal].cats[cat.slug].slug}/${data.slug || slug}/`);
+      }
+      out.push({ ...data, cat, slug, html: marked.parse(content), text: content });
     }
   }
-  return out.sort((a, b) => (a.volgorde ?? 99) - (b.volgorde ?? 99) || a.title.localeCompare(b.title, "nl"));
+  return out.sort((a, b) => (a.volgorde ?? 99) - (b.volgorde ?? 99) || a.title.localeCompare(b.title, taal));
 }
 
 // Nieuwsbriefblok (MailerLite via /api/nieuwsbrief). Toestemmingsvakje nooit vooraf aangevinkt.
@@ -232,56 +348,57 @@ function articlePage(a, siblings) {
   const body = `
 <article class="article wrap">
   <header class="article-head">
-    <p class="eyebrow"><a href="/${a.cat.slug}/">${a.cat.icon} ${a.cat.name}</a></p>
+    <p class="eyebrow"><a href="/${a.cat.slug}/">${a.cat.icon} ${catNaam(a.cat)}</a></p>
     <h1>${esc(a.title)}</h1>
     <p class="lead">${esc(a.description)}</p>
-    <p class="checked">✓ Gecontroleerd bij de officiële bronnen op <time datetime="${isoDate(a.gecontroleerd)}">${fmtDate(a.gecontroleerd)}</time></p>
+    <p class="checked">${TAAL === "nl" ? "✓ Gecontroleerd bij de officiële bronnen op" : T.ui.gecontroleerdOp} <time datetime="${isoDate(a.gecontroleerd)}">${fmtDate(a.gecontroleerd)}</time></p>
   </header>
   <div class="article-grid">
     <div class="prose">${a.html}</div>
     <aside class="side">
-      ${a.kort ? `<div class="box box-kort"><p class="box-title">In het kort</p><ul>${a.kort.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div>` : ""}
-      ${fm ? `<div class="box box-fm"><p class="box-title">Verder lezen op France Midi</p><ul>${fm}</ul></div>` : ""}
-      <div class="box"><p class="box-title">Officiële bronnen</p><ul class="bronnen">${bronnen}</ul></div>
-      ${more ? `<div class="box"><p class="box-title">Meer over ${a.cat.name.toLowerCase()}</p><ul>${more}</ul></div>` : ""}
-      ${steunBox}
+      ${a.kort ? `<div class="box box-kort"><p class="box-title">${TAAL === "nl" ? "In het kort" : T.ui.inHetKort}</p><ul>${a.kort.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div>` : ""}
+      ${fm ? `<div class="box box-fm"><p class="box-title">${TAAL === "nl" ? "Verder lezen op France Midi" : T.ui.verderFM}</p><ul>${fm}</ul></div>` : ""}
+      <div class="box"><p class="box-title">${TAAL === "nl" ? "Officiële bronnen" : T.ui.bronnen}</p><ul class="bronnen">${bronnen}</ul></div>
+      ${more ? `<div class="box"><p class="box-title">${TAAL === "nl" ? `Meer over ${a.cat.name.toLowerCase()}` : T.ui.meerOver(catNaam(a.cat))}</p><ul>${more}</ul></div>` : ""}
+      ${steunBox()}
     </aside>
   </div>
 </article>
-${STEUN.url ? `<div class="wrap"><p class="steun-balk">☕ <b>Had je iets aan dit artikel?</b> France Midi Café is gratis en zonder reclame. <a href="/steun/">Trakteer ons op een koffie</a></p></div>` : ""}
-<div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/" + a.slug)}</div>`;
+${STEUN.url ? `<div class="wrap">${TAAL === "nl" ? `<p class="steun-balk">☕ <b>Had je iets aan dit artikel?</b> France Midi Café is gratis en zonder reclame. <a href="/steun/">Trakteer ons op een koffie</a></p>` : T.ui.steunBalk}</div>` : ""}
+${TAAL === "nl" ? `<div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/" + a.slug)}</div>` : ""}`;
   return layout({
     title: a.title,
     description: a.description,
     canonical: `/${a.cat.slug}/${a.slug}/`,
     body,
-    crumbs: [{ name: a.cat.name, href: `/${a.cat.slug}/` }, { name: a.title }],
+    crumbs: [{ name: catNaam(a.cat), href: `/${a.cat.slug}/` }, { name: a.title }],
   });
 }
 
 function categoryPage(cat, items) {
   const body = `
 <section class="cat-head"><div class="wrap">
-  <p class="eyebrow">${cat.icon} Onderwerp</p>
-  <h1>${cat.name}</h1>
-  <p class="lead">${esc(cat.intro)}</p>
+  <p class="eyebrow">${cat.icon} ${TAAL === "nl" ? "Onderwerp" : T.ui.onderwerp}</p>
+  <h1>${catNaam(cat)}</h1>
+  <p class="lead">${esc(catIntro(cat))}</p>
 </div></section>
 ${cat.slug === "sos" ? sosCard() : ""}
 <section class="block"><div class="wrap">
   <div class="cards">
-    ${items.map((a) => `<a class="card" href="/${cat.slug}/${a.slug}/"><h2>${esc(a.title)}</h2><p>${esc(a.description)}</p><span class="card-meta">Gecontroleerd ${fmtDate(a.gecontroleerd)}</span></a>`).join("")}
+    ${items.map((a) => `<a class="card" href="/${cat.slug}/${a.slug}/"><h2>${esc(a.title)}</h2><p>${esc(a.description)}</p><span class="card-meta">${TAAL === "nl" ? "Gecontroleerd" : T.ui.gecontroleerd} ${fmtDate(a.gecontroleerd)}</span></a>`).join("")}
   </div>
 </div></section>`;
-  return layout({ title: cat.name, description: cat.intro, canonical: `/${cat.slug}/`, body, crumbs: [{ name: cat.name }] });
+  return layout({ title: catNaam(cat), description: catIntro(cat), canonical: `/${cat.slug}/`, body, crumbs: [{ name: catNaam(cat) }] });
 }
 
 function sosCard() {
   const n = readJSON("noodnummers.json");
+  const nl = TAAL === "nl";
   return `<section class="sos-band"><div class="wrap">
-  <p class="eyebrow" style="color:#fff">Bij nood: bel meteen</p>
-  <div class="sos-grid">${n.nood.map((x) => `<a class="sos-num" href="tel:${x.nummer.replace(/\s/g, "")}"><b>${x.nummer}</b><span>${esc(x.wat)}</span></a>`).join("")}</div>
-  <a class="sos-waar" href="/sos/waar-ben-ik/"><span aria-hidden="true">📍</span><span><b>Waar ben ik?</b> Toon je gps-positie en adres, en laat ze in het Frans voorlezen. Werkt ook zonder internet.</span></a>
-  <p class="sos-tip">Zeg eerst rustig: <em>« Je m'appelle …, j'habite à … »</em>, dan wat er gebeurd is. Vind je de woorden niet: bel 112, daar spreken ze vaak ook Engels.</p>
+  <p class="eyebrow" style="color:#fff">${nl ? "Bij nood: bel meteen" : T.ui.sosNood}</p>
+  <div class="sos-grid">${n.nood.map((x) => `<a class="sos-num" href="tel:${x.nummer.replace(/\s/g, "")}"><b>${x.nummer}</b><span>${esc(nl ? x.wat : T.nood[x.nummer])}</span></a>`).join("")}</div>
+  <a class="sos-waar" href="/sos/waar-ben-ik/"><span aria-hidden="true">📍</span>${nl ? `<span><b>Waar ben ik?</b> Toon je gps-positie en adres, en laat ze in het Frans voorlezen. Werkt ook zonder internet.</span>` : T.ui.sosWaar}</a>
+  <p class="sos-tip">${nl ? `Zeg eerst rustig: <em>« Je m'appelle …, j'habite à … »</em>, dan wat er gebeurd is. Vind je de woorden niet: bel 112, daar spreken ze vaak ook Engels.` : T.ui.sosTip}</p>
 </div></section>`;
 }
 
@@ -367,7 +484,10 @@ fs.mkdirSync(path.join(DIST, "data"), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, "data"))) fs.copyFileSync(path.join(ROOT, "data", f), path.join(DIST, "data", f));
 
 const articles = loadArticles();
+const VERTAALD = {};
+for (const t of Object.keys(TALEN)) if (t !== "nl") VERTAALD[t] = loadArticles(t);
 const urls = ["/", "/taal/", "/over/", "/mijn-lijst/"];
+const URLS = { nl: urls };
 // lastmod in de sitemap: voor artikels de controledatum (zodat Google ziet welke echt veranderden), anders de builddatum.
 const lastmods = {};
 
@@ -753,8 +873,74 @@ write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in Franc
 
 write("404.html", layout({ title: "Pagina niet gevonden", description: "Deze pagina bestaat niet.", canonical: "/404", body: `<section class="cat-head"><div class="wrap"><h1>Oeps, deze pagina bestaat niet</h1><p class="lead">Probeer de <a href="/">startpagina</a> of de zoekfunctie bovenaan.</p></div></section>` }));
 
+// ---------- andere talen ----------
+// Kleinere site: kennisbank, SOS, app, steun, over, privacy en zoeken. Geen taaltools (Frans leren),
+// nieuwsbrief, community of account: die bestaan (voorlopig) alleen in het Nederlands.
+for (const taal of Object.keys(VERTAALD)) {
+  TAAL = taal; PREFIX = "/" + taal; T = TALEN[taal];
+  const arts = VERTAALD[taal];
+  const lijst = (URLS[taal] = ["/"]);
+  const cats = CATEGORIES.filter((c) => arts.some((a) => a.cat.slug === c.slug));
+  const heeft = (k) => ART_PADEN[taal].has(k) || k === "/sos/waar-ben-ik/";
+  const sosLinks = T.homeLinks.filter(([k]) => heeft(k)).map(([k, tekst]) => `<a href="${k}">${esc(tekst)}</a>`).join("\n    ");
+  write("index.html", layout({
+    title: "",
+    description: T.homeOmschrijving,
+    canonical: "/",
+    body: T.home({ cats: cats.map((c) => ({ ...T.cats[c.slug], nlSlug: c.slug, icon: c.icon })), artikelsIn: (c) => T.ui.artikels(arts.filter((a) => a.cat.slug === c.nlSlug).length), esc, steun: !!STEUN.url, sosLinks }),
+  }));
+  for (const cat of cats) {
+    const items = arts.filter((a) => a.cat.slug === cat.slug);
+    write(`${cat.slug}/index.html`, categoryPage(cat, items));
+    lijst.push(`/${cat.slug}/`);
+    for (const a of items) {
+      write(`${cat.slug}/${a.slug}/index.html`, articlePage(a, items));
+      lijst.push(`/${cat.slug}/${a.slug}/`);
+      lastmods[`${taal}:/${cat.slug}/${a.slug}/`] = isoDate(a.gecontroleerd);
+    }
+  }
+  const pagina = (sleutel, p, extra = {}) => { write(sleutel.slice(1) + "index.html", layout({ ...p, canonical: sleutel, crumbs: [{ name: p.title }], ...extra })); };
+  pagina("/over/", T.over()); lijst.push("/over/");
+  pagina("/privacy/", T.privacy()); lijst.push("/privacy/");
+  if (STEUN.url) {
+    pagina("/steun/", T.steun({ esc, url: STEUN.url, ontvanger: STEUN.ontvanger })); lijst.push("/steun/");
+    const b = T.bedankt();
+    write("steun/bedankt/index.html", layout({ ...b, canonical: "/steun/bedankt/", crumbs: [{ name: T.steun({ esc, url: "", ontvanger: "" }).title, href: "/steun/" }, { name: b.title }] }).replace("<head>", '<head><meta name="robots" content="noindex">'));
+  }
+  pagina("/app/", T.app()); lijst.push("/app/");
+  {
+    const n = readJSON("noodnummers.json");
+    const nummers = n.nood.filter((x) => ["112", "15", "17", "18"].includes(x.nummer)).map((x) => ({ nummer: x.nummer, wat: T.nood[x.nummer] }));
+    const p = T.waarBenIk({ esc, nummers, fmtDate, gecontroleerd: n.gecontroleerd });
+    write("sos/waar-ben-ik/index.html", layout({ ...p, canonical: "/sos/waar-ben-ik/", scripts: ["/assets/js/waarbenik.js"], crumbs: [{ name: "SOS", href: "/sos/" }, { name: p.title.split("?")[0] + "?" }] }));
+    lijst.push("/sos/waar-ben-ik/");
+  }
+  write(`zoek-index-${taal}.json`, JSON.stringify(arts.map((a) => ({ t: a.title, d: a.description, u: `/${taal}${ART_PADEN[taal].get(`/${a.cat.slug}/${a.slug}/`)}`, c: T.cats[a.cat.slug].name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
+  { const z = T.zoeken(); write("zoeken/index.html", layout({ ...z, canonical: "/zoeken/", crumbs: [{ name: z.title }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>${z.title}</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` })); }
+  write(`manifest-${taal}.webmanifest`, JSON.stringify({
+    name: "France Midi Café", short_name: "FM Café", description: T.slogan, id: `/${taal}/`, start_url: `/${taal}/?bron=app`, scope: "/",
+    display: "standalone", background_color: "#fbf6ee", theme_color: "#0b1934", lang: taal, dir: "ltr", categories: ["education", "travel", "reference"],
+    icons: [
+      { src: "/assets/img/icon-192.png", sizes: "192x192", type: "image/png" },
+      { src: "/assets/img/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/assets/img/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ],
+  }, null, 1));
+}
+TAAL = "nl"; PREFIX = "/nl"; T = TALEN.nl;
+
+// Alle verzamelde pagina's wegschrijven (links per taal, hreflang, taalkiezer).
+for (const p of UIT) afwerken(p);
+
+// Sitemap: alle live talen, met hreflang-verwijzingen tussen de vertalingen.
 const today = isoDate(new Date());
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${PREFIX}${u}</loc><lastmod>${lastmods[u] || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+const meerTalig = LIVE.length > 1;
+const sitemapRegels = LIVE.flatMap((t) => URLS[t].map((u) => {
+  const alt = meerTalig ? talenVan(u, t).filter((x) => TALEN[x].live) : [];
+  const links = alt.length > 1 ? alt.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}/${x}${vertaalPad(x, u)}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>` : "";
+  return `  <url><loc>${SITE}/${t}${vertaalPad(t, u)}</loc><lastmod>${lastmods[t === "nl" ? u : `${t}:${u}`] || today}</lastmod>${links}</url>`;
+}));
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${meerTalig ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ""}>\n${sitemapRegels.join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
 
