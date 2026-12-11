@@ -1,6 +1,6 @@
-# woneninfrankrijk.fr
+# France Midi Café (cafe.francemidi.com)
 
-Praktische Nederlandstalige kennisbank over leven in Frankrijk (huis, administratie, gezondheid, dagelijks leven, vervoer, werk, onderwijs, SOS) plus taaltools (woordenboek, praktijkzinnen, werkwoorden, le/la-quiz). Aanvulling op [francemidi.com](https://francemidi.com).
+Vroeger woneninfrankrijk.fr (dat domein stuurt nu door). Praktische kennisbank over leven in Frankrijk (huis, administratie, gezondheid, dagelijks leven, vervoer, werk, onderwijs, SOS) plus taaltools (woordenboek, praktijkzinnen, werkwoorden, le/la-quiz). Aanvulling op [francemidi.com](https://francemidi.com).
 
 ## Hoe het in elkaar zit
 

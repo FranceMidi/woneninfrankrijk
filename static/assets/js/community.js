@@ -33,7 +33,7 @@ function kaart(v, { stemknop = false, beheer = false } = {}) {
   const knop = stemknop
     ? user
       ? `<button type="button" class="cm-stemknop${v.mijn_stem ? " gestemd" : ""}" data-stem="${v.mijn_stem ? "uit" : "aan"}" aria-pressed="${v.mijn_stem}"><span aria-hidden="true">▲</span><b>${v.stemmen}</b><small>${v.mijn_stem ? "Gestemd" : "Stem"}</small></button>`
-      : `<a class="cm-stemknop" href="/mijn-lijst/" data-login title="Log in om te stemmen"><span aria-hidden="true">▲</span><b>${v.stemmen}</b><small>Stem</small></a>`
+      : `<a class="cm-stemknop" href="/nl/mijn-lijst/" data-login title="Log in om te stemmen"><span aria-hidden="true">▲</span><b>${v.stemmen}</b><small>Stem</small></a>`
     : "";
   return `<article class="cm-kaart" data-id="${v.id}">
     ${knop}
@@ -112,7 +112,7 @@ async function laad() {
 
 function formulier() {
   if (!user) {
-    el.form.innerHTML = `<p><b>Heb je een idee?</b> Log in om iets voor te stellen of te stemmen. Dat gaat met Google of met een link per e-mail, zonder wachtwoord.</p><p><a class="btn btn-rouge" href="/mijn-lijst/" data-login>Inloggen</a></p>`;
+    el.form.innerHTML = `<p><b>Heb je een idee?</b> Log in om iets voor te stellen of te stemmen. Dat gaat met Google of met een link per e-mail, zonder wachtwoord.</p><p><a class="btn btn-rouge" href="/nl/mijn-lijst/" data-login>Inloggen</a></p>`;
     return;
   }
   el.form.innerHTML = `<form data-voorstel>
@@ -130,7 +130,7 @@ function formulier() {
 
 document.addEventListener("click", async (e) => {
   // Inloggen gebeurt op /mijn-lijst/; daarna sturen we je hierheen terug.
-  if (e.target.closest("[data-login]")) localStorage.setItem("wif-terug", "/community/");
+  if (e.target.closest("[data-login]")) localStorage.setItem("wif-terug", "/nl/community/");
 
   const f = e.target.closest("#cm-filter [data-soort]");
   if (f) {
@@ -200,7 +200,7 @@ document.addEventListener("submit", async (e) => {
     const mail = bh.querySelector("input").value.trim();
     const { data, error } = await sb.rpc("community_beheerder_toevoegen", { mail });
     if (error) { melding("Toevoegen lukte niet.", "fout"); return; }
-    if (data === "geen_account") { melding(`Er is nog geen account met ${mail}. Laat die persoon eerst één keer inloggen op woneninfrankrijk.fr/mijn-lijst/.`, "fout"); return; }
+    if (data === "geen_account") { melding(`Er is nog geen account met ${mail}. Laat die persoon eerst één keer inloggen op cafe.francemidi.com/nl/mijn-lijst/.`, "fout"); return; }
     bh.reset(); melding(`${mail} is nu beheerder.`);
     return laadBeheerders();
   }

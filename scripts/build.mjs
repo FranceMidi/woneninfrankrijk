@@ -1,4 +1,4 @@
-// Bouwt woneninfrankrijk.fr: van content/ (Markdown) en data/ (JSON) naar dist/.
+// Bouwt France Midi Café (cafe.francemidi.com, vroeger woneninfrankrijk.fr): van content/ (Markdown) en data/ (JSON) naar dist/.
 // Gebruik: npm run build  →  Cloudflare Workers publiceert de map dist/ (zie wrangler.jsonc).
 import fs from "node:fs";
 import path from "node:path";
@@ -7,7 +7,13 @@ import { marked } from "marked";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(ROOT, "dist");
-const SITE = "https://woneninfrankrijk.fr";
+const SITE = "https://cafe.francemidi.com";
+// Taal van deze build. Alle pagina's staan onder /nl/; gedeelde bestanden (assets, data, audio,
+// deelkaarten…) blijven bovenaan. Later komen /fr/, /en/ en /de/ erbij.
+const TAAL = "nl";
+const PREFIX = "/" + TAAL;
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest\.webmanifest|offline-lijst\.json|zoek-index\.json|sitemap\.xml|robots\.txt|404\.html|__wif)/;
+const metPrefix = (u) => (u.startsWith("/") && !u.startsWith("//") && !GEDEELD.test(u) && !u.startsWith(PREFIX + "/") ? PREFIX + u : u);
 const FM = "https://francemidi.com";
 const STEUN = JSON.parse(fs.readFileSync(new URL("../data/steun.json", import.meta.url), "utf8"));
 const steunBox = STEUN.url ? `<div class="box box-steun"><p class="box-title">☕ Steun deze gids</p><p>Alles hier is gratis en zonder reclame. Een kleine bijdrage helpt om dat zo te houden.</p><p><a class="btn btn-rouge" href="/steun/">Trakteer ons op een koffie</a></p></div>` : "";
@@ -40,14 +46,19 @@ const TOOLS = [
 // ---------- helpers ----------
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const write = (rel, html) => {
-  const file = path.join(DIST, rel);
+  const isHtml = rel.endsWith(".html");
+  const file = path.join(DIST, isHtml && rel !== "404.html" ? path.join(TAAL, rel) : rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, rel.endsWith(".html") ? externeLinks(html) : html);
+  fs.writeFileSync(file, isHtml ? externeLinks(linksMetPrefix(html)) : html);
 };
+// Interne links (href, src, action) naar pagina's krijgen /nl ervoor; gedeelde bestanden niet.
+function linksMetPrefix(html) {
+  return html.replace(/\b(href|src|action)="(\/[^"]*)"/g, (m, attr, url) => `${attr}="${metPrefix(url)}"`);
+}
 // Links naar andere sites (France Midi, officiële bronnen…) openen in een nieuw venster.
 function externeLinks(html) {
   return html.replace(/<a\s([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>/g, (m, voor, url, na) => {
-    if (/^https?:\/\/(www\.)?woneninfrankrijk\.fr(\/|$)/.test(url) || /\btarget=/.test(voor + na)) return m;
+    if (/^https?:\/\/((www\.)?woneninfrankrijk\.fr|cafe\.francemidi\.com)(\/|$)/.test(url) || /\btarget=/.test(voor + na)) return m;
     const attrs = (voor + na).replace(/\s*rel="[^"]*"/, "");
     return `<a ${attrs.trim() ? attrs.trim() + " " : ""}href="${url}" target="_blank" rel="noopener">`;
   });
@@ -72,7 +83,7 @@ function ogBeeld(canonical, title, description, crumbs) {
   const naam = canonical === "/" ? "algemeen" : canonical.replace(/^\/|\/$/g, "") || "algemeen";
   // links = terracotta kolom (categorie), title = grote titel rechts
   const kaart = canonical === "/"
-    ? { cat: "Wonen in Frankrijk", title: "Het Franse dagelijkse leven helder uitgelegd" }
+    ? { cat: "France Midi Café", title: "Leven in Frankrijk, helder uitgelegd" }
     : crumbs.length > 1 ? { cat: crumbs[0].name, title } : { cat: title, title: description };
   if (!canonical.startsWith("/404")) DEELKAARTEN.push({ file: `${naam}.png`, ...kaart });
   const bestaat = fs.existsSync(path.join(ROOT, "static/og", `${naam}.png`));
@@ -81,7 +92,7 @@ function ogBeeld(canonical, title, description, crumbs) {
 
 function layout({ title, description, canonical, body, scripts = [], crumbs = [] }) {
   const ogImg = ogBeeld(canonical, title, description, crumbs);
-  const fullTitle = title ? `${title} · Wonen in Frankrijk` : "Wonen in Frankrijk · praktische gids voor Nederlandstaligen";
+  const fullTitle = title ? `${title} · France Midi Café` : "Leven in Frankrijk, helder uitgelegd | France Midi Café";
   const crumbHtml = crumbs.length
     ? `<nav class="crumbs wrap" aria-label="Kruimelpad"><a href="/">Home</a>${crumbs.map((c) => (c.href ? ` <span aria-hidden="true">›</span> <a href="${c.href}">${esc(c.name)}</a>` : ` <span aria-hidden="true">›</span> <span>${esc(c.name)}</span>`)).join("")}</nav>`
     : "";
@@ -92,25 +103,25 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${SITE}${canonical}">
+<link rel="canonical" href="${SITE}${metPrefix(canonical)}">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<meta name="theme-color" content="#c8643b">
+<meta name="theme-color" content="#0b1934">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Wonen in FR">
+<meta name="apple-mobile-web-app-title" content="FM Café">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILD_ID}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Wonen in Frankrijk">
+<meta property="og:site_name" content="France Midi Café">
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:url" content="${SITE}${canonical}">
+<meta property="og:url" content="${SITE}${metPrefix(canonical)}">
 <meta property="og:locale" content="nl_BE">
 <meta property="og:image" content="${SITE}${ogImg}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(title || "Wonen in Frankrijk")}">
+<meta property="og:image:alt" content="${esc(title || "France Midi Café")}">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -118,7 +129,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/" title="Naar de startpagina van Wonen in Frankrijk"><img src="/assets/img/logo-wonen.svg" alt="France Midi: Wonen in Frankrijk" width="640" height="152"></a>
+    <a class="logo" href="/" title="Naar de startpagina van France Midi Café"><img src="/assets/img/logo-cafe.svg" alt="France Midi Café" width="641" height="87"></a>
     <nav class="links" aria-label="Hoofdmenu">
       <a href="/#onderwerpen">Onderwerpen</a>
       <a href="/taal/">Frans leren</a>
@@ -127,7 +138,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
       <a href="/mijn-lijst/" class="nav-account" data-account-link title="Inloggen om je bewaarde woorden op al je toestellen te zien"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Inloggen</span></a>
     </nav>
     <form class="search" action="/zoeken/" role="search"><label class="sr" for="q">Zoeken</label><input id="q" name="q" type="search" placeholder="Zoek: carte vitale, borg…"></form>${STEUN.url ? `
-    <a class="nav-steun" href="/steun/" title="Wonen in Frankrijk is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}
+    <a class="nav-steun" href="/steun/" title="France Midi Café is gratis. Steun de gids met een koffie.">☕ Steun</a>` : ""}
   </div>
 </header>
 ${crumbHtml}
@@ -206,7 +217,7 @@ function nieuwsbrief(bron, { titel = "Blijf op de hoogte", tekst = "Ongeveer é�
       <input class="nb-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn-rouge" type="submit">Inschrijven</button>
     </div>
-    <label class="nb-ok"><input type="checkbox" name="toestemming" required><span>Ja, stuur me de nieuwsbrief van Wonen in Frankrijk en France Midi, met tips en af en toe een aanbod. Uitschrijven kan met één klik onderaan elke mail. Lees ons <a href="/privacy/">privacybeleid</a>.</span></label>
+    <label class="nb-ok"><input type="checkbox" name="toestemming" required><span>Ja, stuur me de nieuwsbrief van France Midi, met tips en af en toe een aanbod. Uitschrijven kan met één klik onderaan elke mail. Lees ons <a href="/privacy/">privacybeleid</a>.</span></label>
     <p class="nb-msg" aria-live="polite"></p>
   </form>
 </div></section>`;
@@ -237,7 +248,7 @@ function articlePage(a, siblings) {
     </aside>
   </div>
 </article>
-${STEUN.url ? `<div class="wrap"><p class="steun-balk">☕ <b>Had je iets aan dit artikel?</b> Wonen in Frankrijk is gratis en zonder reclame. <a href="/steun/">Trakteer ons op een koffie</a></p></div>` : ""}
+${STEUN.url ? `<div class="wrap"><p class="steun-balk">☕ <b>Had je iets aan dit artikel?</b> France Midi Café is gratis en zonder reclame. <a href="/steun/">Trakteer ons op een koffie</a></p></div>` : ""}
 <div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/" + a.slug)}</div>`;
   return layout({
     title: a.title,
@@ -279,7 +290,7 @@ function homePage(articles) {
   const body = `
 <section class="hero"><div class="wrap hero-grid">
   <div>
-    <p class="eyebrow" style="color:#ff9ea2">Praktische gids · in het Nederlands</p>
+    <p class="eyebrow" style="color:#ff9ea2">Wegwijs in Frankrijk · in het Nederlands</p>
     <h1>Het Franse dagelijkse leven, <em>helder uitgelegd.</em></h1>
     <p class="lead">Van je carte Vitale tot de borg van je huurhuis en de juiste zin aan het loket van de mairie. Geschreven door Koenraad en Bieke, Vlamingen in de Gard sinds 2016, en altijd nagekeken bij de officiële Franse bronnen.</p>
     <div class="ctas"><a class="btn btn-rouge" href="#onderwerpen">Bekijk de onderwerpen</a><a class="btn btn-line-light" href="/taal/">Frans oefenen</a></div>
@@ -331,7 +342,7 @@ function homePage(articles) {
     <a class="btn btn-line" href="${FM}/gids-micro-entreprise/">Gratis gids micro-entreprise</a>
   </div>
 </div></section>`;
-  return layout({ title: "", description: "Praktische Nederlandstalige gids over wonen en leven in Frankrijk: administratie, huis, zorg, vervoer, werk en SOS, plus woordenboek en taaltools.", canonical: "/", body });
+  return layout({ title: "", description: "Wegwijs in Frankrijk. Papieren, gezondheid, je huis en Frans leren: praktische uitleg, nagekeken bij de officiële bronnen, en een community voor al je vragen.", canonical: "/", body });
 }
 
 // ---------- taal ----------
@@ -416,13 +427,13 @@ const lidwoord = (w) => w.lw ?? (/^[aeiouhéèêâîôû]/i.test(w.fr) ? "l'" : 
 }
 THEMAKAARTEN.forEach((t, idx) => {
   const vorige = THEMAKAARTEN[idx - 1], volgende = THEMAKAARTEN[idx + 1];
-  const deel = encodeURIComponent(`Handig als je in Frankrijk woont: de Franse themakaart "${t.titel}" met tekeningen en uitspraak ${SITE}/taal/themakaarten/${t.id}/`);
+  const deel = encodeURIComponent(`Handig als je in Frankrijk woont: de Franse themakaart "${t.titel}" met tekeningen en uitspraak ${SITE}${PREFIX}/taal/themakaarten/${t.id}/`);
   const body = `
 <section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/themakaarten/">🗂️ Themakaarten</a></p><h1>${t.icoon} ${esc(t.titel)}</h1><p class="lead">${esc(t.intro)}</p>
 <div class="tk-nav">${vorige ? `<a class="btn btn-line btn-small" href="/taal/themakaarten/${vorige.id}/">← ${esc(vorige.titel)}</a>` : ""}<a class="btn btn-line btn-small" href="/taal/themakaarten/">Alle kaarten</a>${volgende ? `<a class="btn btn-line btn-small" href="/taal/themakaarten/${volgende.id}/">${esc(volgende.titel)} →</a>` : ""}<button class="btn btn-rouge btn-small" type="button" data-overhoor>🎯 Snel overhoren</button></div></div></section>
 <section class="block"><div class="wrap" id="themakaart" data-id="${t.id}">
   <div class="tk-quiz" data-quiz hidden></div>
-  <p class="tk-printtitel"><b>${esc(t.titel)}</b> · <i lang="fr">${esc(t.fr)}</i> · le = blauw, la = rood · woneninfrankrijk.fr</p>
+  <p class="tk-printtitel"><b>${esc(t.titel)}</b> · <i lang="fr">${esc(t.fr)}</i> · le = blauw, la = rood · cafe.francemidi.com</p>
   <div class="tk-kaarten">${t.woorden.map((w) => `
     <article class="tk-kaart">
       <div class="tk-knoppen"><button class="icon-btn" type="button" data-bewaar="${esc(JSON.stringify({ fr: w.fr, nl: w.nl, g: w.g }))}" aria-pressed="false" aria-label="Bewaar ${esc(w.fr)} in Mijn woorden">☆</button><button class="icon-btn" type="button" data-say="${esc(lidwoord(w) + w.fr)}" aria-label="Luister">🔊</button></div>
@@ -506,11 +517,11 @@ write("mijn-lijst/index.html", layout({
 
 write("over/index.html", layout({
   title: "Over deze gids",
-  description: "Wie schrijft Wonen in Frankrijk en hoe we de informatie controleren.",
+  description: "Wie schrijft France Midi Café en hoe we de informatie controleren.",
   canonical: "/over/",
   crumbs: [{ name: "Over deze gids" }],
   body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Over ons</p><h1>Over deze gids</h1></header><div class="prose narrow">
-<p>Wonen in Frankrijk is de praktische gids van <a href="${FM}/">France Midi</a>. Wij zijn Koenraad en Bieke, een Vlaams koppel dat in 2016 naar de Gard verhuisde. Wat we hier schrijven, hebben we meestal zelf meegemaakt: de eerste aangifte bij de belastingen, wachten op een carte Vitale, een Belgische auto die een Franse nummerplaat moest krijgen.</p>
+<p>France Midi Café is de praktische gids van <a href="${FM}/">France Midi</a> voor het dagelijkse leven in Frankrijk. Zoals in het café van het dorp kan je hier terecht om te vragen hoe alles werkt. Wij zijn Koenraad en Bieke, een Vlaams koppel dat in 2016 naar de Gard verhuisde. Wat we hier schrijven, hebben we meestal zelf meegemaakt: de eerste aangifte bij de belastingen, wachten op een carte Vitale, een Belgische auto die een Franse nummerplaat moest krijgen.</p>
 <h2>Hoe we werken</h2>
 <ul><li>Elke pagina controleren we bij de officiële Franse bronnen: service-public.fr, impots.gouv.fr, ameli.fr en de sites van de ministeries. De datum van die controle staat bovenaan.</li><li>We schrijven alles zelf, in gewone taal. Waar een Frans woord belangrijk is (omdat je het op een formulier of aan het loket tegenkomt), zetten we het erbij.</li><li>Regels veranderen. Zie je iets dat niet meer klopt? Laat het ons weten via <a href="${FM}/">francemidi.com</a>.</li></ul>
 <h2>Wat deze gids niet is</h2>
@@ -533,26 +544,26 @@ urls.push("/budget/");
 
 write("nieuwsbrief/index.html", layout({
   title: "Nieuwsbrief",
-  description: "Schrijf je in op de nieuwsbrief van Wonen in Frankrijk: nieuwe gidsen, regelwijzigingen en tips uit de Gard.",
+  description: "Schrijf je in op de nieuwsbrief van France Midi Café: nieuwe gidsen, regelwijzigingen en tips uit de Gard.",
   canonical: "/nieuwsbrief/",
   crumbs: [{ name: "Nieuwsbrief" }],
-  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">✉️ Nieuwsbrief</p><h1>De nieuwsbrief van Wonen in Frankrijk</h1><p class="lead">Franse regels veranderen voortdurend. Wij volgen ze op en sturen je ongeveer één keer per maand wat je moet weten, in gewone taal.</p></div></section>
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">✉️ Nieuwsbrief</p><h1>De nieuwsbrief van France Midi Café</h1><p class="lead">Franse regels veranderen voortdurend. Wij volgen ze op en sturen je ongeveer één keer per maand wat je moet weten, in gewone taal.</p></div></section>
 <section class="block"><div class="wrap">${nieuwsbrief("nieuwsbrief-pagina", { titel: "Schrijf je gratis in" })}</div></section>`,
 }));
 urls.push("/nieuwsbrief/");
 
 write("privacy/index.html", layout({
   title: "Privacy",
-  description: "Welke gegevens Wonen in Frankrijk bewaart, waarom, en hoe je ze laat wissen.",
+  description: "Welke gegevens France Midi Café bewaart, waarom, en hoe je ze laat wissen.",
   canonical: "/privacy/",
   crumbs: [{ name: "Privacy" }],
-  body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Privacy</p><h1>Privacybeleid</h1><p class="lead">Wonen in Frankrijk is een gids van France Midi. We verzamelen zo weinig mogelijk gegevens, en nooit zonder dat je het weet.</p></header><div class="prose narrow">
+  body: `<article class="article wrap"><header class="article-head"><p class="eyebrow">Privacy</p><h1>Privacybeleid</h1><p class="lead">France Midi Café is een gids van France Midi. We verzamelen zo weinig mogelijk gegevens, en nooit zonder dat je het weet.</p></header><div class="prose narrow">
 <h2>Wie is verantwoordelijk?</h2>
 <p>France Midi (Koenraad en Bieke), Cardet, Gard. De wettelijke gegevens staan in de <a href="${FM}/mentions-legales.html">mentions légales</a> van France Midi. Vragen over je gegevens: <a href="mailto:bonjour@francemidi.com">bonjour@francemidi.com</a>.</p>
 <h2>Nieuwsbrief</h2>
 <ul>
 <li><b>Wat:</b> je e-mailadres, je voornaam als je die invult, de pagina waar je je inschreef, het tijdstip en je IP-adres als bewijs van je toestemming.</li>
-<li><b>Waarom:</b> om je de nieuwsbrief van Wonen in Frankrijk en France Midi te sturen, met tips en af en toe een aanbod van onze diensten. De rechtsgrond is je <b>toestemming</b>: je vinkt zelf het vakje aan.</li>
+<li><b>Waarom:</b> om je de nieuwsbrief van France Midi te sturen, met tips en af en toe een aanbod van onze diensten. De rechtsgrond is je <b>toestemming</b>: je vinkt zelf het vakje aan.</li>
 <li><b>Waar:</b> bij MailerLite, onze verzenddienst, een bedrijf gevestigd in de Europese Unie. We verkopen of delen je adres met niemand anders.</li>
 <li><b>Hoe lang:</b> tot je je uitschrijft. Daarna wissen we je gegevens, behalve wat we wettelijk moeten bewaren als bewijs van je eerdere toestemming.</li>
 <li><b>Uitschrijven:</b> met één klik onderaan elke mail, of met een mailtje aan ons.</li>
@@ -576,10 +587,10 @@ urls.push("/privacy/");
 if (STEUN.url) {
   write("steun/index.html", layout({
     title: "Steun deze gids",
-    description: "Wonen in Frankrijk is gratis en blijft gratis. Met een kleine bijdrage help je de site, de app en de themakaarten draaiende te houden.",
+    description: "France Midi Café is gratis en blijft gratis. Met een kleine bijdrage help je de site, de app en de themakaarten draaiende te houden.",
     canonical: "/steun/",
     crumbs: [{ name: "Steun deze gids" }],
-    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Vrijwillig</p><h1>Steun deze gids</h1><p class="lead">Alles op Wonen in Frankrijk is gratis en blijft gratis: de artikels, het woordenboek, het leerpad, de themakaarten en de offline app. Geen reclame, geen betaalmuur.</p></div></section>
+    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Vrijwillig</p><h1>Steun deze gids</h1><p class="lead">Alles in France Midi Café is gratis en blijft gratis: de artikels, het woordenboek, het leerpad, de themakaarten en de offline app. Geen reclame, geen betaalmuur.</p></div></section>
 <section class="block"><div class="wrap steun">
   <div class="steun-tekst">
     <h2>Wat kost het om dit te maken?</h2>
@@ -599,10 +610,10 @@ if (STEUN.url) {
   // bedankpagina: Stripe stuurt hierheen na betaling (niet in de sitemap, noindex)
   write("steun/bedankt/index.html", layout({
     title: "Merci beaucoup !",
-    description: "Bedankt voor je bijdrage aan Wonen in Frankrijk.",
+    description: "Bedankt voor je bijdrage aan France Midi Café.",
     canonical: "/steun/bedankt/",
     crumbs: [{ name: "Steun deze gids", href: "/steun/" }, { name: "Bedankt" }],
-    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Merci</p><h1>Merci beaucoup !</h1><p class="lead">Je bijdrage is goed aangekomen. Daarmee houden we Wonen in Frankrijk gratis voor iedereen. Je krijgt van Stripe een ontvangstbewijs per e-mail.</p><p><a class="btn btn-rouge" href="/">Terug naar de gids</a> <a class="btn btn-line" href="/taal/themakaarten/">Naar de themakaarten</a></p></div></section>`,
+    body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">☕ Merci</p><h1>Merci beaucoup !</h1><p class="lead">Je bijdrage is goed aangekomen. Daarmee houden we France Midi Café gratis voor iedereen. Je krijgt van Stripe een ontvangstbewijs per e-mail.</p><p><a class="btn btn-rouge" href="/">Terug naar de gids</a> <a class="btn btn-line" href="/taal/themakaarten/">Naar de themakaarten</a></p></div></section>`,
   }).replace("<head>", '<head><meta name="robots" content="noindex">'));
 }
 
@@ -610,7 +621,7 @@ if (STEUN.url) {
 const WOORDEN_TOTAAL = readJSON("woorden.json").length + readJSON("zinnen.json").reduce((n, g) => n + g.zinnen.length, 0);
 write("app/index.html", layout({
   title: "De app: ook offline, zonder internet",
-  description: "Installeer Wonen in Frankrijk als gratis app op je gsm. Woordenboek, praktijkzinnen, SOS en alle artikels werken dan ook zonder internet: in de kelder, in de bouwmarkt of in de bergen.",
+  description: "Installeer France Midi Café als gratis app op je gsm. Woordenboek, praktijkzinnen, SOS en alle artikels werken dan ook zonder internet: in de kelder, in de bouwmarkt of in de bergen.",
   canonical: "/app/",
   crumbs: [{ name: "App & offline" }],
   body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">📲 Gratis app</p><h1>Werkt overal, ook zonder internet</h1><p class="lead">Ideaal in de kelder, in de bouwmarkt of in de Cevennen zonder 4G. Bewaar alles op je toestel en installeer de app op je beginscherm. Geen account nodig, geen app store nodig.</p></div></section>
@@ -632,7 +643,7 @@ write("app/index.html", layout({
   </div>
   <div class="app-kaart" id="app-install">
     <h2 id="installeren">Installeer de app</h2>
-    <p>Dan staat Wonen in Frankrijk als icoon op je beginscherm en opent het zonder adresbalk, net als een gewone app.</p>
+    <p>Dan staat France Midi Café als icoon op je beginscherm en opent het zonder adresbalk, net als een gewone app.</p>
     <p><button class="btn btn-rouge" type="button" data-installeer hidden>📲 Installeer de app</button></p>
     <div id="installeren-uitleg">
       <details data-android open><summary><b>Android (Chrome, Samsung Internet)</b></summary><ol><li>Tik op de knop hierboven, of open het menu ⋮ rechtsboven.</li><li>Kies <b>App installeren</b> of <b>Toevoegen aan startscherm</b>.</li></ol></details>
@@ -648,7 +659,7 @@ urls.push("/app/");
 // Geen datums en geen aankondigingen: de roadmap toont alleen wat in de maak en wat klaar is.
 write("community/index.html", layout({
   title: "Community: stel voor en stem mee",
-  description: "Welke themakaart, welke woorden of welk onderwerp wil jij op Wonen in Frankrijk? Doe een voorstel, stem op dat van anderen en verdien punten.",
+  description: "Welke themakaart, welke woorden of welk onderwerp wil jij in France Midi Café? Doe een voorstel, stem op dat van anderen en verdien punten.",
   canonical: "/community/",
   crumbs: [{ name: "Community" }],
   scripts: ["/assets/js/community.js"],
@@ -737,13 +748,13 @@ urls.push("/community/");
 }
 
 // Zoekindex + zoekpagina
-write("zoek-index.json", JSON.stringify(articles.map((a) => ({ t: a.title, d: a.description, u: `/${a.cat.slug}/${a.slug}/`, c: a.cat.name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
-write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in Wonen in Frankrijk.", canonical: "/zoeken/", crumbs: [{ name: "Zoeken" }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>Zoeken</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` }));
+write("zoek-index.json", JSON.stringify(articles.map((a) => ({ t: a.title, d: a.description, u: `${PREFIX}/${a.cat.slug}/${a.slug}/`, c: a.cat.name, k: (a.trefwoorden || []).join(" ") + " " + a.text.replace(/[#*_>\[\]()`-]/g, " ").slice(0, 4000) }))));
+write("zoeken/index.html", layout({ title: "Zoeken", description: "Zoek in France Midi Café.", canonical: "/zoeken/", crumbs: [{ name: "Zoeken" }], scripts: ["/assets/js/zoeken.js"], body: `<section class="cat-head"><div class="wrap"><h1>Zoeken</h1></div></section><section class="block"><div class="wrap"><div id="zoekresultaten" class="tool-app"></div></div></section>` }));
 
 write("404.html", layout({ title: "Pagina niet gevonden", description: "Deze pagina bestaat niet.", canonical: "/404", body: `<section class="cat-head"><div class="wrap"><h1>Oeps, deze pagina bestaat niet</h1><p class="lead">Probeer de <a href="/">startpagina</a> of de zoekfunctie bovenaan.</p></div></section>` }));
 
 const today = isoDate(new Date());
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmods[u] || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${PREFIX}${u}</loc><lastmod>${lastmods[u] || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
 
@@ -751,8 +762,8 @@ write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 // Wat de app bewaart: "kern" meteen (taaltools, SOS, startpagina), "paginas" en "audio" op vraag (/app/).
 const alleBestanden = (dir, base = "") => fs.readdirSync(path.join(DIST, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? alleBestanden(path.join(dir, e.name), `${base}/${e.name}`) : [`${base}/${e.name}`]));
 const paginaUrl = (f) => f.replace(/index\.html$/, "");
-const htmlPaginas = alleBestanden("").filter((f) => f.endsWith(".html") && !f.startsWith("/404")).map(paginaUrl);
-const isKern = (u) => u === "/" || /^\/(taal|sos|app|mijn-lijst|zoeken|budget)\//.test(u);
+const htmlPaginas = alleBestanden(TAAL).map((f) => PREFIX + f).filter((f) => f.endsWith(".html")).map(paginaUrl);
+const isKern = (u) => u === PREFIX + "/" || new RegExp(`^${PREFIX}/(taal|sos|app|mijn-lijst|zoeken|budget)/`).test(u);
 const statisch = [
   ...alleBestanden("assets").map((f) => "/assets" + f),
   ...alleBestanden("data").map((f) => "/data" + f),
@@ -761,7 +772,7 @@ const statisch = [
 ];
 const audio = alleBestanden("audio").map((f) => "/audio" + f);
 const grootte = (lst) => lst.reduce((n, u) => n + fs.statSync(path.join(DIST, u.endsWith("/") ? u + "index.html" : u)).size, 0) / 1048576;
-const artikelUrls = articles.map((a) => `/${a.cat.slug}/${a.slug}/`);
+const artikelUrls = articles.map((a) => `${PREFIX}/${a.cat.slug}/${a.slug}/`);
 const offline = {
   versie: BUILD_ID,
   kern: [...statisch, ...htmlPaginas.filter(isKern)],
@@ -773,15 +784,15 @@ const offline = {
 write("offline-lijst.json", JSON.stringify(offline));
 write("sw.js", `const VERSIE = ${JSON.stringify(BUILD_ID)};\n` + fs.readFileSync(path.join(ROOT, "scripts/sw-template.js"), "utf8"));
 write("manifest.webmanifest", JSON.stringify({
-  name: "Wonen in Frankrijk",
-  short_name: "Wonen in FR",
+  name: "France Midi Café",
+  short_name: "FM Café",
   description: "Praktische gids en Frans voor het dagelijkse leven in Frankrijk, ook offline.",
   id: "/",
-  start_url: "/?bron=app",
+  start_url: "/nl/?bron=app",
   scope: "/",
   display: "standalone",
   background_color: "#fbf6ee",
-  theme_color: "#c8643b",
+  theme_color: "#0b1934",
   lang: "nl",
   dir: "ltr",
   categories: ["education", "travel", "reference"],
@@ -791,13 +802,13 @@ write("manifest.webmanifest", JSON.stringify({
     { src: "/assets/img/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
   ],
   shortcuts: [
-    { name: "SOS: Waar ben ik?", short_name: "SOS", url: "/sos/waar-ben-ik/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
-    { name: "Woordenboek", url: "/taal/woordenboek/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
-    { name: "Praktijkzinnen", url: "/taal/zinnen/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
-    { name: "Mijn woorden", url: "/mijn-lijst/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "SOS: Waar ben ik?", short_name: "SOS", url: "/nl/sos/waar-ben-ik/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Woordenboek", url: "/nl/taal/woordenboek/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Praktijkzinnen", url: "/nl/taal/zinnen/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
+    { name: "Mijn woorden", url: "/nl/mijn-lijst/", icons: [{ src: "/assets/img/icon-192.png", sizes: "192x192" }] },
   ],
 }, null, 1));
-{ const f = path.join(DIST, "app/index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("__OFFLINE_MB__", Math.ceil(grootte(offline.kern) + grootte(offline.paginas) + grootte(audio)))); }
+{ const f = path.join(DIST, TAAL, "app/index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("__OFFLINE_MB__", Math.ceil(grootte(offline.kern) + grootte(offline.paginas) + grootte(audio)))); }
 console.log(`Offline: kern ${offline.kern.length} bestanden (${grootte(offline.kern).toFixed(1)} MB), pagina's ${offline.paginas.length} (${grootte(offline.paginas).toFixed(1)} MB), audio ${audio.length} (${grootte(audio).toFixed(1)} MB)`);
 
 console.log(`Klaar: ${articles.length} artikels, ${urls.length} pagina's in dist/`);

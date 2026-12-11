@@ -42,7 +42,7 @@ function quiz() {
   box.scrollIntoView({ behavior: "smooth", block: "start" });
   const vraag = () => {
     if (i >= ronde.length) {
-      box.innerHTML = `<div class="quiz"><p class="eyebrow">Klaar!</p><p class="quiz-word">${score} / ${ronde.length}</p><p class="quiz-nl">${score >= 10 ? "Très bien ! Je kent deze kaart." : "Nog een keer? Oefening baart kunst."}</p><div class="quiz-btns"><button class="btn btn-rouge" type="button" data-opnieuw>Nog een keer</button> <button class="btn btn-line" type="button" data-sluit>Sluiten</button></div>${steun.url ? `<p class="steun-regel">Heb je iets aan deze kaarten? <a href="/steun/">Steun de gids met een koffie ☕</a></p>` : ""}</div>`;
+      box.innerHTML = `<div class="quiz"><p class="eyebrow">Klaar!</p><p class="quiz-word">${score} / ${ronde.length}</p><p class="quiz-nl">${score >= 10 ? "Très bien ! Je kent deze kaart." : "Nog een keer? Oefening baart kunst."}</p><div class="quiz-btns"><button class="btn btn-rouge" type="button" data-opnieuw>Nog een keer</button> <button class="btn btn-line" type="button" data-sluit>Sluiten</button></div>${steun.url ? `<p class="steun-regel">Heb je iets aan deze kaarten? <a href="/nl/steun/">Steun de gids met een koffie ☕</a></p>` : ""}</div>`;
       box.querySelector("[data-opnieuw]").onclick = quiz;
       box.querySelector("[data-sluit]").onclick = () => (box.hidden = true);
       return;
@@ -98,7 +98,7 @@ async function png() {
     x.fillText(w.nl, cx + celW / 2, cy + s + 110);
   });
   x.fillStyle = "#4f5873"; x.font = "26px 'Instrument Sans', sans-serif"; x.textAlign = "center";
-  x.fillText("le = blauw · la = rood · woneninfrankrijk.fr/taal/themakaarten", W / 2, H - 50);
+  x.fillText("le = blauw · la = rood · cafe.francemidi.com/nl/taal/themakaarten", W / 2, H - 50);
   const a = document.createElement("a");
   a.download = `themakaart-${id}.png`;
   a.href = c.toDataURL("image/png");

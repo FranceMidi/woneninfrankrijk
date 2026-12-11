@@ -2,6 +2,20 @@
 
 Deze stappen doe je één keer, met de accounts van France Midi.
 
+## 0. Verhuis naar France Midi Café (cafe.francemidi.com/nl/), december 2026
+
+Sinds deze verhuis heet de site **France Midi Café** en staan alle pagina's onder `https://cafe.francemidi.com/nl/`. Gedeelde bestanden (`/assets`, `/og`, `/audio`, `/data`, `/themakaarten`, `/api`, `/stats`, `/sw.js` …) blijven bovenaan, zodat later `/fr/`, `/en/` en `/de/` erbij kunnen. `woneninfrankrijk.fr` (en `www`) stuurt elke pagina met een 301 door naar hetzelfde pad onder `/nl/`; de oude offline-app ruimt zichzelf op.
+
+**Volgorde is belangrijk: eerst stap 1, dan pas de pull request mergen.** Anders stuurt woneninfrankrijk.fr door naar een adres dat nog niet bestaat.
+
+1. Cloudflare → **Workers & Pages → woneninfrankrijk → Settings → Domains & Routes → Add → Custom domain** → `cafe.francemidi.com`. Laat `woneninfrankrijk.fr` en `www.woneninfrankrijk.fr` gewoon gekoppeld: die moeten blijven doorsturen (minstens een jaar).
+2. Mergen. De deploy zet de nieuwe site live.
+3. Supabase → **Authentication → URL Configuration**: Site URL `https://cafe.francemidi.com`, en bij Redirect URLs `https://cafe.francemidi.com/nl/mijn-lijst/` toevoegen (de oude mag blijven staan).
+4. Stripe → de Payment Link van de steunknop → **Na betaling** → `https://cafe.francemidi.com/nl/steun/bedankt/` (de oude werkt via de doorverwijzing, maar zo is het netjes).
+5. Statistieken: Web Analytics moet aanstaan voor `francemidi.com` (automatische installatie geldt dan ook voor cafe.). Staat er een secret `CF_SITE_TAG` op de Worker, verwijder het of vervang het door de site tag van francemidi.com. `/stats/` toont vanaf nu cafe.francemidi.com; de cijfers van woneninfrankrijk.fr blijven in Cloudflare zelf.
+6. Google Search Console: zorg dat `francemidi.com` als domeinproperty geverifieerd is (dekt cafe.), dien `https://cafe.francemidi.com/sitemap.xml` in, en ga dan in de property `woneninfrankrijk.fr` naar **Instellingen → Adreswijziging** en kies de nieuwe site ([uitleg Google](https://support.google.com/webmasters/answer/9370220)).
+7. Goed om te weten: woorden en voortgang die iemand **zonder in te loggen** bewaarde, staan in de browser bij het oude adres en komen niet mee. Wie ingelogd is, vindt alles terug.
+
 ## 1. Cloudflare Workers (gedaan op 8 december 2026)
 
 De site draait als Worker met statische assets. De instellingen staan in `wrangler.jsonc` (naam `woneninfrankrijk`, map `./dist`, eigen 404-pagina).

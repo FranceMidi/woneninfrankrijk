@@ -51,17 +51,47 @@ async function inschrijven(request, env) {
   return reply(502, { ok: false, fout: "Er ging iets mis. Probeer het later opnieuw." });
 }
 
-const HOOFDDOMEIN = "woneninfrankrijk.fr";
+const HOOFDDOMEIN = "cafe.francemidi.com";
+const OUDE_DOMEINEN = ["woneninfrankrijk.fr", "www.woneninfrankrijk.fr"];
+const TAAL = "nl"; // enige taal tot FR/EN/DE erbij komen
+// Bestanden die voor alle talen dezelfde zijn en dus niet onder /nl/ staan.
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest\.webmanifest|offline-lijst\.json|zoek-index\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
+const isTaalPad = (p) => /^\/(nl|fr|en|de)(\/|$)/.test(p);
+// Oud pad (zonder taal) → nieuw pad: /huis/ wordt /nl/huis/, gedeelde bestanden blijven.
+const nieuwPad = (p) => (p === "/" ? `/${TAAL}/` : GEDEELD.test(p) || isTaalPad(p) ? p : `/${TAAL}${p}`);
+
+// Service worker voor het oude domein: wist de offline-cache, schrijft zich uit en
+// laadt open vensters opnieuw op het nieuwe adres.
+const OPRUIM_SW = `self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", (e) => e.waitUntil((async () => {
+  for (const k of await caches.keys()) await caches.delete(k);
+  await self.registration.unregister();
+  for (const c of await self.clients.matchAll({ type: "window" })) {
+    const u = new URL(c.url);
+    c.navigate("https://${HOOFDDOMEIN}" + (u.pathname === "/" ? "/${TAAL}/" : "/${TAAL}" + u.pathname));
+  }
+})()));`;
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // www en andere hostnamen op onze zone → hoofddomein (301, pad en query behouden)
-    if (url.hostname === "www." + HOOFDDOMEIN) {
-      url.hostname = HOOFDDOMEIN;
-      url.protocol = "https:";
-      return Response.redirect(url.toString(), 301);
+    // woneninfrankrijk.fr is verhuisd naar cafe.francemidi.com: elke pagina 301 naar haar nieuwe adres.
+    if (OUDE_DOMEINEN.includes(url.hostname)) {
+      // Wie de oude app op zijn gsm heeft: die service worker ruimt zichzelf op en stuurt door.
+      if (url.pathname === "/sw.js") return new Response(OPRUIM_SW, { headers: { "content-type": "text/javascript; charset=utf-8", "cache-control": "no-cache" } });
+      // Formulieren op nog openstaande oude pagina's blijven werken.
+      if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
+      if (url.pathname === "/api/v") return new Response(null, { status: 204 });
+      return Response.redirect(`https://${HOOFDDOMEIN}${nieuwPad(url.pathname)}${url.search}`, 301);
+    }
+
+    // Startpagina: naar de taalversie (302: later kiezen we de taal volgens de browser).
+    if (url.pathname === "/") return Response.redirect(`${url.origin}/${TAAL}/${url.search}`, 302);
+    if (url.pathname === `/${TAAL}`) return Response.redirect(`${url.origin}/${TAAL}/${url.search}`, 301);
+    // Oude adressen zonder taal op het nieuwe domein (bv. gedeelde links): naar /nl/…
+    if (!GEDEELD.test(url.pathname) && !isTaalPad(url.pathname)) {
+      return Response.redirect(`${url.origin}${nieuwPad(url.pathname)}${url.search}`, 301);
     }
 
     if (url.pathname === "/api/nieuwsbrief") return inschrijven(request, env);
@@ -71,7 +101,7 @@ export default {
     const res = await env.ASSETS.fetch(request);
 
     // workers.dev (productie en previews) niet laten indexeren: zoekmachines
-    // moeten alleen woneninfrankrijk.fr tonen.
+    // moeten alleen cafe.francemidi.com tonen.
     if (url.hostname.endsWith(".workers.dev")) {
       const kopie = new Response(res.body, res);
       kopie.headers.set("x-robots-tag", "noindex");
