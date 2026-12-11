@@ -53,9 +53,25 @@ async function inschrijven(request, env) {
 
 const HOOFDDOMEIN = "cafe.francemidi.com";
 const OUDE_DOMEINEN = ["woneninfrankrijk.fr", "www.woneninfrankrijk.fr"];
-const TAAL = "nl"; // enige taal tot FR/EN/DE erbij komen
+const TAAL = "nl"; // oorspronkelijke taal: oude adressen zonder taal gaan hierheen
+// Talen die af zijn en die de startpagina volgens de browser kiest. Zelfde lijst als `live` in scripts/build.mjs.
+const LIVE = ["nl"];
 // Bestanden die voor alle talen dezelfde zijn en dus niet onder /nl/ staan.
-const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest\.webmanifest|offline-lijst\.json|zoek-index\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
+
+// Taal voor de startpagina: eerst de keuze uit de taalkiezer (cookie), dan de taal van de browser.
+// Nederlands, Frans en Duits naar hun eigen versie; alle andere talen naar Engels (zodra live).
+function kiesTaal(request) {
+  const cookie = (request.headers.get("cookie") || "").match(/(?:^|;\s*)taal=(\w+)/)?.[1];
+  if (cookie && LIVE.includes(cookie)) return cookie;
+  const voorkeur = (request.headers.get("accept-language") || "")
+    .split(",")
+    .map((d) => { const [tag, q] = d.trim().split(";q="); return { t: tag.slice(0, 2).toLowerCase(), q: q ? parseFloat(q) : 1 }; })
+    .filter((x) => x.t)
+    .sort((a, b) => b.q - a.q);
+  for (const { t } of voorkeur) if (LIVE.includes(t)) return t;
+  return LIVE.includes("en") ? "en" : TAAL;
+}
 const isTaalPad = (p) => /^\/(nl|fr|en|de)(\/|$)/.test(p);
 // Oud pad (zonder taal) → nieuw pad: /huis/ wordt /nl/huis/, gedeelde bestanden blijven.
 const nieuwPad = (p) => (p === "/" ? `/${TAAL}/` : GEDEELD.test(p) || isTaalPad(p) ? p : `/${TAAL}${p}`);
@@ -86,9 +102,12 @@ export default {
       return Response.redirect(`https://${HOOFDDOMEIN}${nieuwPad(url.pathname)}${url.search}`, 301);
     }
 
-    // Startpagina: naar de taalversie (302: later kiezen we de taal volgens de browser).
-    if (url.pathname === "/") return Response.redirect(`${url.origin}/${TAAL}/${url.search}`, 302);
-    if (url.pathname === `/${TAAL}`) return Response.redirect(`${url.origin}/${TAAL}/${url.search}`, 301);
+    // Startpagina: naar de taal van de bezoeker (302, varieert per browsertaal en cookie).
+    if (url.pathname === "/") {
+      const r = new Response(null, { status: 302, headers: { location: `${url.origin}/${kiesTaal(request)}/${url.search}`, vary: "accept-language, cookie", "cache-control": "private, no-store" } });
+      return r;
+    }
+    if (/^\/(nl|fr|en|de)$/.test(url.pathname)) return Response.redirect(`${url.origin}${url.pathname}/${url.search}`, 301);
     // Oude adressen zonder taal op het nieuwe domein (bv. gedeelde links): naar /nl/…
     if (!GEDEELD.test(url.pathname) && !isTaalPad(url.pathname)) {
       return Response.redirect(`${url.origin}${nieuwPad(url.pathname)}${url.search}`, 301);
