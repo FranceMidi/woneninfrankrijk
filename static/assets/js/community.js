@@ -87,6 +87,8 @@ function toon() {
       <form data-beheerder class="cm-beheerder-form"><label for="cm-bh-mail">Beheerder toevoegen</label><input id="cm-bh-mail" type="email" required placeholder="e-mailadres"><button class="btn btn-rouge btn-small" type="submit">Toevoegen</button></form>
       <p class="cm-klein">De persoon moet al één keer ingelogd zijn op de site, met dat e-mailadres.</p></div>`;
     laadBeheerders();
+    // Vanaf /beheer/ (link naar /community/#cm-beheer): naar het beheerblok scrollen zodra het er staat.
+    if (location.hash === "#cm-beheer") el.beheer.scrollIntoView();
   }
 }
 
