@@ -108,6 +108,8 @@ export default {
       return r;
     }
     if (/^\/(nl|fr|en|de)$/.test(url.pathname)) return Response.redirect(`${url.origin}${url.pathname}/${url.search}`, 301);
+    // Beheer heet op alle France Midi-sites /beheer/: /admin (ook /nl/admin/) verwijst blijvend door.
+    if (/^(\/(nl|fr|en|de))?\/admin(\/.*)?$/.test(url.pathname)) return Response.redirect(`${url.origin}/${TAAL}/beheer/${url.search}`, 301);
     // Oude adressen zonder taal op het nieuwe domein (bv. gedeelde links): naar /nl/…
     if (!GEDEELD.test(url.pathname) && !isTaalPad(url.pathname)) {
       return Response.redirect(`${url.origin}${nieuwPad(url.pathname)}${url.search}`, 301);

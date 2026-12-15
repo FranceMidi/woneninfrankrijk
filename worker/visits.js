@@ -11,7 +11,7 @@ export async function countVisit(request, env, allowedHosts) {
     try { const d = JSON.parse(raw); if (d && typeof d === 'object') { host = String(d.h || host); path = String(d.p || '/'); } } catch (e) {}
     host = host.replace(/^www\./, '');
     if (!allowedHosts.includes(host)) return new Response(null, { status: 204 });
-    if (!path.startsWith('/') || /^\/(stats|beheer|admin)\b/.test(path)) return new Response(null, { status: 204 });
+    if (!path.startsWith('/') || /^(\/(nl|fr|en|de))?\/(stats|beheer|admin)\b/.test(path)) return new Response(null, { status: 204 });
     const cf = request.cf || {};
     env.FC_VISITS.writeDataPoint({
       indexes: [host],
