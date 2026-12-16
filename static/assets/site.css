@@ -536,3 +536,22 @@ nav.links { gap: 26px; align-items: center; }
   .nav-zoek { order: 2; }
   .nav-steun { order: 2; }
 }
+/* ---------- Frans kompas ---------- */
+.kp { text-align: center; }
+.kp-modus { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 16px; }
+.kp-wijzer { position: relative; width: min(78vw, 300px); aspect-ratio: 1; margin: 0 auto; }
+.kp-roos { position: absolute; inset: 0; border-radius: 50%; border: 6px solid var(--bleu-deep); background: radial-gradient(circle, #fff 58%, var(--ciel) 59%); transition: transform .15s linear; }
+.kp-roos span { position: absolute; font-family: var(--font-display); font-weight: 800; font-size: 26px; color: var(--bleu-deep); }
+.kp-roos .kp-n { top: 6px; left: 50%; transform: translateX(-50%); color: var(--rouge); }
+.kp-roos .kp-s { bottom: 6px; left: 50%; transform: translateX(-50%); }
+.kp-roos .kp-e { right: 12px; top: 50%; transform: translateY(-50%); }
+.kp-roos .kp-o { left: 12px; top: 50%; transform: translateY(-50%); }
+.kp-naald { position: absolute; left: 50%; top: 8%; width: 0; height: 0; transform: translateX(-50%); border-left: 14px solid transparent; border-right: 14px solid transparent; border-bottom: 34px solid var(--rouge); }
+.kp-pijl { position: absolute; inset: 22%; display: flex; align-items: center; justify-content: center; font-size: 64px; color: #1d8a3a; transition: transform .2s linear; }
+.kp-fr { font-family: var(--font-display); font-size: clamp(26px, 7vw, 40px); font-weight: 800; color: var(--bleu-deep); margin: 16px 0 0; }
+.kp-nl { color: var(--ink-soft); margin: 4px 0 10px; }
+.kp-zin { margin: 0 0 12px; }
+.kp-terug { text-align: left; max-width: 560px; margin: 20px auto; }
+.kp-rij { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kp-rij select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); }
+.kp-afstand b { font-size: 22px; color: #1d8a3a; }
