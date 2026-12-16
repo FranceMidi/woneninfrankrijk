@@ -6,6 +6,9 @@
 //   CF_API_TOKEN   API-token met enkel "Account › Account Analytics › Read" (dezelfde als bij francemidi.com mag)
 //   CF_ACCOUNT_ID  je Cloudflare account-ID
 //   CF_SITE_TAG    (optioneel) de site tag van Web Analytics voor cafe.francemidi.com
+//   SUPABASE_SECRET_KEY  (optioneel) de geheime sleutel uit Supabase → Project Settings → API Keys
+//                  (sb_secret_… of de oudere service_role-sleutel), voor het blok "Accounts".
+//                  Vraagt ook dat supabase/ledencijfers.sql in Supabase gedraaid is.
 // Zonder CF_API_TOKEN toont /stats/ enkel de nieuwsbriefcijfers (als MailerLite gekoppeld is).
 //
 // Na de juiste code bewaart de browser een cookie (90 dagen, alleen voor /stats).
@@ -123,6 +126,24 @@ async function nieuwsbrief(env) {
   return { configured: true, error: "Groep niet gevonden in MailerLite" };
 }
 
+// Ledencijfers uit Supabase (accounts op het Café): enkel totalen, via de functie cafe_ledencijfers.
+const SUPABASE_URL = "https://mcqemnntiyvhpjlrtldf.supabase.co"; // zelfde project als static/assets/js/config.js
+async function leden(env, days) {
+  const key = String(env.SUPABASE_SECRET_KEY || "");
+  if (!key) return { configured: false };
+  const headers = { "content-type": "application/json", accept: "application/json", apikey: key };
+  if (!key.startsWith("sb_")) headers.authorization = `Bearer ${key}`; // oudere service_role-sleutel (JWT)
+  const res = await fetch(`${String(env.SUPABASE_URL || SUPABASE_URL)}/rest/v1/rpc/cafe_ledencijfers`, {
+    method: "POST", headers, body: JSON.stringify({ dagen: days }),
+  });
+  const txt = await res.text();
+  if (!res.ok) {
+    const geenFunctie = res.status === 404 || /cafe_ledencijfers/.test(txt);
+    return { configured: true, error: geenFunctie ? "Draai eerst supabase/ledencijfers.sql in Supabase (SQL Editor)." : `Supabase HTTP ${res.status}: ${txt.slice(0, 200)}` };
+  }
+  return { configured: true, ...JSON.parse(txt) };
+}
+
 // ---------- pagina's ----------
 
 const HEAD = `<!doctype html><html lang="nl"><head><meta charset="utf-8">
@@ -186,6 +207,7 @@ function statsPage() {
     <span class="st-note" id="period"></span>
   </div>
   <div id="cf"><p class="st-note">Laden…</p></div>
+  <div id="leden"></div>
   <div id="nb"></div>
   <p class="st-fm"><a href="https://francemidi.com/stats/" target="_blank" rel="noopener">Statistieken van francemidi.com en de subdomeinen</a></p>
 </div></main>
@@ -313,6 +335,28 @@ function statsPage() {
       '</div>';
   }
 
+  function renderLeden(l, days) {
+    var el = document.getElementById('leden');
+    if (!l || !l.configured) {
+      el.innerHTML = '<div class="st-card"><h2>Accounts</h2><p class="st-note">Nog niet gekoppeld: draai <code>supabase/ledencijfers.sql</code> in Supabase (SQL Editor) en zet in Cloudflare het secret SUPABASE_SECRET_KEY (Supabase → Project Settings → API Keys → secret key).</p></div>';
+      return;
+    }
+    if (l.error) { el.innerHTML = '<div class="st-card st-err"><h2>Accounts</h2><p class="st-note">' + esc(l.error) + '</p></div>'; return; }
+    var k = function (v, t, cls) { return '<div class="st-kpi' + (cls ? ' ' + cls : '') + '"><b>' + nf.format(v || 0) + '</b><span>' + t + '</span></div>'; };
+    var maanden = (l.per_maand || []).slice();
+    while (maanden.length > 1 && !maanden[0].aantal) maanden.shift(); // lege maanden vóór de eerste account weglaten
+    var mn = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
+    var grafiek = maanden.length > 1 ? '<div class="st-chart" style="margin-top:14px">' + bars(maanden.map(function (m) { return m.aantal; }), maanden.map(function (m) { return mn[parseInt(m.maand.slice(5), 10) - 1]; }), 'Nieuwe accounts per maand', 'Nieuwe accounts per maand (laatste 12 maanden).').split(' weergaven</title>').join(' accounts</title>') + '</div>' : '';
+    el.innerHTML = '<div class="st-card"><h2>Accounts (aangemeld op het Café, totaal sinds de start)</h2>' +
+      '<div class="st-kpis" style="margin:0 0 12px">' +
+        k(l.totaal, 'accounts', 'terra') + k(l.nieuw, 'nieuw, laatste ' + days + ' dagen') + k(l.actief, 'ingelogd, laatste ' + days + ' dagen') +
+      '</div><div class="st-kpis" style="margin:0">' +
+        k(l.leerpad, 'volgen het leerpad Frans') + k(l.leerpad_actief, 'leerpad gebruikt, laatste ' + days + ' dagen') + k(l.lessen_klaar, 'lessen voltooid (samen)') +
+        k(l.woorden, 'bewaren woorden in Mijn lijst') + k(l.community, 'doen mee in de community') +
+      '</div>' + grafiek +
+      '<p class="st-note">' + nf.format(l.bevestigd || 0) + ' van de ' + nf.format(l.totaal || 0) + ' bevestigden hun e-mailadres of logden al eens in; ' + nf.format(l.google || 0) + ' via Google. Een account komt niet automatisch op de nieuwsbrief: alleen wie het vakje aanvinkt, komt in MailerLite (blok hieronder).</p></div>';
+  }
+
   function renderNb(nb) {
     var el = document.getElementById('nb');
     if (!nb || !nb.configured) { el.innerHTML = ''; return; }
@@ -329,7 +373,7 @@ function statsPage() {
     document.getElementById('cf').innerHTML = '<p class="st-note">Laden…</p>';
     fetch('/stats/data?days=' + cur, { credentials: 'same-origin' })
       .then(function (r) { if (r.status === 401) { location.reload(); return null; } return r.json(); })
-      .then(function (d) { if (!d) return; renderCf(d.cf); renderNb(d.nieuwsbrief); })
+      .then(function (d) { if (!d) return; renderCf(d.cf); renderLeden(d.leden, d.days); renderNb(d.nieuwsbrief); })
       .catch(function (e) { document.getElementById('cf').innerHTML = '<p class="st-note">Kon niet laden: ' + esc(e) + '</p>'; });
   }
   document.getElementById('range').addEventListener('click', function (e) {
@@ -374,11 +418,12 @@ export async function stats(request, env) {
 
   if (url.pathname.startsWith("/stats/data")) {
     const days = Math.min(Math.max(parseInt(url.searchParams.get("days") || "30", 10) || 30, 1), 180);
-    const [cf, nb] = await Promise.all([
+    const [cf, nb, ld] = await Promise.all([
       cloudflare(env, days).catch((e) => ({ configured: true, error: String(e) })),
       nieuwsbrief(env).catch((e) => ({ configured: true, error: String(e) })),
+      leden(env, days).catch((e) => ({ configured: true, error: String(e) })),
     ]);
-    return json({ days, host: HOST, cf, nieuwsbrief: nb });
+    return json({ days, host: HOST, cf, leden: ld, nieuwsbrief: nb });
   }
 
   if (url.pathname === "/stats") return Response.redirect(new URL("/stats/", url).toString(), 301);

@@ -98,6 +98,14 @@ Net als op francemidi.com/stats/ is er een interne pagina met bezoekers, meest g
 
 Het nieuwsbriefblok gebruikt de bestaande `MAILERLITE_API_KEY` en `MAILERLITE_GROUP_ID` (alleen lezen).
 
+**Blok "Accounts" (ingeschreven leden, december 2026):** toont hoeveel mensen een account maakten, hoeveel nieuw of ingelogd zijn in de gekozen periode, hoeveel het leerpad Frans volgen, woorden bewaren of meedoen in de community, en nieuwe accounts per maand. Alleen totalen, geen e-mailadressen.
+
+1. Supabase → **SQL Editor** → plak de inhoud van `supabase/ledencijfers.sql` → **Run**.
+2. Supabase → **Project Settings → API Keys** → kopieer de **secret key** (`sb_secret_…`; de oudere `service_role`-sleutel werkt ook).
+3. Cloudflare → Worker woneninfrankrijk → **Settings → Variables and Secrets** → secret `SUPABASE_SECRET_KEY` met die sleutel. Deze sleutel nooit in de code of in `config.js` zetten.
+
+Een account komt niet automatisch in MailerLite: alleen wie bij het aanmaken (of later op het profiel) het nieuwsbriefvakje aanvinkt, wordt ingeschreven (bron `account`, `account-google` of `profiel`).
+
 ## 7. Google Search Console
 
 De sitemap (`/sitemap.xml`) en `robots.txt` worden bij elke build gemaakt in `scripts/build.mjs`. Artikels krijgen als `lastmod` hun controledatum.
