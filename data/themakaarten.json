@@ -101,6 +101,38 @@
         "beeld": "cutter",
         "ex": "Attention, le cutter coupe très bien.",
         "exnl": "Opgelet, het breekmes snijdt heel goed."
+      },
+      {
+        "fr": "scie à métaux",
+        "g": "f",
+        "nl": "ijzerzaag",
+        "beeld": "scie-a-metaux",
+        "ex": "Il me faut une scie à métaux pour couper ce tube.",
+        "exnl": "Ik heb een ijzerzaag nodig om deze buis te zagen."
+      },
+      {
+        "fr": "pince à bec long",
+        "g": "f",
+        "nl": "punttang",
+        "beeld": "pince-a-bec-long",
+        "ex": "Passe-moi la pince à bec long, le fil est tombé derrière.",
+        "exnl": "Geef me de punttang, de draad is erachter gevallen."
+      },
+      {
+        "fr": "râpe",
+        "g": "f",
+        "nl": "rasp",
+        "beeld": "rape",
+        "ex": "On arrondit l'angle avec une râpe.",
+        "exnl": "We ronden de hoek af met een rasp."
+      },
+      {
+        "fr": "caisse à outils",
+        "g": "f",
+        "nl": "gereedschapskist",
+        "beeld": "caisse-a-outils",
+        "ex": "Tout est rangé dans la caisse à outils.",
+        "exnl": "Alles zit in de gereedschapskist."
       }
     ],
     "zinnen": [
@@ -222,6 +254,38 @@
         "beeld": "pince-a-denuder",
         "ex": "La pince à dénuder enlève la gaine du fil.",
         "exnl": "De striptang haalt de isolatie van de draad."
+      },
+      {
+        "fr": "clé à pipe",
+        "g": "f",
+        "nl": "pijpsleutel",
+        "beeld": "cle-a-pipe",
+        "ex": "Avec une clé à pipe, on atteint l'écrou plus facilement.",
+        "exnl": "Met een pijpsleutel kun je de moer makkelijker bereiken."
+      },
+      {
+        "fr": "établi",
+        "g": "m",
+        "nl": "werkbank",
+        "beeld": "etabli",
+        "ex": "J'ai monté un établi dans le garage.",
+        "exnl": "Ik heb een werkbank in de garage gezet."
+      },
+      {
+        "fr": "tenaille",
+        "g": "f",
+        "nl": "nijptang",
+        "beeld": "tenaille",
+        "ex": "Retire le vieux clou avec la tenaille.",
+        "exnl": "Trek de oude nagel eruit met de nijptang."
+      },
+      {
+        "fr": "clé dynamométrique",
+        "g": "f",
+        "nl": "momentsleutel",
+        "beeld": "cle-dynamometrique",
+        "ex": "Serrez les roues avec une clé dynamométrique.",
+        "exnl": "Zet de wielen vast met een momentsleutel."
       }
     ],
     "zinnen": [
@@ -343,6 +407,38 @@
         "beeld": "batterie",
         "ex": "La batterie est vide, je la recharge.",
         "exnl": "De accu is leeg, ik laad hem op."
+      },
+      {
+        "fr": "rabot électrique",
+        "g": "m",
+        "nl": "elektrische schaaf",
+        "beeld": "rabot-electrique",
+        "ex": "La porte frotte, il faut passer le rabot électrique.",
+        "exnl": "De deur schuurt, ze moet met de elektrische schaaf bijgewerkt worden."
+      },
+      {
+        "fr": "scie à onglet",
+        "g": "f",
+        "nl": "verstekzaag",
+        "beeld": "scie-a-onglet",
+        "ex": "Je coupe les plinthes à la scie à onglet.",
+        "exnl": "Ik zaag de plinten met de verstekzaag."
+      },
+      {
+        "fr": "outil multifonction",
+        "g": "m",
+        "nl": "multitool (oscillerend)",
+        "beeld": "outil-multifonction",
+        "ex": "L'outil multifonction coupe le bas de la porte sans la démonter.",
+        "exnl": "De multitool zaagt de onderkant van de deur af zonder ze los te maken."
+      },
+      {
+        "fr": "aspirateur de chantier",
+        "g": "m",
+        "nl": "bouwstofzuiger",
+        "beeld": "aspirateur-de-chantier",
+        "ex": "Branche l'aspirateur de chantier sur la ponceuse.",
+        "exnl": "Sluit de bouwstofzuiger aan op de schuurmachine."
       }
     ],
     "zinnen": [
@@ -464,6 +560,38 @@
         "beeld": "pistolet-silicone",
         "ex": "Le pistolet à silicone est vendu à part.",
         "exnl": "Het kitpistool wordt apart verkocht."
+      },
+      {
+        "fr": "agrafeuse",
+        "g": "f",
+        "nl": "nietpistool",
+        "beeld": "agrafeuse",
+        "ex": "On fixe la bâche avec une agrafeuse.",
+        "exnl": "We maken het zeil vast met een nietpistool."
+      },
+      {
+        "fr": "rivet",
+        "g": "m",
+        "nl": "klinknagel",
+        "beeld": "rivet",
+        "ex": "Ces deux tôles sont assemblées avec des rivets.",
+        "exnl": "Deze twee platen zijn met klinknagels verbonden."
+      },
+      {
+        "fr": "collier de serrage",
+        "g": "m",
+        "nl": "kabelbinder",
+        "beeld": "collier-de-serrage",
+        "ex": "Attache les câbles avec un collier de serrage.",
+        "exnl": "Bind de kabels samen met een kabelbinder."
+      },
+      {
+        "fr": "ruban adhésif double face",
+        "g": "m",
+        "nl": "dubbelzijdige tape",
+        "beeld": "ruban-double-face",
+        "ex": "Le miroir tient avec du ruban adhésif double face.",
+        "exnl": "De spiegel hangt met dubbelzijdige tape."
       }
     ],
     "zinnen": [
@@ -585,6 +713,38 @@
         "beeld": "piton",
         "ex": "Je visse un piton pour accrocher la corde.",
         "exnl": "Ik draai een schroefoog in om het touw op te hangen."
+      },
+      {
+        "fr": "cheville à frapper",
+        "g": "f",
+        "nl": "slagplug",
+        "beeld": "cheville-a-frapper",
+        "ex": "Pour fixer le tasseau, on utilise des chevilles à frapper.",
+        "exnl": "Om de lat vast te zetten, gebruiken we slagpluggen."
+      },
+      {
+        "fr": "vis à tête fraisée",
+        "g": "f",
+        "nl": "verzonken schroef",
+        "beeld": "vis-tete-fraisee",
+        "ex": "Prends une vis à tête fraisée pour qu'elle ne dépasse pas.",
+        "exnl": "Neem een verzonken schroef zodat ze niet uitsteekt."
+      },
+      {
+        "fr": "écrou papillon",
+        "g": "m",
+        "nl": "vleugelmoer",
+        "beeld": "ecrou-papillon",
+        "ex": "L'écrou papillon se serre à la main.",
+        "exnl": "Een vleugelmoer draai je met de hand vast."
+      },
+      {
+        "fr": "équerre de fixation",
+        "g": "f",
+        "nl": "hoekbeugel",
+        "beeld": "equerre-de-fixation",
+        "ex": "L'étagère tient sur deux équerres de fixation.",
+        "exnl": "De plank rust op twee hoekbeugels."
       }
     ],
     "zinnen": [
@@ -706,6 +866,38 @@
         "beeld": "couteau-enduire",
         "ex": "Étale l'enduit avec le couteau à enduire.",
         "exnl": "Smeer de plamuur uit met het plamuurmes."
+      },
+      {
+        "fr": "niveau laser",
+        "g": "m",
+        "nl": "laserwaterpas",
+        "beeld": "niveau-laser",
+        "ex": "Le niveau laser projette une ligne droite sur tout le mur.",
+        "exnl": "De laserwaterpas projecteert een rechte lijn over de hele muur."
+      },
+      {
+        "fr": "sous-couche",
+        "g": "f",
+        "nl": "grondverf",
+        "beeld": "sous-couche",
+        "ex": "Sur du plâtre neuf, il faut d'abord une sous-couche.",
+        "exnl": "Op nieuwe pleister heb je eerst grondverf nodig."
+      },
+      {
+        "fr": "white-spirit",
+        "g": "m",
+        "nl": "terpentine",
+        "beeld": "white-spirit",
+        "ex": "Nettoie les pinceaux au white-spirit.",
+        "exnl": "Maak de borstels schoon met terpentine."
+      },
+      {
+        "fr": "escabeau",
+        "g": "m",
+        "nl": "trapladder",
+        "beeld": "escabeau",
+        "ex": "Tiens l'escabeau pendant que je peins le plafond.",
+        "exnl": "Hou de trapladder vast terwijl ik het plafond verf."
       }
     ],
     "zinnen": [
@@ -827,6 +1019,38 @@
         "beeld": "trousse-d-analyse",
         "ex": "Avec la trousse d'analyse, je contrôle le chlore et le pH.",
         "exnl": "Met de testset controleer ik het chloor en de pH."
+      },
+      {
+        "fr": "bâche d'hivernage",
+        "g": "f",
+        "nl": "winterzeil",
+        "beeld": "bache-d-hivernage",
+        "ex": "On pose la bâche d'hivernage en octobre.",
+        "exnl": "We leggen het winterzeil in oktober."
+      },
+      {
+        "fr": "pH plus",
+        "g": "m",
+        "nl": "pH-verhoger",
+        "beeld": "ph-plus",
+        "ex": "L'eau est trop acide, ajoute du pH plus.",
+        "exnl": "Het water is te zuur, voeg pH-verhoger toe."
+      },
+      {
+        "fr": "électrolyseur au sel",
+        "g": "m",
+        "nl": "zoutelektrolyse",
+        "beeld": "electrolyseur-au-sel",
+        "ex": "Avec un électrolyseur au sel, on ajoute moins de chlore.",
+        "exnl": "Met zoutelektrolyse moet je minder chloor toevoegen."
+      },
+      {
+        "fr": "liner",
+        "g": "m",
+        "nl": "zwembadfolie",
+        "beeld": "liner",
+        "ex": "Le liner est déchiré près de l'escalier.",
+        "exnl": "De zwembadfolie is gescheurd bij de trap."
       }
     ],
     "zinnen": [
@@ -949,6 +1173,38 @@
         "beeld": "plaid",
         "ex": "Il y a un plaid sur le canapé si vous avez froid.",
         "exnl": "Er ligt een plaid op de zetel als u het koud heeft."
+      },
+      {
+        "fr": "couvre-lit",
+        "g": "m",
+        "nl": "sprei",
+        "beeld": "couvre-lit",
+        "ex": "Le couvre-lit est assorti aux rideaux.",
+        "exnl": "De sprei past bij de gordijnen."
+      },
+      {
+        "fr": "rideau",
+        "g": "m",
+        "nl": "gordijn",
+        "beeld": "rideau",
+        "ex": "Fermez les rideaux l'après-midi, il fait moins chaud.",
+        "exnl": "Doe 's middags de gordijnen dicht, dan blijft het koeler."
+      },
+      {
+        "fr": "cintre",
+        "g": "m",
+        "nl": "kleerhanger",
+        "beeld": "cintre",
+        "ex": "Il manque des cintres dans l'armoire.",
+        "exnl": "Er zijn te weinig kleerhangers in de kast."
+      },
+      {
+        "fr": "lit parapluie",
+        "g": "m",
+        "nl": "reisbedje",
+        "beeld": "lit-parapluie",
+        "ex": "Nous pouvons prêter un lit parapluie pour le bébé.",
+        "exnl": "We kunnen een reisbedje uitlenen voor de baby."
       }
     ],
     "zinnen": [
@@ -1069,6 +1325,38 @@
         "beeld": "barbecue",
         "ex": "Le barbecue est interdit en cas de risque d'incendie.",
         "exnl": "De barbecue is verboden bij brandgevaar."
+      },
+      {
+        "fr": "bêche",
+        "g": "f",
+        "nl": "spade",
+        "beeld": "beche",
+        "ex": "Retourne la terre avec la bêche.",
+        "exnl": "Spit de grond om met de spade."
+      },
+      {
+        "fr": "binette",
+        "g": "f",
+        "nl": "schoffel",
+        "beeld": "binette",
+        "ex": "Un coup de binette entre les rangs de légumes.",
+        "exnl": "Even schoffelen tussen de rijen groenten."
+      },
+      {
+        "fr": "composteur",
+        "g": "m",
+        "nl": "compostbak",
+        "beeld": "composteur",
+        "ex": "Les épluchures vont dans le composteur.",
+        "exnl": "De schillen gaan in de compostbak."
+      },
+      {
+        "fr": "récupérateur d'eau",
+        "g": "m",
+        "nl": "regenton",
+        "beeld": "recuperateur-d-eau",
+        "ex": "On arrose avec l'eau du récupérateur d'eau.",
+        "exnl": "We gieten met het water uit de regenton."
       }
     ],
     "zinnen": [
@@ -1191,6 +1479,38 @@
         "beeld": "lave-vaisselle",
         "ex": "Merci de vider le lave-vaisselle avant le départ.",
         "exnl": "Graag de vaatwasser leegmaken voor het vertrek."
+      },
+      {
+        "fr": "four",
+        "g": "m",
+        "nl": "oven",
+        "beeld": "four",
+        "ex": "Préchauffez le four à 180 degrés.",
+        "exnl": "Verwarm de oven voor op 180 graden."
+      },
+      {
+        "fr": "plaque à induction",
+        "g": "f",
+        "nl": "inductiekookplaat",
+        "beeld": "plaque-a-induction",
+        "ex": "La plaque à induction ne marche qu'avec certaines casseroles.",
+        "exnl": "De inductiekookplaat werkt alleen met bepaalde potten."
+      },
+      {
+        "fr": "cafetière",
+        "g": "f",
+        "nl": "koffiezetapparaat",
+        "beeld": "cafetiere",
+        "ex": "Les dosettes pour la cafetière sont dans le placard.",
+        "exnl": "De pads voor het koffiezetapparaat liggen in de kast."
+      },
+      {
+        "fr": "bouilloire",
+        "g": "f",
+        "nl": "waterkoker",
+        "beeld": "bouilloire",
+        "ex": "La bouilloire est entartrée.",
+        "exnl": "De waterkoker zit vol kalk."
       }
     ],
     "zinnen": [
@@ -1311,6 +1631,38 @@
         "beeld": "fuite",
         "ex": "J'ai une fuite d'eau sous l'évier.",
         "exnl": "Ik heb een waterlek onder de gootsteen."
+      },
+      {
+        "fr": "lavabo",
+        "g": "m",
+        "nl": "wastafel",
+        "beeld": "lavabo",
+        "ex": "Le lavabo se vide très lentement.",
+        "exnl": "De wastafel loopt heel traag leeg."
+      },
+      {
+        "fr": "évier",
+        "g": "m",
+        "nl": "gootsteen",
+        "beeld": "evier",
+        "ex": "L'évier de la cuisine est bouché.",
+        "exnl": "De gootsteen in de keuken is verstopt."
+      },
+      {
+        "fr": "bonde",
+        "g": "f",
+        "nl": "afvoerplug",
+        "beeld": "bonde",
+        "ex": "La bonde de la baignoire ne ferme plus.",
+        "exnl": "De afvoerplug van het bad sluit niet meer."
+      },
+      {
+        "fr": "mousseur",
+        "g": "m",
+        "nl": "perlator",
+        "beeld": "mousseur",
+        "ex": "Dévissez le mousseur pour enlever le calcaire.",
+        "exnl": "Schroef de perlator los om de kalk te verwijderen."
       }
     ],
     "zinnen": [
@@ -1432,6 +1784,38 @@
         "beeld": "pince-multiprise",
         "ex": "Serrez l'écrou avec la pince multiprise.",
         "exnl": "Draai de moer aan met de waterpomptang."
+      },
+      {
+        "fr": "coupe-tube",
+        "g": "m",
+        "nl": "pijpsnijder",
+        "beeld": "coupe-tube",
+        "ex": "Coupe le tube cuivre bien droit avec le coupe-tube.",
+        "exnl": "Snij de koperen buis recht af met de pijpsnijder."
+      },
+      {
+        "fr": "pince à sertir",
+        "g": "f",
+        "nl": "perstang",
+        "beeld": "pince-a-sertir",
+        "ex": "On loue une pince à sertir pour le multicouche.",
+        "exnl": "We huren een perstang voor de meerlagenbuis."
+      },
+      {
+        "fr": "clapet anti-retour",
+        "g": "m",
+        "nl": "terugslagklep",
+        "beeld": "clapet-anti-retour",
+        "ex": "Le clapet anti-retour empêche l'eau de redescendre.",
+        "exnl": "De terugslagklep voorkomt dat het water terugloopt."
+      },
+      {
+        "fr": "purgeur",
+        "g": "m",
+        "nl": "ontluchter",
+        "beeld": "purgeur",
+        "ex": "Ouvre le purgeur pour faire sortir l'air.",
+        "exnl": "Open de ontluchter om de lucht eruit te laten."
       }
     ],
     "zinnen": [
@@ -1553,6 +1937,38 @@
         "beeld": "vidange",
         "ex": "Coupez le courant avant la vidange du cumulus.",
         "exnl": "Zet de stroom af voor je de boiler leegmaakt."
+      },
+      {
+        "fr": "bride",
+        "g": "f",
+        "nl": "flens",
+        "beeld": "bride",
+        "ex": "La résistance est fixée sur la bride du cumulus.",
+        "exnl": "Het verwarmingselement zit op de flens van de boiler."
+      },
+      {
+        "fr": "doigt de gant",
+        "g": "m",
+        "nl": "dompelhuls",
+        "beeld": "doigt-de-gant",
+        "ex": "La résistance stéatite est dans un doigt de gant.",
+        "exnl": "Het steatiet-element zit in een dompelhuls."
+      },
+      {
+        "fr": "trépied",
+        "g": "m",
+        "nl": "driepoot (steun)",
+        "beeld": "trepied",
+        "ex": "Le cumulus vertical est posé sur un trépied.",
+        "exnl": "De staande boiler staat op een driepoot."
+      },
+      {
+        "fr": "légionelle",
+        "g": "f",
+        "nl": "legionella",
+        "beeld": "legionelle",
+        "ex": "Une eau trop tiède favorise la légionelle.",
+        "exnl": "Te lauw water bevordert legionella."
       }
     ],
     "zinnen": [
@@ -1675,6 +2091,38 @@
         "beeld": "cop",
         "ex": "Avec un COP de trois, un kilowattheure d'électricité donne trois kilowattheures de chaleur.",
         "exnl": "Met een COP van drie geeft één kilowattuur stroom drie kilowattuur warmte."
+      },
+      {
+        "fr": "ballon",
+        "g": "m",
+        "nl": "boilervat",
+        "beeld": "ballon",
+        "ex": "Le ballon fait deux cents litres.",
+        "exnl": "Het boilervat is tweehonderd liter."
+      },
+      {
+        "fr": "bouche d'aspiration",
+        "g": "f",
+        "nl": "luchtaanzuiging",
+        "beeld": "bouche-d-aspiration",
+        "ex": "Ne bloquez pas la bouche d'aspiration.",
+        "exnl": "Blokkeer de luchtaanzuiging niet."
+      },
+      {
+        "fr": "programmateur",
+        "g": "m",
+        "nl": "programmeerklok",
+        "beeld": "programmateur",
+        "ex": "Le programmateur chauffe l'eau pendant les heures creuses.",
+        "exnl": "De programmeerklok verwarmt het water tijdens de daluren."
+      },
+      {
+        "fr": "dégivrage",
+        "g": "m",
+        "nl": "ontdooien",
+        "beeld": "degivrage",
+        "ex": "En hiver, l'appareil fait des cycles de dégivrage.",
+        "exnl": "In de winter ontdooit het toestel af en toe."
       }
     ],
     "zinnen": [
@@ -1796,6 +2244,38 @@
         "beeld": "consuel",
         "ex": "Pour une nouvelle installation, il faut l'attestation du Consuel.",
         "exnl": "Voor een nieuwe installatie heb je het Consuel-attest nodig."
+      },
+      {
+        "fr": "fusible",
+        "g": "m",
+        "nl": "zekering (smelt)",
+        "beeld": "fusible",
+        "ex": "Dans les vieux tableaux, il y a encore des fusibles.",
+        "exnl": "In oude kasten zitten nog smeltzekeringen."
+      },
+      {
+        "fr": "délesteur",
+        "g": "m",
+        "nl": "lastafschakelaar",
+        "beeld": "delesteur",
+        "ex": "Le délesteur coupe le chauffage quand on lance le four.",
+        "exnl": "De lastafschakelaar schakelt de verwarming af als je de oven aanzet."
+      },
+      {
+        "fr": "télérupteur",
+        "g": "m",
+        "nl": "teleruptor",
+        "beeld": "telerupteur",
+        "ex": "Le télérupteur allume la lumière depuis trois interrupteurs.",
+        "exnl": "De teleruptor schakelt het licht vanaf drie schakelaars."
+      },
+      {
+        "fr": "prise de courant",
+        "g": "f",
+        "nl": "stopcontact",
+        "beeld": "prise-de-courant",
+        "ex": "Cette prise de courant n'a pas de terre.",
+        "exnl": "Dit stopcontact heeft geen aarding."
       }
     ],
     "zinnen": [
@@ -1917,6 +2397,38 @@
         "beeld": "boite-d-encastrement",
         "ex": "Il faut une boîte d'encastrement pour chaque prise.",
         "exnl": "Voor elk stopcontact is een inbouwdoos nodig."
+      },
+      {
+        "fr": "domino",
+        "g": "m",
+        "nl": "kroonsteentje",
+        "beeld": "domino",
+        "ex": "Remplace les vieux dominos par des bornes automatiques.",
+        "exnl": "Vervang de oude kroonsteentjes door lasklemmen."
+      },
+      {
+        "fr": "cosse",
+        "g": "f",
+        "nl": "kabelschoen",
+        "beeld": "cosse",
+        "ex": "On sertit une cosse au bout du câble.",
+        "exnl": "We persen een kabelschoen op het uiteinde van de kabel."
+      },
+      {
+        "fr": "tire-fil",
+        "g": "m",
+        "nl": "trekveer",
+        "beeld": "tire-fil",
+        "ex": "Passe les fils dans la gaine avec un tire-fil.",
+        "exnl": "Trek de draden door de buis met een trekveer."
+      },
+      {
+        "fr": "goulotte",
+        "g": "f",
+        "nl": "kabelgoot",
+        "beeld": "goulotte",
+        "ex": "Les câbles passent dans une goulotte le long du mur.",
+        "exnl": "De kabels lopen in een kabelgoot langs de muur."
       }
     ],
     "zinnen": [
@@ -2039,6 +2551,38 @@
         "ex": "Mettez des gants de ménage pour l'eau de Javel.",
         "exnl": "Doe huishoudhandschoenen aan voor het bleekwater.",
         "lw": "les "
+      },
+      {
+        "fr": "chiffon microfibre",
+        "g": "m",
+        "nl": "microvezeldoek",
+        "beeld": "chiffon-microfibre",
+        "ex": "Un chiffon microfibre pour les vitres.",
+        "exnl": "Een microvezeldoek voor de ramen."
+      },
+      {
+        "fr": "désinfectant",
+        "g": "m",
+        "nl": "ontsmettingsmiddel",
+        "beeld": "desinfectant",
+        "ex": "Passez du désinfectant sur les poignées.",
+        "exnl": "Neem de klinken af met ontsmettingsmiddel."
+      },
+      {
+        "fr": "lave-linge",
+        "g": "m",
+        "nl": "wasmachine",
+        "beeld": "lave-linge",
+        "ex": "Le lave-linge est dans le cellier.",
+        "exnl": "De wasmachine staat in de bijkeuken."
+      },
+      {
+        "fr": "étendoir",
+        "g": "m",
+        "nl": "droogrek",
+        "beeld": "etendoir",
+        "ex": "Mettez l'étendoir au soleil.",
+        "exnl": "Zet het droogrek in de zon."
       }
     ],
     "zinnen": [
@@ -2159,6 +2703,38 @@
         "beeld": "garantie-decennale",
         "ex": "Vous avez une garantie décennale pour ces travaux ?",
         "exnl": "Heeft u een tienjarige waarborg voor deze werken?"
+      },
+      {
+        "fr": "délai",
+        "g": "m",
+        "nl": "termijn, wachttijd",
+        "beeld": "delai",
+        "ex": "Quel est le délai pour la livraison ?",
+        "exnl": "Hoe lang duurt de levering?"
+      },
+      {
+        "fr": "chantier",
+        "g": "m",
+        "nl": "werf, bouwplaats",
+        "beeld": "chantier",
+        "ex": "Le chantier doit être propre le soir.",
+        "exnl": "De werf moet 's avonds opgeruimd zijn."
+      },
+      {
+        "fr": "auto-entrepreneur",
+        "g": "m",
+        "nl": "zelfstandige (micro-entreprise)",
+        "beeld": "auto-entrepreneur",
+        "ex": "Il travaille comme auto-entrepreneur.",
+        "exnl": "Hij werkt als zelfstandige met een micro-entreprise."
+      },
+      {
+        "fr": "attestation d'assurance",
+        "g": "f",
+        "nl": "verzekeringsattest",
+        "beeld": "attestation-d-assurance",
+        "ex": "Vous pouvez m'envoyer votre attestation d'assurance décennale ?",
+        "exnl": "Kunt u me uw attest van de tienjarige verzekering sturen?"
       }
     ],
     "zinnen": [
@@ -2169,6 +2745,469 @@
       {
         "fr": "Le devis comprend la main-d'œuvre et le déplacement ?",
         "nl": "Zitten het werkloon en de verplaatsing in de offerte?"
+      }
+    ]
+  },
+  {
+    "id": "apotheek",
+    "titel": "Bij de apotheek",
+    "fr": "À la pharmacie",
+    "icoon": "💊",
+    "intro": "Vaak je eerste stop bij kleine kwalen: wat je zegt aan de toonbank, hoe je om een sneltest vraagt en wat er op het doosje staat. Paracetamol en ibuprofen vraag je in Frankrijk altijd aan de apotheker.",
+    "woorden": [
+      {
+        "fr": "ordonnance",
+        "g": "f",
+        "nl": "voorschrift",
+        "beeld": "ordonnance",
+        "ex": "Voici mon ordonnance et ma carte Vitale.",
+        "exnl": "Hier is mijn voorschrift en mijn carte Vitale."
+      },
+      {
+        "fr": "pharmacien",
+        "g": "m",
+        "nl": "apotheker",
+        "beeld": "pharmacien",
+        "ex": "Le pharmacien m'a conseillé un sirop.",
+        "exnl": "De apotheker raadde me een siroop aan."
+      },
+      {
+        "fr": "carte Vitale",
+        "g": "f",
+        "nl": "ziekteverzekeringskaart",
+        "beeld": "carte-vitale",
+        "ex": "Vous avez votre carte Vitale ?",
+        "exnl": "Hebt u uw carte Vitale bij?"
+      },
+      {
+        "fr": "boîte",
+        "g": "f",
+        "nl": "doosje (geneesmiddelen)",
+        "beeld": "boite",
+        "ex": "Je voudrais une boîte de Doliprane, s'il vous plaît.",
+        "exnl": "Ik wil graag een doosje Doliprane, alstublieft."
+      },
+      {
+        "fr": "comprimé",
+        "g": "m",
+        "nl": "tablet, pil",
+        "beeld": "comprime",
+        "ex": "Prenez un comprimé trois fois par jour.",
+        "exnl": "Neem drie keer per dag een tablet."
+      },
+      {
+        "fr": "gélule",
+        "g": "f",
+        "nl": "capsule",
+        "beeld": "gelule",
+        "ex": "Il faut avaler la gélule avec un verre d'eau.",
+        "exnl": "Je moet de capsule doorslikken met een glas water."
+      },
+      {
+        "fr": "sirop",
+        "g": "m",
+        "nl": "siroop",
+        "beeld": "sirop",
+        "ex": "Ce sirop est pour la toux sèche.",
+        "exnl": "Deze siroop is voor droge hoest."
+      },
+      {
+        "fr": "pommade",
+        "g": "f",
+        "nl": "zalf",
+        "beeld": "pommade",
+        "ex": "Mettez cette pommade deux fois par jour.",
+        "exnl": "Smeer deze zalf twee keer per dag."
+      },
+      {
+        "fr": "collyre",
+        "g": "m",
+        "nl": "oogdruppels",
+        "beeld": "collyre",
+        "ex": "J'ai besoin d'un collyre pour les yeux secs.",
+        "exnl": "Ik heb oogdruppels nodig voor droge ogen."
+      },
+      {
+        "fr": "pansement",
+        "g": "m",
+        "nl": "pleister, verband",
+        "beeld": "pansement",
+        "ex": "Vous avez des pansements pour une petite coupure ?",
+        "exnl": "Hebt u pleisters voor een klein sneetje?"
+      },
+      {
+        "fr": "thermomètre",
+        "g": "m",
+        "nl": "thermometer",
+        "beeld": "thermometre",
+        "ex": "Mon thermomètre indique trente-huit cinq.",
+        "exnl": "Mijn thermometer geeft achtendertig vijf aan."
+      },
+      {
+        "fr": "test rapide",
+        "g": "m",
+        "nl": "sneltest",
+        "beeld": "test-rapide",
+        "ex": "Vous pouvez me faire un test rapide pour l'angine ?",
+        "exnl": "Kunt u een sneltest doen voor keelontsteking?"
+      },
+      {
+        "fr": "antibiotique",
+        "g": "m",
+        "nl": "antibioticum",
+        "beeld": "antibiotique",
+        "ex": "Le test est positif, je vous donne un antibiotique.",
+        "exnl": "De test is positief, ik geef u een antibioticum."
+      },
+      {
+        "fr": "vaccin",
+        "g": "m",
+        "nl": "vaccin",
+        "beeld": "vaccin",
+        "ex": "On peut faire le vaccin contre la grippe ici ?",
+        "exnl": "Kan ik hier het griepvaccin krijgen?"
+      },
+      {
+        "fr": "notice",
+        "g": "f",
+        "nl": "bijsluiter",
+        "beeld": "notice",
+        "ex": "Lisez bien la notice avant de le prendre.",
+        "exnl": "Lees de bijsluiter goed voor je het neemt."
+      },
+      {
+        "fr": "pilulier",
+        "g": "m",
+        "nl": "pillendoos (per dag)",
+        "beeld": "pilulier",
+        "ex": "Le pilulier aide à ne pas oublier ses médicaments.",
+        "exnl": "De pillendoos helpt om je medicijnen niet te vergeten."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Où est la pharmacie de garde ?",
+        "nl": "Waar is de apotheek van wacht?"
+      },
+      {
+        "fr": "C'est sans ordonnance ?",
+        "nl": "Is dat zonder voorschrift?"
+      },
+      {
+        "fr": "J'ai mal à la gorge depuis trois jours.",
+        "nl": "Ik heb al drie dagen keelpijn."
+      },
+      {
+        "fr": "Vous avez le générique ?",
+        "nl": "Hebt u het generische middel?"
+      }
+    ]
+  },
+  {
+    "id": "op-de-weg",
+    "titel": "Op de weg en bij blikschade",
+    "fr": "Sur la route et en cas d'accrochage",
+    "icoon": "🚗",
+    "intro": "Rotondes, voorrang van rechts, smalle landweggetjes met een gracht ernaast, en wat je zegt als het toch even botst. Met deze woorden vul je ook samen een constat amiable in.",
+    "woorden": [
+      {
+        "fr": "rond-point",
+        "g": "m",
+        "nl": "rotonde",
+        "beeld": "rond-point",
+        "ex": "Au rond-point, prenez la deuxième sortie.",
+        "exnl": "Neem op de rotonde de tweede afslag."
+      },
+      {
+        "fr": "priorité à droite",
+        "g": "f",
+        "nl": "voorrang van rechts",
+        "beeld": "priorite-a-droite",
+        "ex": "Attention, ici c'est priorité à droite.",
+        "exnl": "Let op, hier geldt voorrang van rechts."
+      },
+      {
+        "fr": "cédez-le-passage",
+        "g": "m",
+        "nl": "voorrang verlenen (bord)",
+        "beeld": "cedez-le-passage",
+        "ex": "Il n'a pas respecté le cédez-le-passage.",
+        "exnl": "Hij heeft geen voorrang verleend."
+      },
+      {
+        "fr": "feu rouge",
+        "g": "m",
+        "nl": "rood licht",
+        "beeld": "feu-rouge",
+        "ex": "Il est passé au feu rouge.",
+        "exnl": "Hij reed door het rode licht."
+      },
+      {
+        "fr": "radar",
+        "g": "m",
+        "nl": "flitspaal",
+        "beeld": "radar",
+        "ex": "Ralentis, il y a un radar après le virage.",
+        "exnl": "Rij trager, er staat een flitspaal na de bocht."
+      },
+      {
+        "fr": "accotement",
+        "g": "m",
+        "nl": "berm",
+        "beeld": "accotement",
+        "ex": "Je me suis garé sur l'accotement pour le laisser passer.",
+        "exnl": "Ik ben in de berm gaan staan om hem te laten passeren."
+      },
+      {
+        "fr": "fossé",
+        "g": "m",
+        "nl": "gracht, sloot",
+        "beeld": "fosse",
+        "ex": "La voiture a glissé dans le fossé.",
+        "exnl": "De auto is in de gracht gegleden."
+      },
+      {
+        "fr": "gilet jaune",
+        "g": "m",
+        "nl": "fluohesje",
+        "beeld": "gilet-jaune",
+        "ex": "Mettez votre gilet jaune avant de sortir.",
+        "exnl": "Trek je fluohesje aan voor je uitstapt."
+      },
+      {
+        "fr": "triangle",
+        "g": "m",
+        "nl": "gevarendriehoek",
+        "beeld": "triangle",
+        "ex": "J'ai placé le triangle derrière la voiture.",
+        "exnl": "Ik heb de gevarendriehoek achter de auto gezet."
+      },
+      {
+        "fr": "constat amiable",
+        "g": "m",
+        "nl": "aanrijdingsformulier",
+        "beeld": "constat-amiable",
+        "ex": "On remplit le constat amiable ensemble ?",
+        "exnl": "Vullen we samen het aanrijdingsformulier in?"
+      },
+      {
+        "fr": "pare-chocs",
+        "g": "m",
+        "nl": "bumper",
+        "beeld": "pare-chocs",
+        "ex": "Mon pare-chocs arrière est enfoncé.",
+        "exnl": "Mijn achterbumper is ingedeukt."
+      },
+      {
+        "fr": "rétroviseur",
+        "g": "m",
+        "nl": "zijspiegel",
+        "beeld": "retroviseur",
+        "ex": "Il a cassé mon rétroviseur en me croisant.",
+        "exnl": "Hij brak mijn spiegel toen hij me kruiste."
+      },
+      {
+        "fr": "pare-brise",
+        "g": "m",
+        "nl": "voorruit",
+        "beeld": "pare-brise",
+        "ex": "Un caillou a fissuré le pare-brise.",
+        "exnl": "Een steentje heeft een barst in de voorruit gemaakt."
+      },
+      {
+        "fr": "rayure",
+        "g": "f",
+        "nl": "kras",
+        "beeld": "rayure",
+        "ex": "Il y a une longue rayure sur la portière.",
+        "exnl": "Er staat een lange kras op het portier."
+      },
+      {
+        "fr": "bosse",
+        "g": "f",
+        "nl": "deuk",
+        "beeld": "bosse",
+        "ex": "Ce n'est qu'une petite bosse.",
+        "exnl": "Het is maar een klein deukje."
+      },
+      {
+        "fr": "dépanneuse",
+        "g": "f",
+        "nl": "takelwagen",
+        "beeld": "depanneuse",
+        "ex": "La dépanneuse arrive dans une heure.",
+        "exnl": "De takelwagen komt over een uur."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "Personne n'est blessé ?",
+        "nl": "Is er niemand gewond?"
+      },
+      {
+        "fr": "Je vais reculer jusqu'à l'élargissement.",
+        "nl": "Ik rij achteruit tot de verbreding."
+      },
+      {
+        "fr": "Vous avez votre attestation d'assurance ?",
+        "nl": "Hebt u uw verzekeringsbewijs?"
+      },
+      {
+        "fr": "Je ne signe pas ce que je ne comprends pas.",
+        "nl": "Ik teken niet wat ik niet begrijp."
+      }
+    ]
+  },
+  {
+    "id": "septische-put",
+    "titel": "De septische put",
+    "fr": "L'assainissement individuel",
+    "icoon": "🚽",
+    "intro": "Geen riolering? Dan heb je een eigen installatie die de SPANC komt controleren. Met deze woorden praat je met de controleur, de vidangeur en de aannemer.",
+    "woorden": [
+      {
+        "fr": "fosse toutes eaux",
+        "g": "f",
+        "nl": "septische put (alle afvalwater)",
+        "beeld": "fosse-toutes-eaux",
+        "ex": "La fosse toutes eaux reçoit les eaux de la cuisine et des toilettes.",
+        "exnl": "De septische put ontvangt het water van keuken en toilet."
+      },
+      {
+        "fr": "fosse septique",
+        "g": "f",
+        "nl": "oude septische put (alleen toilet)",
+        "beeld": "fosse-septique",
+        "ex": "L'ancienne fosse septique n'est plus aux normes.",
+        "exnl": "De oude septische put voldoet niet meer aan de normen."
+      },
+      {
+        "fr": "bac à graisse",
+        "g": "m",
+        "nl": "vetvanger",
+        "beeld": "bac-a-graisse",
+        "ex": "Le bac à graisse doit être nettoyé régulièrement.",
+        "exnl": "De vetvanger moet regelmatig gereinigd worden."
+      },
+      {
+        "fr": "regard",
+        "g": "m",
+        "nl": "inspectieput, deksel",
+        "beeld": "regard",
+        "ex": "Le regard doit rester accessible pour le contrôle.",
+        "exnl": "De inspectieput moet bereikbaar blijven voor de controle."
+      },
+      {
+        "fr": "préfiltre",
+        "g": "m",
+        "nl": "voorfilter",
+        "beeld": "prefiltre",
+        "ex": "Il faut rincer le préfiltre une fois par an.",
+        "exnl": "De voorfilter moet je één keer per jaar spoelen."
+      },
+      {
+        "fr": "épandage",
+        "g": "m",
+        "nl": "infiltratieveld",
+        "beeld": "epandage",
+        "ex": "Ne plantez pas d'arbres sur l'épandage.",
+        "exnl": "Plant geen bomen op het infiltratieveld."
+      },
+      {
+        "fr": "filtre à sable",
+        "g": "m",
+        "nl": "zandfilter",
+        "beeld": "filtre-a-sable",
+        "ex": "Le sol est trop argileux, il faut un filtre à sable.",
+        "exnl": "De bodem is te kleiig, er is een zandfilter nodig."
+      },
+      {
+        "fr": "micro-station",
+        "g": "f",
+        "nl": "mini-zuiveringsinstallatie",
+        "beeld": "micro-station",
+        "ex": "La micro-station a besoin d'électricité.",
+        "exnl": "De mini-zuiveringsinstallatie heeft elektriciteit nodig."
+      },
+      {
+        "fr": "vidange",
+        "g": "f",
+        "nl": "ledigen (van de put)",
+        "beeld": "vidange",
+        "ex": "La dernière vidange date de quand ?",
+        "exnl": "Wanneer is de put voor het laatst geledigd?"
+      },
+      {
+        "fr": "vidangeur",
+        "g": "m",
+        "nl": "ruimer (agréé)",
+        "beeld": "vidangeur",
+        "ex": "Le vidangeur doit être agréé par la préfecture.",
+        "exnl": "De ruimer moet erkend zijn door de prefectuur."
+      },
+      {
+        "fr": "ventilation",
+        "g": "f",
+        "nl": "verluchting",
+        "beeld": "ventilation",
+        "ex": "La ventilation sort au-dessus du toit.",
+        "exnl": "De verluchting komt boven het dak uit."
+      },
+      {
+        "fr": "pompe de relevage",
+        "g": "f",
+        "nl": "opvoerpomp",
+        "beeld": "pompe-de-relevage",
+        "ex": "La pompe de relevage est tombée en panne.",
+        "exnl": "De opvoerpomp is stuk."
+      },
+      {
+        "fr": "eaux usées",
+        "g": "f",
+        "lw": "les ",
+        "nl": "afvalwater",
+        "beeld": "eaux-usees",
+        "ex": "Les eaux usées partent vers la fosse.",
+        "exnl": "Het afvalwater gaat naar de put."
+      },
+      {
+        "fr": "SPANC",
+        "g": "m",
+        "nl": "controledienst septische put",
+        "beeld": "spanc",
+        "ex": "Le SPANC passe pour le contrôle avant la vente.",
+        "exnl": "De SPANC komt controleren voor de verkoop."
+      },
+      {
+        "fr": "tout-à-l'égout",
+        "g": "m",
+        "nl": "riolering",
+        "beeld": "tout-a-l-egout",
+        "ex": "La maison n'est pas raccordée au tout-à-l'égout.",
+        "exnl": "Het huis is niet aangesloten op de riolering."
+      },
+      {
+        "fr": "bactéries",
+        "g": "f",
+        "lw": "les ",
+        "nl": "bacteriën",
+        "beeld": "bacteries",
+        "ex": "Évitez l'eau de Javel, elle tue les bactéries de la fosse.",
+        "exnl": "Vermijd bleekwater, dat doodt de bacteriën in de put."
+      }
+    ],
+    "zinnen": [
+      {
+        "fr": "L'installation est-elle conforme ?",
+        "nl": "Is de installatie conform?"
+      },
+      {
+        "fr": "Vous pouvez me donner le bordereau de vidange ?",
+        "nl": "Kunt u me het ledigingsbewijs geven?"
+      },
+      {
+        "fr": "Ça sent mauvais près du regard.",
+        "nl": "Het stinkt bij de inspectieput."
       }
     ]
   }

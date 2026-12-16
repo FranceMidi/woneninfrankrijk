@@ -406,6 +406,11 @@ nav.links .nav-leerpad { color: var(--terra); font-weight: 600; }
   .tk-kaart img { max-width: 33mm; margin: 0 auto; }
   .tk-kaart h2 { font-size: 14pt; line-height: 1.15; }
   .tk-nl { font-size: 11pt; margin: .5mm 0; }
+  /* 16 woorden: 4 kolommen x 4 rijen op 1 A4 */
+  .tk-kaarten.tk-16 { grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+  .tk-16 .tk-kaart img { max-width: 30mm; }
+  .tk-16 .tk-kaart h2 { font-size: 12pt; }
+  .tk-16 .tk-nl { font-size: 9.5pt; padding: 1px 8px; }
 }
 .tk-quiz { scroll-margin-top: 110px; } .tk-quiz .quiz { margin-inline: auto; }
 /* ---------- profiel: punten en beloningen ---------- */
