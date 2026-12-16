@@ -101,7 +101,7 @@ function newTel() {
   $("#tel-woorden").textContent = ["zéro " + nombre(+parts[0][1]), ...parts.slice(1).map((p) => (p[0] === "0" ? "zéro " + nombre(+p[1]) : nombre(+p)))].join(", ");
 }
 el.addEventListener("click", (e) => {
-  if (e.target.closest("[data-nr-play]")) { secret = rnd(0, 1) ? rnd(60, 99) : rnd(100, 2030); speak(nombre(secret)); $("#nr-fb").textContent = ""; $("#nr-guess").value = ""; $("#nr-guess").focus(); }
+  if (e.target.closest("[data-nr-play]")) { secret = rnd(0, 1) ? rnd(60, 99) : rnd(1900, 2030); speak(nombre(secret)); $("#nr-fb").textContent = ""; $("#nr-guess").value = ""; $("#nr-guess").focus(); }
   if (e.target.closest("[data-nr-check]")) {
     if (secret === null) return;
     const g = parseInt($("#nr-guess").value, 10), fb = $("#nr-fb"), ok = g === secret;
@@ -111,6 +111,6 @@ el.addEventListener("click", (e) => {
   if (e.target.closest("[data-klok]")) newKlok();
   if (e.target.closest("[data-klok-say]")) speak(informeel(klok.h, klok.m));
   if (e.target.closest("[data-tel]")) newTel();
-  if (e.target.closest("[data-tel-say]")) speak($("#tel-woorden").textContent);
+  if (e.target.closest("[data-tel-say]")) speak($("#tel-woorden").textContent, { stukken: $("#tel-woorden").textContent.split(", ") });
 });
 newKlok(); newTel();
