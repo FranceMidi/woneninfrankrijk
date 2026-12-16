@@ -19,7 +19,7 @@ import EN from "../i18n/en.mjs";
 const TALEN = {
   nl: { live: true, locale: "nl-BE", ogLocale: "nl_BE", taalNaam: "Nederlands" },
   fr: { live: true, ...FR },
-  en: { live: false, ...EN },
+  en: { live: true, ...EN },
 };
 const LIVE = Object.keys(TALEN).filter((t) => TALEN[t].live);
 let TAAL = "nl";
