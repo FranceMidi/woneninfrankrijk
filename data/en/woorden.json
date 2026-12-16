@@ -1,0 +1,5502 @@
+[
+ {
+  "fr": "maison",
+  "g": "f",
+  "en": "house",
+  "cat": "Home",
+  "ex": "Nous avons acheté une maison dans le Gard."
+ },
+ {
+  "fr": "appartement",
+  "g": "m",
+  "en": "flat, apartment",
+  "cat": "Home"
+ },
+ {
+  "fr": "loyer",
+  "g": "m",
+  "en": "rent (the amount)",
+  "cat": "Home",
+  "ex": "Le loyer est payé le 5 du mois."
+ },
+ {
+  "fr": "bail",
+  "g": "m",
+  "en": "lease, tenancy agreement",
+  "cat": "Home"
+ },
+ {
+  "fr": "propriétaire",
+  "g": "m",
+  "en": "owner, landlord",
+  "cat": "Home"
+ },
+ {
+  "fr": "locataire",
+  "g": "m",
+  "en": "tenant",
+  "cat": "Home"
+ },
+ {
+  "fr": "caution",
+  "g": "f",
+  "en": "guarantor; also: deposit",
+  "cat": "Home"
+ },
+ {
+  "fr": "dépôt de garantie",
+  "g": "m",
+  "en": "rental deposit",
+  "cat": "Home"
+ },
+ {
+  "fr": "état des lieux",
+  "g": "m",
+  "en": "check-in/check-out inventory",
+  "cat": "Home"
+ },
+ {
+  "fr": "charges",
+  "g": "f",
+  "pl": true,
+  "en": "service charges (on top of rent)",
+  "cat": "Home"
+ },
+ {
+  "fr": "clé",
+  "g": "f",
+  "en": "key",
+  "cat": "Home"
+ },
+ {
+  "fr": "toit",
+  "g": "m",
+  "en": "roof",
+  "cat": "Home"
+ },
+ {
+  "fr": "cuisine",
+  "g": "f",
+  "en": "kitchen",
+  "cat": "Home"
+ },
+ {
+  "fr": "salle de bains",
+  "g": "f",
+  "en": "bathroom",
+  "cat": "Home"
+ },
+ {
+  "fr": "chambre",
+  "g": "f",
+  "en": "bedroom",
+  "cat": "Home"
+ },
+ {
+  "fr": "salon",
+  "g": "m",
+  "en": "living room",
+  "cat": "Home"
+ },
+ {
+  "fr": "jardin",
+  "g": "m",
+  "en": "garden, yard",
+  "cat": "Home"
+ },
+ {
+  "fr": "piscine",
+  "g": "f",
+  "en": "swimming pool",
+  "cat": "Home"
+ },
+ {
+  "fr": "volet",
+  "g": "m",
+  "en": "shutter",
+  "cat": "Home"
+ },
+ {
+  "fr": "fenêtre",
+  "g": "f",
+  "en": "window",
+  "cat": "Home"
+ },
+ {
+  "fr": "porte",
+  "g": "f",
+  "en": "door",
+  "cat": "Home"
+ },
+ {
+  "fr": "mur",
+  "g": "m",
+  "en": "wall",
+  "cat": "Home"
+ },
+ {
+  "fr": "plafond",
+  "g": "m",
+  "en": "ceiling",
+  "cat": "Home"
+ },
+ {
+  "fr": "sol",
+  "g": "m",
+  "en": "floor",
+  "cat": "Home"
+ },
+ {
+  "fr": "chauffage",
+  "g": "m",
+  "en": "heating",
+  "cat": "Home"
+ },
+ {
+  "fr": "chaudière",
+  "g": "f",
+  "en": "boiler",
+  "cat": "Home"
+ },
+ {
+  "fr": "cheminée",
+  "g": "f",
+  "en": "fireplace, chimney",
+  "cat": "Home"
+ },
+ {
+  "fr": "poêle à bois",
+  "g": "m",
+  "en": "wood-burning stove",
+  "cat": "Home"
+ },
+ {
+  "fr": "fuite",
+  "g": "f",
+  "en": "leak",
+  "cat": "Home",
+  "ex": "Il y a une fuite sous l'évier."
+ },
+ {
+  "fr": "évier",
+  "g": "m",
+  "en": "kitchen sink",
+  "cat": "Home"
+ },
+ {
+  "fr": "robinet",
+  "g": "m",
+  "en": "tap, faucet",
+  "cat": "Home"
+ },
+ {
+  "fr": "prise",
+  "g": "f",
+  "en": "socket, plug",
+  "cat": "Home"
+ },
+ {
+  "fr": "compteur",
+  "g": "m",
+  "en": "meter (electricity, water)",
+  "cat": "Home"
+ },
+ {
+  "fr": "facture",
+  "g": "f",
+  "en": "invoice, bill",
+  "cat": "Home"
+ },
+ {
+  "fr": "fosse septique",
+  "g": "f",
+  "en": "septic tank",
+  "cat": "Home"
+ },
+ {
+  "fr": "tout-à-l'égout",
+  "g": "m",
+  "en": "mains sewer",
+  "cat": "Home"
+ },
+ {
+  "fr": "plombier",
+  "g": "m",
+  "en": "plumber",
+  "cat": "Home"
+ },
+ {
+  "fr": "électricien",
+  "g": "m",
+  "en": "electrician",
+  "cat": "Home"
+ },
+ {
+  "fr": "devis",
+  "g": "m",
+  "en": "quote, estimate",
+  "cat": "Home",
+  "ex": "Pouvez-vous me faire un devis ?"
+ },
+ {
+  "fr": "travaux",
+  "g": "m",
+  "pl": true,
+  "en": "building work, renovation",
+  "cat": "Home"
+ },
+ {
+  "fr": "poubelle",
+  "g": "f",
+  "en": "bin, trash can",
+  "cat": "Home"
+ },
+ {
+  "fr": "déchetterie",
+  "g": "f",
+  "en": "recycling centre, tip",
+  "cat": "Home"
+ },
+ {
+  "fr": "voisin",
+  "g": "m",
+  "en": "neighbour (man)",
+  "cat": "Home"
+ },
+ {
+  "fr": "voisine",
+  "g": "f",
+  "en": "neighbour (woman)",
+  "cat": "Home"
+ },
+ {
+  "fr": "mairie",
+  "g": "f",
+  "en": "town hall",
+  "cat": "Paperwork",
+  "ex": "Je dois passer à la mairie."
+ },
+ {
+  "fr": "préfecture",
+  "g": "f",
+  "en": "prefecture",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "impôts",
+  "g": "m",
+  "pl": true,
+  "en": "taxes",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "avis d'imposition",
+  "g": "m",
+  "en": "tax assessment notice",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "déclaration",
+  "g": "f",
+  "en": "declaration, return",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "formulaire",
+  "g": "m",
+  "en": "form",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "justificatif de domicile",
+  "g": "m",
+  "en": "proof of address",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "pièce d'identité",
+  "g": "f",
+  "en": "ID document",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "carte d'identité",
+  "g": "f",
+  "en": "identity card",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "passeport",
+  "g": "m",
+  "en": "passport",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "acte de naissance",
+  "g": "m",
+  "en": "birth certificate",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "livret de famille",
+  "g": "m",
+  "en": "family record book",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "rendez-vous",
+  "g": "m",
+  "en": "appointment",
+  "cat": "Paperwork",
+  "ex": "J'ai rendez-vous à dix heures."
+ },
+ {
+  "fr": "guichet",
+  "g": "m",
+  "en": "counter, window (at an office)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "dossier",
+  "g": "m",
+  "en": "file, case",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "signature",
+  "g": "f",
+  "en": "signature",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "courrier",
+  "g": "m",
+  "en": "mail, letter",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "lettre recommandée",
+  "g": "f",
+  "en": "registered letter",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "délai",
+  "g": "m",
+  "en": "deadline, time limit",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "amende",
+  "g": "f",
+  "en": "fine",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "notaire",
+  "g": "m",
+  "en": "notaire (notary)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "assurance",
+  "g": "f",
+  "en": "insurance",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "banque",
+  "g": "f",
+  "en": "bank",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "compte",
+  "g": "m",
+  "en": "account (bank)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "virement",
+  "g": "m",
+  "en": "bank transfer",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "prélèvement",
+  "g": "m",
+  "en": "direct debit",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "chèque",
+  "g": "m",
+  "en": "cheque, check",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "retraite",
+  "g": "f",
+  "en": "pension, retirement",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "médecin",
+  "g": "m",
+  "en": "doctor",
+  "cat": "Health",
+  "ex": "Je voudrais prendre rendez-vous avec le médecin."
+ },
+ {
+  "fr": "médecin traitant",
+  "g": "m",
+  "en": "GP, family doctor (registered)",
+  "cat": "Health"
+ },
+ {
+  "fr": "ordonnance",
+  "g": "f",
+  "en": "prescription",
+  "cat": "Health"
+ },
+ {
+  "fr": "pharmacie",
+  "g": "f",
+  "en": "pharmacy, chemist",
+  "cat": "Health"
+ },
+ {
+  "fr": "pharmacie de garde",
+  "g": "f",
+  "en": "on-duty pharmacy",
+  "cat": "Health"
+ },
+ {
+  "fr": "médicament",
+  "g": "m",
+  "en": "medicine",
+  "cat": "Health"
+ },
+ {
+  "fr": "mutuelle",
+  "g": "f",
+  "en": "top-up health insurance",
+  "cat": "Health"
+ },
+ {
+  "fr": "carte Vitale",
+  "g": "f",
+  "en": "French health insurance card",
+  "cat": "Health"
+ },
+ {
+  "fr": "remboursement",
+  "g": "m",
+  "en": "reimbursement",
+  "cat": "Health"
+ },
+ {
+  "fr": "urgences",
+  "g": "f",
+  "pl": true,
+  "en": "A&E, emergency room",
+  "cat": "Health"
+ },
+ {
+  "fr": "hôpital",
+  "g": "m",
+  "en": "hospital",
+  "cat": "Health"
+ },
+ {
+  "fr": "infirmière",
+  "g": "f",
+  "en": "nurse (woman)",
+  "cat": "Health"
+ },
+ {
+  "fr": "infirmier",
+  "g": "m",
+  "en": "nurse (man)",
+  "cat": "Health"
+ },
+ {
+  "fr": "dentiste",
+  "g": "m",
+  "en": "dentist",
+  "cat": "Health"
+ },
+ {
+  "fr": "ophtalmologiste",
+  "g": "m",
+  "en": "eye specialist",
+  "cat": "Health"
+ },
+ {
+  "fr": "kiné",
+  "g": "m",
+  "en": "physio",
+  "cat": "Health"
+ },
+ {
+  "fr": "douleur",
+  "g": "f",
+  "en": "pain",
+  "cat": "Health",
+  "ex": "J'ai une douleur au dos."
+ },
+ {
+  "fr": "fièvre",
+  "g": "f",
+  "en": "fever",
+  "cat": "Health"
+ },
+ {
+  "fr": "toux",
+  "g": "f",
+  "en": "cough",
+  "cat": "Health"
+ },
+ {
+  "fr": "rhume",
+  "g": "m",
+  "en": "cold",
+  "cat": "Health"
+ },
+ {
+  "fr": "grippe",
+  "g": "f",
+  "en": "flu",
+  "cat": "Health"
+ },
+ {
+  "fr": "piqûre",
+  "g": "f",
+  "en": "injection; insect bite",
+  "cat": "Health"
+ },
+ {
+  "fr": "vaccin",
+  "g": "m",
+  "en": "vaccine",
+  "cat": "Health"
+ },
+ {
+  "fr": "analyse de sang",
+  "g": "f",
+  "en": "blood test",
+  "cat": "Health"
+ },
+ {
+  "fr": "radio",
+  "g": "f",
+  "en": "X-ray",
+  "cat": "Health"
+ },
+ {
+  "fr": "dos",
+  "g": "m",
+  "en": "back",
+  "cat": "Health"
+ },
+ {
+  "fr": "ventre",
+  "g": "m",
+  "en": "stomach, belly",
+  "cat": "Health"
+ },
+ {
+  "fr": "tête",
+  "g": "f",
+  "en": "head",
+  "cat": "Health"
+ },
+ {
+  "fr": "gorge",
+  "g": "f",
+  "en": "throat",
+  "cat": "Health"
+ },
+ {
+  "fr": "dent",
+  "g": "f",
+  "en": "tooth",
+  "cat": "Health"
+ },
+ {
+  "fr": "boulangerie",
+  "g": "f",
+  "en": "bakery",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pain",
+  "g": "m",
+  "en": "bread",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "baguette",
+  "g": "f",
+  "en": "baguette",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "croissant",
+  "g": "m",
+  "en": "croissant",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "boucherie",
+  "g": "f",
+  "en": "butcher's",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "viande",
+  "g": "f",
+  "en": "meat",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poisson",
+  "g": "m",
+  "en": "fish",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "fromage",
+  "g": "m",
+  "en": "cheese",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "marché",
+  "g": "m",
+  "en": "market",
+  "cat": "Shops & food",
+  "ex": "Le marché, c'est le jeudi matin."
+ },
+ {
+  "fr": "supermarché",
+  "g": "m",
+  "en": "supermarket",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "caisse",
+  "g": "f",
+  "en": "till, checkout",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "sac",
+  "g": "m",
+  "en": "bag",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "prix",
+  "g": "m",
+  "en": "price",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "monnaie",
+  "g": "f",
+  "en": "change (coins)",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "reçu",
+  "g": "m",
+  "en": "receipt",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "vin",
+  "g": "m",
+  "en": "wine",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "bière",
+  "g": "f",
+  "en": "beer",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "eau",
+  "g": "f",
+  "en": "water",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "café",
+  "g": "m",
+  "en": "coffee, café",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "lait",
+  "g": "m",
+  "en": "milk",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "beurre",
+  "g": "m",
+  "en": "butter",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "œuf",
+  "g": "m",
+  "en": "egg",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pomme de terre",
+  "g": "f",
+  "en": "potato",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "tomate",
+  "g": "f",
+  "en": "tomato",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "fraise",
+  "g": "f",
+  "en": "strawberry",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pêche",
+  "g": "f",
+  "en": "peach",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "olive",
+  "g": "f",
+  "en": "olive",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "huile",
+  "g": "f",
+  "en": "oil",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "sel",
+  "g": "m",
+  "en": "salt",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poivre",
+  "g": "m",
+  "en": "pepper",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "addition",
+  "g": "f",
+  "en": "bill, check (restaurant)",
+  "cat": "Shops & food",
+  "ex": "L'addition, s'il vous plaît."
+ },
+ {
+  "fr": "plat du jour",
+  "g": "m",
+  "en": "dish of the day",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "voiture",
+  "g": "f",
+  "en": "car",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "permis de conduire",
+  "g": "m",
+  "en": "driving licence",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "carte grise",
+  "g": "f",
+  "en": "vehicle registration document (V5C)",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "plaque d'immatriculation",
+  "g": "f",
+  "en": "number plate, license plate",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "contrôle technique",
+  "g": "m",
+  "en": "roadworthiness test (MOT)",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "garage",
+  "g": "m",
+  "en": "garage",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "pneu",
+  "g": "m",
+  "en": "tyre, tire",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "frein",
+  "g": "m",
+  "en": "brake",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "essence",
+  "g": "f",
+  "en": "petrol, gas",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "gazole",
+  "g": "m",
+  "en": "diesel",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "station-service",
+  "g": "f",
+  "en": "petrol station, gas station",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "péage",
+  "g": "m",
+  "en": "toll booth",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "autoroute",
+  "g": "f",
+  "en": "motorway, highway",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "route",
+  "g": "f",
+  "en": "road",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "rond-point",
+  "g": "m",
+  "en": "roundabout",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "feu",
+  "g": "m",
+  "en": "traffic light; also: fire",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "stationnement",
+  "g": "m",
+  "en": "parking",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "parking",
+  "g": "m",
+  "en": "car park, parking lot",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "gare",
+  "g": "f",
+  "en": "railway station",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "train",
+  "g": "m",
+  "en": "train",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "billet",
+  "g": "m",
+  "en": "ticket",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "vélo",
+  "g": "m",
+  "en": "bike",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "panne",
+  "g": "f",
+  "en": "breakdown",
+  "cat": "Car & transport",
+  "ex": "Ma voiture est en panne."
+ },
+ {
+  "fr": "accident",
+  "g": "m",
+  "en": "accident",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "constat amiable",
+  "g": "m",
+  "en": "accident report form",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "travail",
+  "g": "m",
+  "en": "work",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "emploi",
+  "g": "m",
+  "en": "job",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "contrat",
+  "g": "m",
+  "en": "contract",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "salaire",
+  "g": "m",
+  "en": "salary, wages",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "patron",
+  "g": "m",
+  "en": "boss",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "entreprise",
+  "g": "f",
+  "en": "company",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "réunion",
+  "g": "f",
+  "en": "meeting",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "école",
+  "g": "f",
+  "en": "school",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "maternelle",
+  "g": "f",
+  "en": "nursery school (3-6)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "collège",
+  "g": "m",
+  "en": "middle school (11-15)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "lycée",
+  "g": "m",
+  "en": "high school, sixth form (15-18)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "cantine",
+  "g": "f",
+  "en": "school canteen",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "cartable",
+  "g": "m",
+  "en": "school bag",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "cahier",
+  "g": "m",
+  "en": "exercise book",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "devoirs",
+  "g": "m",
+  "pl": true,
+  "en": "homework",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "vacances",
+  "g": "f",
+  "pl": true,
+  "en": "holidays, vacation",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "rentrée",
+  "g": "f",
+  "en": "back to school (September)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "soleil",
+  "g": "m",
+  "en": "sun",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "pluie",
+  "g": "f",
+  "en": "rain",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "orage",
+  "g": "m",
+  "en": "thunderstorm",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "vent",
+  "g": "m",
+  "en": "wind",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "mistral",
+  "g": "m",
+  "en": "mistral (cold north wind)",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "chaleur",
+  "g": "f",
+  "en": "heat",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "canicule",
+  "g": "f",
+  "en": "heatwave",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "incendie",
+  "g": "m",
+  "en": "fire",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "forêt",
+  "g": "f",
+  "en": "forest",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "rivière",
+  "g": "f",
+  "en": "river",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "mer",
+  "g": "f",
+  "en": "sea",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "plage",
+  "g": "f",
+  "en": "beach",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "montagne",
+  "g": "f",
+  "en": "mountain",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "garrigue",
+  "g": "f",
+  "en": "garrigue (dry scrubland)",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "vigne",
+  "g": "f",
+  "en": "vine, vineyard",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "olivier",
+  "g": "m",
+  "en": "olive tree",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "cigale",
+  "g": "f",
+  "en": "cicada",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "moustique",
+  "g": "m",
+  "en": "mosquito",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "sanglier",
+  "g": "m",
+  "en": "wild boar",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "chasse",
+  "g": "f",
+  "en": "hunting",
+  "cat": "Nature & weather"
+ },
+ {
+  "fr": "mari",
+  "g": "m",
+  "en": "husband",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "femme",
+  "g": "f",
+  "en": "woman, wife",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "enfant",
+  "g": "m",
+  "en": "child",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "fils",
+  "g": "m",
+  "en": "son",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "fille",
+  "g": "f",
+  "en": "daughter; girl",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "ami",
+  "g": "m",
+  "en": "friend (man)",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "amie",
+  "g": "f",
+  "en": "friend (woman)",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "facteur",
+  "g": "m",
+  "en": "postman, mail carrier",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "colis",
+  "g": "m",
+  "en": "parcel",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "anniversaire",
+  "g": "m",
+  "en": "birthday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "fête",
+  "g": "f",
+  "en": "party, celebration",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "semaine",
+  "g": "f",
+  "en": "week",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mois",
+  "g": "m",
+  "en": "month",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "année",
+  "g": "f",
+  "en": "year",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "heure",
+  "g": "f",
+  "en": "hour, time",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "journée",
+  "g": "f",
+  "en": "day (the whole day)",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "matin",
+  "g": "m",
+  "en": "morning",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "soir",
+  "g": "m",
+  "en": "evening",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "téléphone",
+  "g": "m",
+  "en": "telephone",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "portable",
+  "g": "m",
+  "en": "mobile, cell phone",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "grenier",
+  "g": "m",
+  "en": "attic",
+  "cat": "Home"
+ },
+ {
+  "fr": "cave",
+  "g": "f",
+  "en": "cellar",
+  "cat": "Home"
+ },
+ {
+  "fr": "escalier",
+  "g": "m",
+  "en": "stairs",
+  "cat": "Home"
+ },
+ {
+  "fr": "couloir",
+  "g": "m",
+  "en": "hallway, corridor",
+  "cat": "Home"
+ },
+ {
+  "fr": "entrée",
+  "g": "f",
+  "en": "entrance hall; starter",
+  "cat": "Home"
+ },
+ {
+  "fr": "buanderie",
+  "g": "f",
+  "en": "utility room",
+  "cat": "Home"
+ },
+ {
+  "fr": "terrasse",
+  "g": "f",
+  "en": "terrace, patio",
+  "cat": "Home"
+ },
+ {
+  "fr": "balcon",
+  "g": "m",
+  "en": "balcony",
+  "cat": "Home"
+ },
+ {
+  "fr": "toilettes",
+  "g": "f",
+  "pl": true,
+  "en": "toilet",
+  "cat": "Home"
+ },
+ {
+  "fr": "lavabo",
+  "g": "m",
+  "en": "washbasin",
+  "cat": "Home"
+ },
+ {
+  "fr": "douche",
+  "g": "f",
+  "en": "shower",
+  "cat": "Home"
+ },
+ {
+  "fr": "baignoire",
+  "g": "f",
+  "en": "bathtub",
+  "cat": "Home"
+ },
+ {
+  "fr": "carrelage",
+  "g": "m",
+  "en": "tiles, tiled floor",
+  "cat": "Home"
+ },
+ {
+  "fr": "parquet",
+  "g": "m",
+  "en": "parquet, wooden floor",
+  "cat": "Home"
+ },
+ {
+  "fr": "tuile",
+  "g": "f",
+  "en": "roof tile",
+  "cat": "Home"
+ },
+ {
+  "fr": "gouttière",
+  "g": "f",
+  "en": "gutter",
+  "cat": "Home"
+ },
+ {
+  "fr": "isolation",
+  "g": "f",
+  "en": "insulation",
+  "cat": "Home"
+ },
+ {
+  "fr": "humidité",
+  "g": "f",
+  "en": "damp",
+  "cat": "Home"
+ },
+ {
+  "fr": "moisissure",
+  "g": "f",
+  "en": "mould",
+  "cat": "Home"
+ },
+ {
+  "fr": "fissure",
+  "g": "f",
+  "en": "crack",
+  "cat": "Home"
+ },
+ {
+  "fr": "serrure",
+  "g": "f",
+  "en": "lock",
+  "cat": "Home"
+ },
+ {
+  "fr": "interrupteur",
+  "g": "m",
+  "en": "light switch",
+  "cat": "Home"
+ },
+ {
+  "fr": "ampoule",
+  "g": "f",
+  "en": "light bulb",
+  "cat": "Home"
+ },
+ {
+  "fr": "disjoncteur",
+  "g": "m",
+  "en": "circuit breaker",
+  "cat": "Home"
+ },
+ {
+  "fr": "tableau électrique",
+  "g": "m",
+  "en": "fuse box",
+  "cat": "Home"
+ },
+ {
+  "fr": "radiateur",
+  "g": "m",
+  "en": "radiator",
+  "cat": "Home"
+ },
+ {
+  "fr": "climatisation",
+  "g": "f",
+  "en": "air conditioning",
+  "cat": "Home"
+ },
+ {
+  "fr": "pompe à chaleur",
+  "g": "f",
+  "en": "heat pump",
+  "cat": "Home"
+ },
+ {
+  "fr": "panneau solaire",
+  "g": "m",
+  "en": "solar panel",
+  "cat": "Home"
+ },
+ {
+  "fr": "ballon d'eau chaude",
+  "g": "m",
+  "en": "hot water tank",
+  "cat": "Home"
+ },
+ {
+  "fr": "citerne",
+  "g": "f",
+  "en": "tank (gas, water)",
+  "cat": "Home"
+ },
+ {
+  "fr": "puits",
+  "g": "m",
+  "en": "well",
+  "cat": "Home"
+ },
+ {
+  "fr": "forage",
+  "g": "m",
+  "en": "borehole",
+  "cat": "Home"
+ },
+ {
+  "fr": "portail",
+  "g": "m",
+  "en": "gate",
+  "cat": "Home"
+ },
+ {
+  "fr": "clôture",
+  "g": "f",
+  "en": "fence",
+  "cat": "Home"
+ },
+ {
+  "fr": "haie",
+  "g": "f",
+  "hAspire": true,
+  "en": "hedge",
+  "cat": "Home"
+ },
+ {
+  "fr": "muret",
+  "g": "m",
+  "en": "low wall",
+  "cat": "Home"
+ },
+ {
+  "fr": "allée",
+  "g": "f",
+  "en": "drive, path",
+  "cat": "Home"
+ },
+ {
+  "fr": "boîte aux lettres",
+  "g": "f",
+  "en": "letterbox, mailbox",
+  "cat": "Home"
+ },
+ {
+  "fr": "sonnette",
+  "g": "f",
+  "en": "doorbell",
+  "cat": "Home"
+ },
+ {
+  "fr": "interphone",
+  "g": "m",
+  "en": "intercom",
+  "cat": "Home"
+ },
+ {
+  "fr": "meuble",
+  "g": "m",
+  "en": "piece of furniture",
+  "cat": "Home"
+ },
+ {
+  "fr": "armoire",
+  "g": "f",
+  "en": "wardrobe",
+  "cat": "Home"
+ },
+ {
+  "fr": "placard",
+  "g": "m",
+  "en": "built-in cupboard",
+  "cat": "Home"
+ },
+ {
+  "fr": "lit",
+  "g": "m",
+  "en": "bed",
+  "cat": "Home"
+ },
+ {
+  "fr": "canapé",
+  "g": "m",
+  "en": "sofa, couch",
+  "cat": "Home"
+ },
+ {
+  "fr": "table",
+  "g": "f",
+  "en": "table",
+  "cat": "Home"
+ },
+ {
+  "fr": "chaise",
+  "g": "f",
+  "en": "chair",
+  "cat": "Home"
+ },
+ {
+  "fr": "étagère",
+  "g": "f",
+  "en": "shelf",
+  "cat": "Home"
+ },
+ {
+  "fr": "tapis",
+  "g": "m",
+  "en": "rug, carpet",
+  "cat": "Home"
+ },
+ {
+  "fr": "rideau",
+  "g": "m",
+  "en": "curtain",
+  "cat": "Home"
+ },
+ {
+  "fr": "miroir",
+  "g": "m",
+  "en": "mirror",
+  "cat": "Home"
+ },
+ {
+  "fr": "lampe",
+  "g": "f",
+  "en": "lamp",
+  "cat": "Home"
+ },
+ {
+  "fr": "couverture",
+  "g": "f",
+  "en": "blanket",
+  "cat": "Home"
+ },
+ {
+  "fr": "oreiller",
+  "g": "m",
+  "en": "pillow",
+  "cat": "Home"
+ },
+ {
+  "fr": "drap",
+  "g": "m",
+  "en": "sheet",
+  "cat": "Home"
+ },
+ {
+  "fr": "déménagement",
+  "g": "m",
+  "en": "move (house)",
+  "cat": "Home"
+ },
+ {
+  "fr": "carton",
+  "g": "m",
+  "en": "cardboard box",
+  "cat": "Home"
+ },
+ {
+  "fr": "agence immobilière",
+  "g": "f",
+  "en": "estate agent, real estate agency",
+  "cat": "Home"
+ },
+ {
+  "fr": "loyer charges comprises",
+  "g": "m",
+  "en": "rent including charges",
+  "cat": "Home"
+ },
+ {
+  "fr": "colocation",
+  "g": "f",
+  "en": "flat-share",
+  "cat": "Home"
+ },
+ {
+  "fr": "four",
+  "g": "m",
+  "en": "oven",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "micro-ondes",
+  "g": "m",
+  "en": "microwave",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "réfrigérateur",
+  "g": "m",
+  "en": "fridge, refrigerator",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "frigo",
+  "g": "m",
+  "en": "fridge",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "congélateur",
+  "g": "m",
+  "en": "freezer",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "lave-vaisselle",
+  "g": "m",
+  "en": "dishwasher",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "lave-linge",
+  "g": "m",
+  "en": "washing machine",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "sèche-linge",
+  "g": "m",
+  "en": "tumble dryer",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "plaque de cuisson",
+  "g": "f",
+  "en": "hob, cooktop",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "hotte",
+  "g": "f",
+  "hAspire": true,
+  "en": "cooker hood",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "casserole",
+  "g": "f",
+  "en": "saucepan",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "poêle",
+  "g": "f",
+  "en": "frying pan",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "assiette",
+  "g": "f",
+  "en": "plate",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "verre",
+  "g": "m",
+  "en": "glass",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "tasse",
+  "g": "f",
+  "en": "cup",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "bol",
+  "g": "m",
+  "en": "bowl",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "couteau",
+  "g": "m",
+  "en": "knife",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "fourchette",
+  "g": "f",
+  "en": "fork",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "cuillère",
+  "g": "f",
+  "en": "spoon",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "nappe",
+  "g": "f",
+  "en": "tablecloth",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "serviette",
+  "g": "f",
+  "en": "napkin; towel",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "éponge",
+  "g": "f",
+  "en": "sponge",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "balai",
+  "g": "m",
+  "en": "broom",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "aspirateur",
+  "g": "m",
+  "en": "vacuum cleaner",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "seau",
+  "g": "m",
+  "en": "bucket",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "lessive",
+  "g": "f",
+  "en": "washing powder; the laundry",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "fer à repasser",
+  "g": "m",
+  "en": "iron",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "poubelle jaune",
+  "g": "f",
+  "en": "yellow recycling bin",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "sac-poubelle",
+  "g": "m",
+  "en": "bin bag, trash bag",
+  "cat": "Kitchen & housework"
+ },
+ {
+  "fr": "pelouse",
+  "g": "f",
+  "en": "lawn",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "tondeuse",
+  "g": "f",
+  "en": "lawnmower",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "arrosoir",
+  "g": "m",
+  "en": "watering can",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "tuyau d'arrosage",
+  "g": "m",
+  "en": "garden hose",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "potager",
+  "g": "m",
+  "en": "vegetable garden",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "graine",
+  "g": "f",
+  "en": "seed",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "arbre",
+  "g": "m",
+  "en": "tree",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "fleur",
+  "g": "f",
+  "en": "flower",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "feuille",
+  "g": "f",
+  "en": "leaf",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "branche",
+  "g": "f",
+  "en": "branch",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "racine",
+  "g": "f",
+  "en": "root",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "terre",
+  "g": "f",
+  "en": "soil; land",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "pierre",
+  "g": "f",
+  "en": "stone",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "bois",
+  "g": "m",
+  "en": "wood; woods",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "bûche",
+  "g": "f",
+  "en": "log",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "débroussailleuse",
+  "g": "f",
+  "en": "brush cutter, strimmer",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "tronçonneuse",
+  "g": "f",
+  "en": "chainsaw",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "sécateur",
+  "g": "m",
+  "en": "pruning shears, secateurs",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "pelle",
+  "g": "f",
+  "en": "shovel, spade",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "râteau",
+  "g": "m",
+  "en": "rake",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "brouette",
+  "g": "f",
+  "en": "wheelbarrow",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "échelle",
+  "g": "f",
+  "en": "ladder",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "marteau",
+  "g": "m",
+  "en": "hammer",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "clou",
+  "g": "m",
+  "en": "nail",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "vis",
+  "g": "f",
+  "en": "screw",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "tournevis",
+  "g": "m",
+  "en": "screwdriver",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "perceuse",
+  "g": "f",
+  "en": "drill",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "scie",
+  "g": "f",
+  "en": "saw",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "pince",
+  "g": "f",
+  "en": "pliers",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "clé à molette",
+  "g": "f",
+  "en": "adjustable spanner, wrench",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "colle",
+  "g": "f",
+  "en": "glue",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "peinture",
+  "g": "f",
+  "en": "paint",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "pinceau",
+  "g": "m",
+  "en": "paintbrush",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "rouleau",
+  "g": "m",
+  "en": "paint roller",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "mètre",
+  "g": "m",
+  "en": "metre; tape measure",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "ciment",
+  "g": "m",
+  "en": "cement",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "sable",
+  "g": "m",
+  "en": "sand",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "brique",
+  "g": "f",
+  "en": "brick",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "parpaing",
+  "g": "m",
+  "en": "breeze block, cinder block",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "quincaillerie",
+  "g": "f",
+  "en": "hardware shop",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "magasin de bricolage",
+  "g": "m",
+  "en": "DIY store",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "administration",
+  "g": "f",
+  "en": "administration",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "démarche",
+  "g": "f",
+  "en": "step, procedure",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "attestation",
+  "g": "f",
+  "en": "certificate, written statement",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "certificat",
+  "g": "m",
+  "en": "certificate",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "photocopie",
+  "g": "f",
+  "en": "photocopy",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "copie",
+  "g": "f",
+  "en": "copy",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "original",
+  "g": "m",
+  "en": "original",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "tampon",
+  "g": "m",
+  "en": "stamp (rubber)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "numéro fiscal",
+  "g": "m",
+  "en": "tax number",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "numéro de sécurité sociale",
+  "g": "m",
+  "en": "social security number",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "revenu",
+  "g": "m",
+  "en": "income",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "taxe foncière",
+  "g": "f",
+  "en": "property tax (owners)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "taxe d'habitation",
+  "g": "f",
+  "en": "council tax (now mainly second homes)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "TVA",
+  "g": "f",
+  "en": "VAT",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "facture d'électricité",
+  "g": "f",
+  "en": "electricity bill",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "relevé de compte",
+  "g": "m",
+  "en": "bank statement",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "RIB",
+  "g": "m",
+  "en": "bank details (IBAN slip)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "carte bancaire",
+  "g": "f",
+  "en": "bank card",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "distributeur",
+  "g": "m",
+  "en": "cash machine, ATM",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "code secret",
+  "g": "m",
+  "en": "PIN code",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "espèces",
+  "g": "f",
+  "pl": true,
+  "en": "cash",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "somme",
+  "g": "f",
+  "en": "sum, amount",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "remboursement anticipé",
+  "g": "m",
+  "en": "early repayment",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "prêt",
+  "g": "m",
+  "en": "loan",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "crédit",
+  "g": "m",
+  "en": "credit",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "intérêts",
+  "g": "m",
+  "pl": true,
+  "en": "interest",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "épargne",
+  "g": "f",
+  "en": "savings",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "assurance vie",
+  "g": "f",
+  "en": "life insurance (savings product)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "succession",
+  "g": "f",
+  "en": "estate, inheritance",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "héritier",
+  "g": "m",
+  "en": "heir",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "testament",
+  "g": "m",
+  "en": "will",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "donation",
+  "g": "f",
+  "en": "gift (legal)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "contrat de mariage",
+  "g": "m",
+  "en": "marriage contract, prenup",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "PACS",
+  "g": "m",
+  "en": "PACS (civil partnership)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "mariage",
+  "g": "m",
+  "en": "marriage, wedding",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "divorce",
+  "g": "m",
+  "en": "divorce",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "naissance",
+  "g": "f",
+  "en": "birth",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "décès",
+  "g": "m",
+  "en": "death",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "obsèques",
+  "g": "f",
+  "pl": true,
+  "en": "funeral",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "cimetière",
+  "g": "m",
+  "en": "cemetery",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "maire",
+  "g": "m",
+  "en": "mayor",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "conseil municipal",
+  "g": "m",
+  "en": "town council",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "élection",
+  "g": "f",
+  "en": "election",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "bureau de vote",
+  "g": "m",
+  "en": "polling station",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "liste électorale",
+  "g": "f",
+  "en": "electoral roll",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "permis de construire",
+  "g": "m",
+  "en": "building permit",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "déclaration préalable",
+  "g": "f",
+  "en": "prior declaration (small works)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "cadastre",
+  "g": "m",
+  "en": "land registry",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "parcelle",
+  "g": "f",
+  "en": "plot (of land)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "gendarmerie",
+  "g": "f",
+  "en": "gendarmerie (rural police)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "commissariat",
+  "g": "m",
+  "en": "police station",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "plainte",
+  "g": "f",
+  "en": "complaint, police report",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "procuration",
+  "g": "f",
+  "en": "power of attorney, proxy",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "consulat",
+  "g": "m",
+  "en": "consulate",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "ambassade",
+  "g": "f",
+  "en": "embassy",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "corps",
+  "g": "m",
+  "en": "body",
+  "cat": "Health"
+ },
+ {
+  "fr": "bras",
+  "g": "m",
+  "en": "arm",
+  "cat": "Health"
+ },
+ {
+  "fr": "main",
+  "g": "f",
+  "en": "hand",
+  "cat": "Health"
+ },
+ {
+  "fr": "doigt",
+  "g": "m",
+  "en": "finger",
+  "cat": "Health"
+ },
+ {
+  "fr": "jambe",
+  "g": "f",
+  "en": "leg",
+  "cat": "Health"
+ },
+ {
+  "fr": "genou",
+  "g": "m",
+  "en": "knee",
+  "cat": "Health"
+ },
+ {
+  "fr": "pied",
+  "g": "m",
+  "en": "foot",
+  "cat": "Health"
+ },
+ {
+  "fr": "cheville",
+  "g": "f",
+  "en": "ankle",
+  "cat": "Health"
+ },
+ {
+  "fr": "épaule",
+  "g": "f",
+  "en": "shoulder",
+  "cat": "Health"
+ },
+ {
+  "fr": "cou",
+  "g": "m",
+  "en": "neck",
+  "cat": "Health"
+ },
+ {
+  "fr": "oreille",
+  "g": "f",
+  "en": "ear",
+  "cat": "Health"
+ },
+ {
+  "fr": "œil",
+  "g": "m",
+  "en": "eye",
+  "cat": "Health"
+ },
+ {
+  "fr": "nez",
+  "g": "m",
+  "en": "nose",
+  "cat": "Health"
+ },
+ {
+  "fr": "bouche",
+  "g": "f",
+  "en": "mouth",
+  "cat": "Health"
+ },
+ {
+  "fr": "peau",
+  "g": "f",
+  "en": "skin",
+  "cat": "Health"
+ },
+ {
+  "fr": "cœur",
+  "g": "m",
+  "en": "heart",
+  "cat": "Health"
+ },
+ {
+  "fr": "poumon",
+  "g": "m",
+  "en": "lung",
+  "cat": "Health"
+ },
+ {
+  "fr": "estomac",
+  "g": "m",
+  "en": "stomach",
+  "cat": "Health"
+ },
+ {
+  "fr": "foie",
+  "g": "m",
+  "en": "liver",
+  "cat": "Health"
+ },
+ {
+  "fr": "rein",
+  "g": "m",
+  "en": "kidney",
+  "cat": "Health"
+ },
+ {
+  "fr": "os",
+  "g": "m",
+  "en": "bone",
+  "cat": "Health"
+ },
+ {
+  "fr": "sang",
+  "g": "m",
+  "en": "blood",
+  "cat": "Health"
+ },
+ {
+  "fr": "blessure",
+  "g": "f",
+  "en": "injury, wound",
+  "cat": "Health"
+ },
+ {
+  "fr": "brûlure",
+  "g": "f",
+  "en": "burn",
+  "cat": "Health"
+ },
+ {
+  "fr": "coupure",
+  "g": "f",
+  "en": "cut",
+  "cat": "Health"
+ },
+ {
+  "fr": "entorse",
+  "g": "f",
+  "en": "sprain",
+  "cat": "Health"
+ },
+ {
+  "fr": "fracture",
+  "g": "f",
+  "en": "fracture",
+  "cat": "Health"
+ },
+ {
+  "fr": "allergie",
+  "g": "f",
+  "en": "allergy",
+  "cat": "Health"
+ },
+ {
+  "fr": "diabète",
+  "g": "m",
+  "en": "diabetes",
+  "cat": "Health"
+ },
+ {
+  "fr": "tension",
+  "g": "f",
+  "en": "blood pressure",
+  "cat": "Health"
+ },
+ {
+  "fr": "nausée",
+  "g": "f",
+  "en": "nausea",
+  "cat": "Health"
+ },
+ {
+  "fr": "vertige",
+  "g": "m",
+  "en": "dizziness",
+  "cat": "Health"
+ },
+ {
+  "fr": "malaise",
+  "g": "m",
+  "en": "feeling faint, fainting",
+  "cat": "Health"
+ },
+ {
+  "fr": "diarrhée",
+  "g": "f",
+  "en": "diarrhoea",
+  "cat": "Health"
+ },
+ {
+  "fr": "constipation",
+  "g": "f",
+  "en": "constipation",
+  "cat": "Health"
+ },
+ {
+  "fr": "insomnie",
+  "g": "f",
+  "en": "insomnia",
+  "cat": "Health"
+ },
+ {
+  "fr": "comprimé",
+  "g": "m",
+  "en": "tablet, pill",
+  "cat": "Health"
+ },
+ {
+  "fr": "sirop",
+  "g": "m",
+  "en": "syrup",
+  "cat": "Health"
+ },
+ {
+  "fr": "pommade",
+  "g": "f",
+  "en": "ointment",
+  "cat": "Health"
+ },
+ {
+  "fr": "pansement",
+  "g": "m",
+  "en": "dressing, plaster",
+  "cat": "Health"
+ },
+ {
+  "fr": "seringue",
+  "g": "f",
+  "en": "syringe",
+  "cat": "Health"
+ },
+ {
+  "fr": "thermomètre",
+  "g": "m",
+  "en": "thermometer",
+  "cat": "Health"
+ },
+ {
+  "fr": "lunettes",
+  "g": "f",
+  "pl": true,
+  "en": "glasses",
+  "cat": "Health"
+ },
+ {
+  "fr": "lentilles",
+  "g": "f",
+  "pl": true,
+  "en": "contact lenses",
+  "cat": "Health"
+ },
+ {
+  "fr": "opticien",
+  "g": "m",
+  "en": "optician",
+  "cat": "Health"
+ },
+ {
+  "fr": "pédiatre",
+  "g": "m",
+  "en": "paediatrician",
+  "cat": "Health"
+ },
+ {
+  "fr": "gynécologue",
+  "g": "m",
+  "en": "gynaecologist",
+  "cat": "Health"
+ },
+ {
+  "fr": "sage-femme",
+  "g": "f",
+  "en": "midwife",
+  "cat": "Health"
+ },
+ {
+  "fr": "kinésithérapeute",
+  "g": "m",
+  "en": "physiotherapist",
+  "cat": "Health"
+ },
+ {
+  "fr": "radiologue",
+  "g": "m",
+  "en": "radiologist",
+  "cat": "Health"
+ },
+ {
+  "fr": "laboratoire",
+  "g": "m",
+  "en": "laboratory",
+  "cat": "Health"
+ },
+ {
+  "fr": "ambulance",
+  "g": "f",
+  "en": "ambulance",
+  "cat": "Health"
+ },
+ {
+  "fr": "pompier",
+  "g": "m",
+  "en": "firefighter",
+  "cat": "Health"
+ },
+ {
+  "fr": "santé",
+  "g": "f",
+  "en": "health",
+  "cat": "Health"
+ },
+ {
+  "fr": "grossesse",
+  "g": "f",
+  "en": "pregnancy",
+  "cat": "Health"
+ },
+ {
+  "fr": "accouchement",
+  "g": "m",
+  "en": "childbirth, delivery",
+  "cat": "Health"
+ },
+ {
+  "fr": "bébé",
+  "g": "m",
+  "en": "baby",
+  "cat": "Health"
+ },
+ {
+  "fr": "épicerie",
+  "g": "f",
+  "en": "grocer's",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pâtisserie",
+  "g": "f",
+  "en": "cake shop",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "charcuterie",
+  "g": "f",
+  "en": "delicatessen, cold meats",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "fromagerie",
+  "g": "f",
+  "en": "cheese shop",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poissonnerie",
+  "g": "f",
+  "en": "fishmonger's",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "caviste",
+  "g": "m",
+  "en": "wine merchant",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "tabac",
+  "g": "m",
+  "en": "tobacconist",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "librairie",
+  "g": "f",
+  "en": "bookshop",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "quincaillier",
+  "g": "m",
+  "en": "hardware dealer",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "rayon",
+  "g": "m",
+  "en": "aisle, department (shop)",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "chariot",
+  "g": "m",
+  "en": "trolley, shopping cart",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "panier",
+  "g": "m",
+  "en": "basket",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "promotion",
+  "g": "f",
+  "en": "special offer",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "soldes",
+  "g": "m",
+  "pl": true,
+  "en": "sales",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "ticket de caisse",
+  "g": "m",
+  "en": "till receipt",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "carte de fidélité",
+  "g": "f",
+  "en": "loyalty card",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "kilo",
+  "g": "m",
+  "en": "kilo",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "livre",
+  "g": "f",
+  "en": "pound (500 g); also: le livre = the book",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "tranche",
+  "g": "f",
+  "en": "slice",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "morceau",
+  "g": "m",
+  "en": "piece",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "bouteille",
+  "g": "f",
+  "en": "bottle",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "boîte",
+  "g": "f",
+  "en": "box, tin, can",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pot",
+  "g": "m",
+  "en": "jar",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "paquet",
+  "g": "m",
+  "en": "packet",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "jambon",
+  "g": "m",
+  "en": "ham",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "saucisson",
+  "g": "m",
+  "en": "dry sausage",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poulet",
+  "g": "m",
+  "en": "chicken",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "bœuf",
+  "g": "m",
+  "en": "beef",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "porc",
+  "g": "m",
+  "en": "pork",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "agneau",
+  "g": "m",
+  "en": "lamb",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "canard",
+  "g": "m",
+  "en": "duck",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "crevette",
+  "g": "f",
+  "en": "prawn, shrimp",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "huître",
+  "g": "f",
+  "en": "oyster",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "moule",
+  "g": "f",
+  "en": "mussel",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "légume",
+  "g": "m",
+  "en": "vegetable",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "fruit",
+  "g": "m",
+  "en": "fruit",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "salade",
+  "g": "f",
+  "en": "lettuce; salad",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "carotte",
+  "g": "f",
+  "en": "carrot",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "oignon",
+  "g": "m",
+  "en": "onion",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "ail",
+  "g": "m",
+  "en": "garlic",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poireau",
+  "g": "m",
+  "en": "leek",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "courgette",
+  "g": "f",
+  "en": "courgette, zucchini",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "aubergine",
+  "g": "f",
+  "en": "aubergine, eggplant",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poivron",
+  "g": "m",
+  "en": "pepper (vegetable)",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "haricot",
+  "g": "m",
+  "hAspire": true,
+  "en": "bean",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "champignon",
+  "g": "m",
+  "en": "mushroom",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pomme",
+  "g": "f",
+  "en": "apple",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "poire",
+  "g": "f",
+  "en": "pear",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "raisin",
+  "g": "m",
+  "en": "grape",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "citron",
+  "g": "m",
+  "en": "lemon",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "orange",
+  "g": "f",
+  "en": "orange",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "abricot",
+  "g": "m",
+  "en": "apricot",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "cerise",
+  "g": "f",
+  "en": "cherry",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "figue",
+  "g": "f",
+  "en": "fig",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "melon",
+  "g": "m",
+  "en": "melon",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pastèque",
+  "g": "f",
+  "en": "watermelon",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "riz",
+  "g": "m",
+  "en": "rice",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pâtes",
+  "g": "f",
+  "pl": true,
+  "en": "pasta",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "farine",
+  "g": "f",
+  "en": "flour",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "sucre",
+  "g": "m",
+  "en": "sugar",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "miel",
+  "g": "m",
+  "en": "honey",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "confiture",
+  "g": "f",
+  "en": "jam",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "chocolat",
+  "g": "m",
+  "en": "chocolate",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "gâteau",
+  "g": "m",
+  "en": "cake",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "glace",
+  "g": "f",
+  "en": "ice cream; mirror",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "crème",
+  "g": "f",
+  "en": "cream",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "yaourt",
+  "g": "m",
+  "en": "yoghurt",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "jus",
+  "g": "m",
+  "en": "juice",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "thé",
+  "g": "m",
+  "en": "tea",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "apéritif",
+  "g": "m",
+  "en": "aperitif, drinks before dinner",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pastis",
+  "g": "m",
+  "en": "pastis (aniseed drink)",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "rosé",
+  "g": "m",
+  "en": "rosé",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pichet",
+  "g": "m",
+  "en": "jug, carafe",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "menu",
+  "g": "m",
+  "en": "set menu",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "carte",
+  "g": "f",
+  "en": "card; menu",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "plat principal",
+  "g": "m",
+  "en": "main course",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "dessert",
+  "g": "m",
+  "en": "dessert",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "pourboire",
+  "g": "m",
+  "en": "tip",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "réservation",
+  "g": "f",
+  "en": "booking, reservation",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "terrasse de café",
+  "g": "f",
+  "en": "café terrace",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "conducteur",
+  "g": "m",
+  "en": "driver",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "passager",
+  "g": "m",
+  "en": "passenger",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "volant",
+  "g": "m",
+  "en": "steering wheel",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "moteur",
+  "g": "m",
+  "en": "engine",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "batterie",
+  "g": "f",
+  "en": "battery",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "huile moteur",
+  "g": "f",
+  "en": "engine oil",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "phare",
+  "g": "m",
+  "en": "headlight",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "clignotant",
+  "g": "m",
+  "en": "indicator, turn signal",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "rétroviseur",
+  "g": "m",
+  "en": "rear-view mirror",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "pare-brise",
+  "g": "m",
+  "en": "windscreen, windshield",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "essuie-glace",
+  "g": "m",
+  "en": "windscreen wiper",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "coffre",
+  "g": "m",
+  "en": "boot, trunk (car)",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "portière",
+  "g": "f",
+  "en": "car door",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "roue",
+  "g": "f",
+  "en": "wheel",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "roue de secours",
+  "g": "f",
+  "en": "spare wheel",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "crevaison",
+  "g": "f",
+  "en": "flat tyre, flat tire",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "dépanneuse",
+  "g": "f",
+  "en": "tow truck, breakdown lorry",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "vitesse",
+  "g": "f",
+  "en": "speed; gear",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "limitation de vitesse",
+  "g": "f",
+  "en": "speed limit",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "radar",
+  "g": "m",
+  "en": "speed camera",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "point",
+  "g": "m",
+  "en": "point (driving licence)",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "ceinture",
+  "g": "f",
+  "en": "seat belt",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "gilet jaune",
+  "g": "m",
+  "en": "hi-vis vest",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "triangle",
+  "g": "m",
+  "en": "warning triangle",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "carrefour",
+  "g": "m",
+  "en": "crossroads, intersection",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "priorité à droite",
+  "g": "f",
+  "en": "priority to the right",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "sens unique",
+  "g": "m",
+  "en": "one-way street",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "déviation",
+  "g": "f",
+  "en": "diversion, detour",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "bouchon",
+  "g": "m",
+  "en": "traffic jam; also: cork",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "travaux routiers",
+  "g": "m",
+  "pl": true,
+  "en": "roadworks",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "borne de recharge",
+  "g": "f",
+  "en": "charging point",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "voiture électrique",
+  "g": "f",
+  "en": "electric car",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "assurance auto",
+  "g": "f",
+  "en": "car insurance",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "autocar",
+  "g": "m",
+  "en": "coach",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "bus",
+  "g": "m",
+  "en": "bus",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "quai",
+  "g": "m",
+  "en": "platform",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "voie",
+  "g": "f",
+  "en": "track",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "horaire",
+  "g": "m",
+  "en": "timetable",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "aller simple",
+  "g": "m",
+  "en": "single, one-way ticket",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "aller-retour",
+  "g": "m",
+  "en": "return, round trip",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "correspondance",
+  "g": "f",
+  "en": "connection",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "retard",
+  "g": "m",
+  "en": "delay",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "aéroport",
+  "g": "m",
+  "en": "airport",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "avion",
+  "g": "m",
+  "en": "plane",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "vol",
+  "g": "m",
+  "en": "flight; also: theft",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "bagage",
+  "g": "m",
+  "en": "luggage",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "emploi du temps",
+  "g": "m",
+  "en": "timetable (school, work)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "employeur",
+  "g": "m",
+  "en": "employer",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "salarié",
+  "g": "m",
+  "en": "employee",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "collègue",
+  "g": "m",
+  "en": "colleague",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "bureau",
+  "g": "m",
+  "en": "desk, office",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "fiche de paie",
+  "g": "f",
+  "en": "payslip",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "congé",
+  "g": "m",
+  "en": "leave, time off",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "arrêt maladie",
+  "g": "m",
+  "en": "sick leave",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "chômage",
+  "g": "m",
+  "en": "unemployment",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "retraité",
+  "g": "m",
+  "en": "retired person",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "candidature",
+  "g": "f",
+  "en": "job application",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "entretien d'embauche",
+  "g": "m",
+  "en": "job interview",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "CV",
+  "g": "m",
+  "en": "CV, résumé",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "stage",
+  "g": "m",
+  "en": "internship, work placement",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "formation",
+  "g": "f",
+  "en": "training, course",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "diplôme",
+  "g": "m",
+  "en": "diploma, qualification",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "artisan",
+  "g": "m",
+  "en": "tradesman, craftsman",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "auto-entrepreneur",
+  "g": "m",
+  "en": "self-employed (micro-business)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "client",
+  "g": "m",
+  "en": "customer, client",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "chiffre d'affaires",
+  "g": "m",
+  "en": "turnover, revenue",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "devis signé",
+  "g": "m",
+  "en": "signed quote",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "maître",
+  "g": "m",
+  "en": "teacher (primary, man)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "maîtresse",
+  "g": "f",
+  "en": "teacher (primary, woman)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "professeur",
+  "g": "m",
+  "en": "teacher",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "élève",
+  "g": "m",
+  "en": "pupil",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "classe",
+  "g": "f",
+  "en": "class",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "récréation",
+  "g": "f",
+  "en": "break, recess",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "cour",
+  "g": "f",
+  "en": "playground; courtyard",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "crèche",
+  "g": "f",
+  "en": "day nursery, daycare",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "nounou",
+  "g": "f",
+  "en": "nanny, childminder",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "garderie",
+  "g": "f",
+  "en": "before/after-school care",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "bulletin",
+  "g": "m",
+  "en": "school report",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "note",
+  "g": "f",
+  "en": "mark, grade; note",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "examen",
+  "g": "m",
+  "en": "exam",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "baccalauréat",
+  "g": "m",
+  "en": "baccalaureate (school-leaving exam)",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "université",
+  "g": "f",
+  "en": "university",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "chien",
+  "g": "m",
+  "en": "dog",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "chat",
+  "g": "m",
+  "en": "cat",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "cheval",
+  "g": "m",
+  "en": "horse",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "âne",
+  "g": "m",
+  "en": "donkey",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "vache",
+  "g": "f",
+  "en": "cow",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "mouton",
+  "g": "m",
+  "en": "sheep",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "chèvre",
+  "g": "f",
+  "en": "goat",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "poule",
+  "g": "f",
+  "en": "hen",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "coq",
+  "g": "m",
+  "en": "rooster, cockerel",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "lapin",
+  "g": "m",
+  "en": "rabbit",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "oiseau",
+  "g": "m",
+  "en": "bird",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "renard",
+  "g": "m",
+  "en": "fox",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "cerf",
+  "g": "m",
+  "en": "deer (red deer)",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "chevreuil",
+  "g": "m",
+  "en": "roe deer",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "serpent",
+  "g": "m",
+  "en": "snake",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "vipère",
+  "g": "f",
+  "en": "viper, adder",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "scorpion",
+  "g": "m",
+  "en": "scorpion",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "araignée",
+  "g": "f",
+  "en": "spider",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "guêpe",
+  "g": "f",
+  "en": "wasp",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "abeille",
+  "g": "f",
+  "en": "bee",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "frelon",
+  "g": "m",
+  "en": "hornet",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "tique",
+  "g": "f",
+  "en": "tick",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "fourmi",
+  "g": "f",
+  "en": "ant",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "mouche",
+  "g": "f",
+  "en": "fly",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "papillon",
+  "g": "m",
+  "en": "butterfly",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "chenille processionnaire",
+  "g": "f",
+  "en": "processionary caterpillar",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "souris",
+  "g": "f",
+  "en": "mouse",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "rat",
+  "g": "m",
+  "en": "rat",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "loup",
+  "g": "m",
+  "en": "wolf",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "vétérinaire",
+  "g": "m",
+  "en": "vet",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "collier",
+  "g": "m",
+  "en": "collar",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "laisse",
+  "g": "f",
+  "en": "lead, leash",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "niche",
+  "g": "f",
+  "en": "kennel, dog house",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "champ",
+  "g": "m",
+  "en": "field",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "prairie",
+  "g": "f",
+  "en": "meadow",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "colline",
+  "g": "f",
+  "en": "hill",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "vallée",
+  "g": "f",
+  "en": "valley",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "source",
+  "g": "f",
+  "en": "spring (water)",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "lac",
+  "g": "m",
+  "en": "lake",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "étang",
+  "g": "m",
+  "en": "pond",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "nuage",
+  "g": "m",
+  "en": "cloud",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "neige",
+  "g": "f",
+  "en": "snow",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "gel",
+  "g": "m",
+  "en": "frost",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "brouillard",
+  "g": "m",
+  "en": "fog",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "grêle",
+  "g": "f",
+  "en": "hail",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "inondation",
+  "g": "f",
+  "en": "flood",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "sécheresse",
+  "g": "f",
+  "en": "drought",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "température",
+  "g": "f",
+  "en": "temperature",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "météo",
+  "g": "f",
+  "en": "weather forecast",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "saison",
+  "g": "f",
+  "en": "season",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "printemps",
+  "g": "m",
+  "en": "spring",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "été",
+  "g": "m",
+  "en": "summer",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "automne",
+  "g": "m",
+  "en": "autumn, fall",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "hiver",
+  "g": "m",
+  "en": "winter",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "père",
+  "g": "m",
+  "en": "father",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mère",
+  "g": "f",
+  "en": "mother",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "frère",
+  "g": "m",
+  "en": "brother",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "sœur",
+  "g": "f",
+  "en": "sister",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "grand-père",
+  "g": "m",
+  "en": "grandfather",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "grand-mère",
+  "g": "f",
+  "en": "grandmother",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "oncle",
+  "g": "m",
+  "en": "uncle",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "tante",
+  "g": "f",
+  "en": "aunt",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "cousin",
+  "g": "m",
+  "en": "cousin (man)",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "cousine",
+  "g": "f",
+  "en": "cousin (woman)",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "petit-fils",
+  "g": "m",
+  "en": "grandson",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "petite-fille",
+  "g": "f",
+  "en": "granddaughter",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "beau-père",
+  "g": "m",
+  "en": "father-in-law; stepfather",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "belle-mère",
+  "g": "f",
+  "en": "mother-in-law; stepmother",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "famille",
+  "g": "f",
+  "en": "family",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "couple",
+  "g": "m",
+  "en": "couple",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "homme",
+  "g": "m",
+  "en": "man",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "personne",
+  "g": "f",
+  "en": "person",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "gens",
+  "g": "m",
+  "pl": true,
+  "en": "people",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "monsieur",
+  "g": "m",
+  "en": "Mr, sir",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "madame",
+  "g": "f",
+  "en": "Mrs, madam",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "village",
+  "g": "m",
+  "en": "village",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "ville",
+  "g": "f",
+  "en": "town, city",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "quartier",
+  "g": "m",
+  "en": "neighbourhood",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "place",
+  "g": "f",
+  "en": "square; place, seat",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "rue",
+  "g": "f",
+  "en": "street",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "église",
+  "g": "f",
+  "en": "church",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mairie annexe",
+  "g": "f",
+  "en": "town hall branch office",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "salle des fêtes",
+  "g": "f",
+  "en": "village hall",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "association",
+  "g": "f",
+  "en": "association, club",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "bénévole",
+  "g": "m",
+  "en": "volunteer",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "fête du village",
+  "g": "f",
+  "en": "village festival",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "vide-grenier",
+  "g": "m",
+  "en": "car-boot sale, yard sale",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "marché de Noël",
+  "g": "m",
+  "en": "Christmas market",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "jour férié",
+  "g": "m",
+  "en": "public holiday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "week-end",
+  "g": "m",
+  "en": "weekend",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "vacances scolaires",
+  "g": "f",
+  "pl": true,
+  "en": "school holidays",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "lundi",
+  "g": "m",
+  "en": "Monday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mardi",
+  "g": "m",
+  "en": "Tuesday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mercredi",
+  "g": "m",
+  "en": "Wednesday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "jeudi",
+  "g": "m",
+  "en": "Thursday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "vendredi",
+  "g": "m",
+  "en": "Friday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "samedi",
+  "g": "m",
+  "en": "Saturday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "dimanche",
+  "g": "m",
+  "en": "Sunday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "janvier",
+  "g": "m",
+  "en": "January",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "février",
+  "g": "m",
+  "en": "February",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mars",
+  "g": "m",
+  "en": "March",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "avril",
+  "g": "m",
+  "en": "April",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "mai",
+  "g": "m",
+  "en": "May",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "juin",
+  "g": "m",
+  "en": "June",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "juillet",
+  "g": "m",
+  "en": "July",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "août",
+  "g": "m",
+  "en": "August",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "septembre",
+  "g": "m",
+  "en": "September",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "octobre",
+  "g": "m",
+  "en": "October",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "novembre",
+  "g": "m",
+  "en": "November",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "décembre",
+  "g": "m",
+  "en": "December",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "midi",
+  "g": "m",
+  "en": "noon",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "minuit",
+  "g": "m",
+  "en": "midnight",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "après-midi",
+  "g": "m",
+  "en": "afternoon",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "nuit",
+  "g": "f",
+  "en": "night",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "aujourd'hui",
+  "g": null,
+  "en": "today",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "demain",
+  "g": null,
+  "en": "tomorrow",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "hier",
+  "g": null,
+  "en": "yesterday",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "maintenant",
+  "g": null,
+  "en": "now",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "bientôt",
+  "g": null,
+  "en": "soon",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "toujours",
+  "g": null,
+  "en": "always",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "jamais",
+  "g": null,
+  "en": "never",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "souvent",
+  "g": null,
+  "en": "often",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "ici",
+  "g": null,
+  "en": "here",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "là-bas",
+  "g": null,
+  "en": "over there",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "grand",
+  "g": null,
+  "en": "big, tall",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "petit",
+  "g": null,
+  "en": "small",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "chaud",
+  "g": null,
+  "en": "hot, warm",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "froid",
+  "g": null,
+  "en": "cold",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "cher",
+  "g": null,
+  "en": "expensive",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "bon marché",
+  "g": null,
+  "en": "cheap",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "gratuit",
+  "g": null,
+  "en": "free (no charge)",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "ouvert",
+  "g": null,
+  "en": "open",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "fermé",
+  "g": null,
+  "en": "closed",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "plein",
+  "g": null,
+  "en": "full",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "vide",
+  "g": null,
+  "en": "empty",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "neuf",
+  "g": null,
+  "en": "brand new",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "nouveau",
+  "g": null,
+  "en": "new",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "vieux",
+  "g": null,
+  "en": "old",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "propre",
+  "g": null,
+  "en": "clean; own",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "sale",
+  "g": null,
+  "en": "dirty",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "facile",
+  "g": null,
+  "en": "easy",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "difficile",
+  "g": null,
+  "en": "difficult",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "rapide",
+  "g": null,
+  "en": "fast",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "lent",
+  "g": null,
+  "en": "slow",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "proche",
+  "g": null,
+  "en": "near",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "loin",
+  "g": null,
+  "en": "far",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "urgent",
+  "g": null,
+  "en": "urgent",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "obligatoire",
+  "g": null,
+  "en": "compulsory",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "interdit",
+  "g": null,
+  "en": "forbidden",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "disponible",
+  "g": null,
+  "en": "available",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "libre",
+  "g": null,
+  "en": "free (not busy)",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "occupé",
+  "g": null,
+  "en": "busy, engaged",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "malade",
+  "g": null,
+  "en": "ill, sick",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "fatigué",
+  "g": null,
+  "en": "tired",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "content",
+  "g": null,
+  "en": "pleased, happy",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "gentil",
+  "g": null,
+  "en": "kind, nice",
+  "cat": "Adjectives"
+ },
+ {
+  "fr": "climatiseur",
+  "g": "m",
+  "en": "air conditioner",
+  "cat": "Home"
+ },
+ {
+  "fr": "ventilateur",
+  "g": "m",
+  "en": "fan",
+  "cat": "Home"
+ },
+ {
+  "fr": "moustiquaire",
+  "g": "f",
+  "en": "mosquito net, fly screen",
+  "cat": "Home"
+ },
+ {
+  "fr": "diagnostic",
+  "g": "m",
+  "en": "inspection, diagnosis",
+  "cat": "Home"
+ },
+ {
+  "fr": "étiquette énergie",
+  "g": "f",
+  "en": "energy label",
+  "cat": "Home"
+ },
+ {
+  "fr": "relevé",
+  "g": "m",
+  "en": "meter reading; statement",
+  "cat": "Home"
+ },
+ {
+  "fr": "alarme",
+  "g": "f",
+  "en": "alarm",
+  "cat": "Home"
+ },
+ {
+  "fr": "syndic",
+  "g": "m",
+  "en": "managing agent (of a building)",
+  "cat": "Home"
+ },
+ {
+  "fr": "copropriété",
+  "g": "f",
+  "en": "co-ownership (flats)",
+  "cat": "Home"
+ },
+ {
+  "fr": "débroussaillage",
+  "g": "m",
+  "en": "clearing undergrowth",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "broyeur",
+  "g": "m",
+  "en": "garden shredder",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "paillage",
+  "g": "m",
+  "en": "mulch",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "taille-haie",
+  "g": "m",
+  "en": "hedge trimmer",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "arrosage",
+  "g": "m",
+  "en": "watering",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "récupérateur d'eau",
+  "g": "m",
+  "en": "water butt",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "déchets verts",
+  "g": "m",
+  "pl": true,
+  "en": "green waste",
+  "cat": "Garden & tools"
+ },
+ {
+  "fr": "changement d'adresse",
+  "g": "m",
+  "en": "change of address",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "nationalité",
+  "g": "f",
+  "en": "nationality",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "naturalisation",
+  "g": "f",
+  "en": "naturalisation",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "récépissé",
+  "g": "m",
+  "en": "receipt (official, e.g. residence permit)",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "chéquier",
+  "g": "m",
+  "en": "chequebook",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "demandeur d'emploi",
+  "g": "m",
+  "en": "jobseeker",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "allocation",
+  "g": "f",
+  "en": "benefit, allowance",
+  "cat": "Paperwork"
+ },
+ {
+  "fr": "ophtalmologue",
+  "g": "m",
+  "en": "eye specialist",
+  "cat": "Health"
+ },
+ {
+  "fr": "monture",
+  "g": "f",
+  "en": "frame (glasses)",
+  "cat": "Health"
+ },
+ {
+  "fr": "échographie",
+  "g": "f",
+  "en": "ultrasound scan",
+  "cat": "Health"
+ },
+ {
+  "fr": "dépassement d'honoraires",
+  "g": "m",
+  "en": "extra fee above the standard rate",
+  "cat": "Health"
+ },
+ {
+  "fr": "démangeaison",
+  "g": "f",
+  "en": "itching",
+  "cat": "Health"
+ },
+ {
+  "fr": "centre antipoison",
+  "g": "m",
+  "en": "poison control centre",
+  "cat": "Health"
+ },
+ {
+  "fr": "retrait de permis",
+  "g": "m",
+  "en": "licence suspension",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "casque",
+  "g": "m",
+  "en": "helmet",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "trottinette",
+  "g": "f",
+  "en": "scooter (kick)",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "grève",
+  "g": "f",
+  "en": "strike",
+  "cat": "Car & transport"
+ },
+ {
+  "fr": "centre de loisirs",
+  "g": "m",
+  "en": "holiday club for children",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "assistante maternelle",
+  "g": "f",
+  "en": "registered childminder",
+  "cat": "Work & school"
+ },
+ {
+  "fr": "moustique tigre",
+  "g": "m",
+  "en": "tiger mosquito",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "chenille",
+  "g": "f",
+  "en": "caterpillar",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "nid",
+  "g": "m",
+  "en": "nest",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "échange",
+  "g": "m",
+  "en": "exchange, swap",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "fontaine",
+  "g": "f",
+  "en": "fountain",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "bal",
+  "g": "m",
+  "en": "dance",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "baptême",
+  "g": "m",
+  "en": "christening",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "enterrement",
+  "g": "m",
+  "en": "burial, funeral",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "fermeture",
+  "g": "f",
+  "en": "closing",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "ouverture",
+  "g": "f",
+  "en": "opening",
+  "cat": "People & daily life"
+ },
+ {
+  "fr": "supérette",
+  "g": "f",
+  "en": "mini-market",
+  "cat": "Shops & food"
+ },
+ {
+  "fr": "chêne vert",
+  "g": "m",
+  "en": "holm oak",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "pin",
+  "g": "m",
+  "en": "pine",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "lézard",
+  "g": "m",
+  "en": "lizard",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "ruisseau",
+  "g": "m",
+  "en": "stream",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "gué",
+  "g": "m",
+  "en": "ford",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "vendanges",
+  "g": "f",
+  "pl": true,
+  "en": "grape harvest",
+  "cat": "Nature & animals"
+ },
+ {
+  "fr": "récupérateur d'eau de pluie",
+  "g": "m",
+  "en": "rainwater tank",
+  "cat": "Home",
+  "ex": "Le récupérateur d'eau de pluie est plein."
+ },
+ {
+  "fr": "cuve",
+  "g": "f",
+  "en": "tank, vat",
+  "cat": "Home",
+  "ex": "La cuve à fioul est presque vide."
+ },
+ {
+  "fr": "propane",
+  "g": "m",
+  "en": "propane",
+  "cat": "Home",
+  "ex": "Le chauffage marche au propane."
+ },
+ {
+  "fr": "terrain à bâtir",
+  "g": "m",
+  "en": "building plot",
+  "cat": "Home",
+  "ex": "Ce terrain à bâtir est viabilisé."
+ },
+ {
+  "fr": "certificat d'urbanisme",
+  "g": "m",
+  "en": "planning certificate",
+  "cat": "Home",
+  "ex": "Le notaire a demandé un certificat d'urbanisme."
+ },
+ {
+  "fr": "publication des bans",
+  "g": "f",
+  "en": "publication of the banns",
+  "cat": "Paperwork",
+  "ex": "La publication des bans dure dix jours."
+ },
+ {
+  "fr": "témoin",
+  "g": "m",
+  "en": "witness",
+  "cat": "Paperwork",
+  "ex": "Il faut deux témoins minimum."
+ },
+ {
+  "fr": "séance",
+  "g": "f",
+  "en": "session, appointment",
+  "cat": "Health",
+  "ex": "J'ai encore trois séances."
+ },
+ {
+  "fr": "psychologue",
+  "g": "m",
+  "en": "psychologist",
+  "cat": "Health",
+  "ex": "Le médecin m'a conseillé un psychologue."
+ },
+ {
+  "fr": "arrêt de travail",
+  "g": "m",
+  "en": "sick note",
+  "cat": "Health",
+  "ex": "Le médecin m'a donné un arrêt de travail."
+ },
+ {
+  "fr": "jour de carence",
+  "g": "m",
+  "en": "unpaid waiting day (sick leave)",
+  "cat": "Health",
+  "ex": "Il y a trois jours de carence."
+ },
+ {
+  "fr": "appareil auditif",
+  "g": "m",
+  "en": "hearing aid",
+  "cat": "Health",
+  "ex": "Mon père porte un appareil auditif."
+ },
+ {
+  "fr": "audioprothésiste",
+  "g": "m",
+  "en": "hearing aid specialist",
+  "cat": "Health",
+  "ex": "L'audioprothésiste règle l'appareil."
+ },
+ {
+  "fr": "maison de retraite",
+  "g": "f",
+  "en": "care home",
+  "cat": "Health",
+  "ex": "Ma mère vit en maison de retraite."
+ },
+ {
+  "fr": "aide à domicile",
+  "g": "f",
+  "en": "home help",
+  "cat": "Health",
+  "ex": "L'aide à domicile vient le matin."
+ },
+ {
+  "fr": "vignette Crit'Air",
+  "g": "f",
+  "en": "Crit'Air clean-air sticker",
+  "cat": "Car & transport",
+  "ex": "Collez la vignette Crit'Air sur le pare-brise."
+ },
+ {
+  "fr": "horodateur",
+  "g": "m",
+  "en": "pay-and-display machine",
+  "cat": "Car & transport",
+  "ex": "L'horodateur accepte la carte."
+ },
+ {
+  "fr": "zone bleue",
+  "g": "f",
+  "en": "blue zone (time-limited parking)",
+  "cat": "Car & transport",
+  "ex": "En zone bleue, il faut un disque."
+ },
+ {
+  "fr": "disque de stationnement",
+  "g": "m",
+  "en": "parking disc",
+  "cat": "Car & transport",
+  "ex": "N'oubliez pas le disque de stationnement."
+ },
+ {
+  "fr": "fourrière",
+  "g": "f",
+  "en": "car pound",
+  "cat": "Car & transport",
+  "ex": "Ma voiture est à la fourrière."
+ },
+ {
+  "fr": "accrochage",
+  "g": "m",
+  "en": "minor collision, fender bender",
+  "cat": "Car & transport",
+  "ex": "Ce n'était qu'un petit accrochage."
+ },
+ {
+  "fr": "contrat de travail",
+  "g": "m",
+  "en": "employment contract",
+  "cat": "Work & school",
+  "ex": "J'ai signé mon contrat de travail."
+ },
+ {
+  "fr": "CDI",
+  "g": "m",
+  "en": "permanent contract",
+  "cat": "Work & school",
+  "ex": "Elle a enfin un CDI."
+ },
+ {
+  "fr": "CDD",
+  "g": "m",
+  "en": "fixed-term contract",
+  "cat": "Work & school",
+  "ex": "C'est un CDD de six mois."
+ },
+ {
+  "fr": "salaire brut",
+  "g": "m",
+  "en": "gross salary",
+  "cat": "Work & school",
+  "ex": "Le salaire brut est indiqué en haut."
+ },
+ {
+  "fr": "période d'essai",
+  "g": "f",
+  "en": "probation period",
+  "cat": "Work & school",
+  "ex": "La période d'essai dure deux mois."
+ },
+ {
+  "fr": "cours de français",
+  "g": "m",
+  "en": "French lesson",
+  "cat": "Work & school",
+  "ex": "Je prends des cours de français le mardi."
+ },
+ {
+  "fr": "frelon asiatique",
+  "g": "m",
+  "en": "Asian hornet",
+  "cat": "Nature & animals",
+  "ex": "Il y a un nid de frelons asiatiques dans l'arbre."
+ },
+ {
+  "fr": "tire-tique",
+  "g": "m",
+  "en": "tick remover",
+  "cat": "Nature & animals",
+  "ex": "Le tire-tique est dans la pharmacie."
+ },
+ {
+  "fr": "couleuvre",
+  "g": "f",
+  "en": "grass snake",
+  "cat": "Nature & animals",
+  "ex": "La couleuvre n'est pas dangereuse."
+ },
+ {
+  "fr": "morsure",
+  "g": "f",
+  "en": "bite",
+  "cat": "Nature & animals",
+  "ex": "La morsure de vipère est rare."
+ },
+ {
+  "fr": "démarchage téléphonique",
+  "g": "m",
+  "en": "cold calling (phone sales)",
+  "cat": "People & daily life",
+  "ex": "Le démarchage téléphonique est interdit."
+ },
+ {
+  "fr": "arnaque",
+  "g": "f",
+  "en": "scam",
+  "cat": "People & daily life",
+  "ex": "Attention, c'est une arnaque."
+ },
+ {
+  "fr": "onduleur",
+  "g": "m",
+  "en": "inverter",
+  "cat": "Home",
+  "ex": "L'onduleur est dans le garage."
+ },
+ {
+  "fr": "termite",
+  "g": "m",
+  "en": "termite",
+  "cat": "Home",
+  "ex": "Le voisin a trouvé des termites dans sa charpente."
+ },
+ {
+  "fr": "charpente",
+  "g": "f",
+  "en": "roof timbers",
+  "cat": "Home",
+  "ex": "La charpente est en bois de châtaignier."
+ },
+ {
+  "fr": "égout",
+  "g": "m",
+  "en": "sewer",
+  "cat": "Home",
+  "ex": "La rue sera raccordée à l'égout l'an prochain."
+ },
+ {
+  "fr": "raccordement",
+  "g": "m",
+  "en": "connection (to a network)",
+  "cat": "Home",
+  "ex": "Le raccordement coûte cher."
+ },
+ {
+  "fr": "plus-value",
+  "g": "f",
+  "en": "capital gain",
+  "cat": "Home",
+  "ex": "Il n'y a pas de plus-value sur la résidence principale."
+ },
+ {
+  "fr": "résidence secondaire",
+  "g": "f",
+  "en": "second home",
+  "cat": "Home",
+  "ex": "C'est notre résidence secondaire."
+ },
+ {
+  "fr": "débroussaillement",
+  "g": "m",
+  "en": "clearing undergrowth",
+  "cat": "Nature & animals",
+  "ex": "Le débroussaillement est obligatoire ici."
+ },
+ {
+  "fr": "broussailles",
+  "g": "f",
+  "pl": true,
+  "en": "undergrowth, scrub",
+  "cat": "Nature & animals",
+  "ex": "Il faut couper les broussailles autour de la maison."
+ },
+ {
+  "fr": "poulailler",
+  "g": "m",
+  "en": "henhouse",
+  "cat": "Nature & animals",
+  "ex": "Ferme bien le poulailler le soir."
+ },
+ {
+  "fr": "grippe aviaire",
+  "g": "f",
+  "en": "bird flu",
+  "cat": "Nature & animals",
+  "ex": "À cause de la grippe aviaire, les poules restent à l'intérieur."
+ },
+ {
+  "fr": "crue",
+  "g": "f",
+  "en": "flood (river in spate)",
+  "cat": "Nature & animals",
+  "ex": "La rivière est en crue."
+ },
+ {
+  "fr": "carnet de santé",
+  "g": "m",
+  "en": "child health record book",
+  "cat": "Health",
+  "ex": "N'oubliez pas le carnet de santé."
+ },
+ {
+  "fr": "affection de longue durée",
+  "g": "f",
+  "en": "long-term illness",
+  "cat": "Health",
+  "ex": "Elle est en affection de longue durée."
+ },
+ {
+  "fr": "téléconsultation",
+  "g": "f",
+  "en": "video consultation",
+  "cat": "Health",
+  "ex": "J'ai fait une téléconsultation ce matin."
+ },
+ {
+  "fr": "protocole de soins",
+  "g": "m",
+  "en": "care plan",
+  "cat": "Health",
+  "ex": "Le médecin remplit le protocole de soins."
+ },
+ {
+  "fr": "statuts",
+  "g": "m",
+  "pl": true,
+  "en": "articles of association",
+  "cat": "Paperwork",
+  "ex": "Les statuts sont signés par deux membres."
+ },
+ {
+  "fr": "concession",
+  "g": "f",
+  "en": "burial plot concession",
+  "cat": "Paperwork",
+  "ex": "La concession est de trente ans."
+ },
+ {
+  "fr": "prélèvement à la source",
+  "g": "m",
+  "en": "pay-as-you-earn tax",
+  "cat": "Paperwork",
+  "ex": "Le prélèvement à la source apparaît sur la fiche de paie."
+ },
+ {
+  "fr": "acompte",
+  "g": "m",
+  "en": "advance payment, deposit",
+  "cat": "Paperwork",
+  "ex": "L'acompte est prélevé chaque mois."
+ },
+ {
+  "fr": "taux",
+  "g": "m",
+  "en": "rate",
+  "cat": "Paperwork",
+  "ex": "Mon taux a changé en septembre."
+ },
+ {
+  "fr": "vendangeur",
+  "g": "m",
+  "en": "grape picker",
+  "cat": "Work & school",
+  "ex": "On cherche des vendangeurs."
+ },
+ {
+  "fr": "saisonnier",
+  "g": "m",
+  "en": "seasonal worker",
+  "cat": "Work & school",
+  "ex": "Il travaille comme saisonnier l'été."
+ },
+ {
+  "fr": "brevet",
+  "g": "m",
+  "en": "brevet (exam at end of collège)",
+  "cat": "Work & school",
+  "ex": "Mon fils passe le brevet en juin."
+ },
+ {
+  "fr": "vœu",
+  "g": "m",
+  "en": "wish, choice (on an application)",
+  "cat": "Work & school",
+  "ex": "Il a fait dix vœux sur Parcoursup."
+ },
+ {
+  "fr": "moto",
+  "g": "f",
+  "en": "motorbike",
+  "cat": "Car & transport",
+  "ex": "Il roule en moto dans les Cévennes."
+ },
+ {
+  "fr": "gants",
+  "g": "m",
+  "pl": true,
+  "en": "gloves",
+  "cat": "Car & transport",
+  "ex": "Les gants sont obligatoires à moto."
+ },
+ {
+  "fr": "fête votive",
+  "g": "f",
+  "en": "village saint's day festival",
+  "cat": "People & daily life",
+  "ex": "La fête votive dure trois jours."
+ },
+ {
+  "fr": "comité des fêtes",
+  "g": "m",
+  "en": "festival committee",
+  "cat": "People & daily life",
+  "ex": "Le comité des fêtes cherche des bénévoles."
+ },
+ {
+  "fr": "loto",
+  "g": "m",
+  "en": "bingo night",
+  "cat": "People & daily life",
+  "ex": "Il y a un loto à la salle des fêtes samedi."
+ },
+ {
+  "fr": "la bise",
+  "g": "f",
+  "en": "kiss on the cheek",
+  "cat": "People & daily life",
+  "ex": "On se fait la bise ?"
+ },
+ {
+  "fr": "tutoyer",
+  "g": null,
+  "en": "to say tu",
+  "cat": "People & daily life",
+  "ex": "On peut se tutoyer ?"
+ },
+ {
+  "fr": "vouvoyer",
+  "g": null,
+  "en": "to say vous",
+  "cat": "People & daily life",
+  "ex": "Je vouvoie encore mes voisins."
+ },
+ {
+  "fr": "revenu fiscal de référence",
+  "g": "m",
+  "en": "reference taxable income",
+  "cat": "Paperwork",
+  "ex": "Le revenu fiscal de référence figure sur l'avis."
+ },
+ {
+  "fr": "compte à l'étranger",
+  "g": "m",
+  "en": "foreign (bank) account",
+  "cat": "Paperwork",
+  "ex": "Il faut déclarer les comptes à l'étranger."
+ },
+ {
+  "fr": "assurance scolaire",
+  "g": "f",
+  "en": "school insurance",
+  "cat": "Work & school",
+  "ex": "L'école demande l'attestation d'assurance scolaire."
+ },
+ {
+  "fr": "sortie scolaire",
+  "g": "f",
+  "en": "school trip",
+  "cat": "Work & school",
+  "ex": "La sortie scolaire est jeudi."
+ }
+]

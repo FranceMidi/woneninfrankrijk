@@ -1,4 +1,4 @@
-import { esc, speak } from "./store.js";
+import { esc, speak, t } from "./store.js";
 const el = document.getElementById("getallen");
 
 // Getal naar Franse woorden (huidige schrijfwijze met koppeltekens, regels van 1990).
@@ -50,33 +50,33 @@ const pad = (n) => String(n).padStart(2, "0");
 
 el.innerHTML = `
 <section class="phrase-group">
-  <h2>Getallen</h2>
-  <p class="legend">Typ een getal en zie (en hoor) hoe je het in het Frans zegt. Let op 70 (soixante-dix), 80 (quatre-vingts) en 90 (quatre-vingt-dix): in België en Zwitserland zeggen ze septante en nonante, in Frankrijk niet.</p>
-  <div class="tool-bar"><label class="sr" for="nr">Getal</label><input id="nr" type="search" inputmode="numeric" placeholder="Bijvoorbeeld 1975 of 96" autocomplete="off"></div>
+  <h2>${t("Getallen")}</h2>
+  <p class="legend">${t("Typ een getal en zie (en hoor) hoe je het in het Frans zegt. Let op 70 (soixante-dix), 80 (quatre-vingts) en 90 (quatre-vingt-dix): in België en Zwitserland zeggen ze septante en nonante, in Frankrijk niet.")}</p>
+  <div class="tool-bar"><label class="sr" for="nr">${t("Getal")}</label><input id="nr" type="search" inputmode="numeric" placeholder="${t("Bijvoorbeeld 1975 of 96")}" autocomplete="off"></div>
   <p class="quiz-word" id="nr-out" style="font-size:30px" lang="fr" aria-live="polite"></p>
   <div class="quiz" style="text-align:left;max-width:none;margin-top:18px">
-    <p class="eyebrow">Oefening: welk getal hoor je?</p>
-    <div class="tool-bar" style="margin-top:12px"><button class="btn btn-rouge btn-small" type="button" data-nr-play>🔊 Speel een getal</button><input id="nr-guess" type="search" inputmode="numeric" placeholder="Typ het getal" style="flex:0 1 200px"><button class="btn btn-line btn-small" type="button" data-nr-check>Controleer</button></div>
+    <p class="eyebrow">${t("Oefening: welk getal hoor je?")}</p>
+    <div class="tool-bar" style="margin-top:12px"><button class="btn btn-rouge btn-small" type="button" data-nr-play>${t("🔊 Speel een getal")}</button><input id="nr-guess" type="search" inputmode="numeric" placeholder="${t("Typ het getal")}" style="flex:0 1 200px"><button class="btn btn-line btn-small" type="button" data-nr-check>${t("Controleer")}</button></div>
     <p class="quiz-feedback" id="nr-fb" aria-live="polite"></p>
   </div>
 </section>
 <section class="phrase-group">
-  <h2>Klokkijken</h2>
-  <p class="legend">In officiële situaties (treinen, afspraken, de radio) gebruiken Fransen de 24-uursklok. In het dagelijks leven hoor je vaak de 12-uursvorm, met <em>et quart</em>, <em>et demie</em> en <em>moins le quart</em>.</p>
+  <h2>${t("Klokkijken")}</h2>
+  <p class="legend">${t("In officiële situaties (treinen, afspraken, de radio) gebruiken Fransen de 24-uursklok. In het dagelijks leven hoor je vaak de 12-uursvorm, met <em>et quart</em>, <em>et demie</em> en <em>moins le quart</em>.")}</p>
   <div class="quiz" style="max-width:none">
     <p class="quiz-word" id="klok-cijfers">--:--</p>
     <p class="phrase-fr" id="klok-formeel" lang="fr"></p>
     <p class="phrase-nl" id="klok-informeel" lang="fr"></p>
-    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-klok>Nieuw uur</button><button class="btn btn-line btn-small" type="button" data-klok-say>🔊 Beluister</button></div>
+    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-klok>${t("Nieuw uur")}</button><button class="btn btn-line btn-small" type="button" data-klok-say>${t("🔊 Beluister")}</button></div>
   </div>
 </section>
 <section class="phrase-group">
-  <h2>Telefoonnummers</h2>
-  <p class="legend">Een Frans nummer heeft 10 cijfers en wordt per twee uitgesproken: 06 12 34 56 78 is <em>zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit</em>. Gsm-nummers beginnen met 06 of 07.</p>
+  <h2>${t("Telefoonnummers")}</h2>
+  <p class="legend">${t("Een Frans nummer heeft 10 cijfers en wordt per twee uitgesproken: 06 12 34 56 78 is <em>zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit</em>. Gsm-nummers beginnen met 06 of 07.")}</p>
   <div class="quiz" style="max-width:none">
     <p class="quiz-word" id="tel-cijfers"></p>
     <p class="phrase-fr" id="tel-woorden" lang="fr"></p>
-    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-tel>Nieuw nummer</button><button class="btn btn-line btn-small" type="button" data-tel-say>🔊 Beluister</button></div>
+    <div class="quiz-btns"><button class="btn btn-rouge btn-small" type="button" data-tel>${t("Nieuw nummer")}</button><button class="btn btn-line btn-small" type="button" data-tel-say>${t("🔊 Beluister")}</button></div>
   </div>
 </section>`;
 
@@ -91,8 +91,8 @@ function newKlok() {
   const h = rnd(0, 23), m = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55][rnd(0, 11)];
   klok = { h, m };
   $("#klok-cijfers").textContent = `${pad(h)}:${pad(m)}`;
-  $("#klok-formeel").textContent = "Formeel: " + formeel(h, m);
-  $("#klok-informeel").textContent = "Dagelijks: " + informeel(h, m) + (h >= 12 ? " (de l'après-midi / du soir)" : h > 0 ? " (du matin)" : "");
+  $("#klok-formeel").textContent = t("Formeel: ") + formeel(h, m);
+  $("#klok-informeel").textContent = t("Dagelijks: ") + informeel(h, m) + (h >= 12 ? " (de l'après-midi / du soir)" : h > 0 ? " (du matin)" : "");
 }
 function newTel() {
   const parts = ["0" + [6, 7, 1, 4][rnd(0, 3)], pad(rnd(0, 99)), pad(rnd(0, 99)), pad(rnd(0, 99)), pad(rnd(0, 99))];
@@ -106,7 +106,7 @@ el.addEventListener("click", (e) => {
     if (secret === null) return;
     const g = parseInt($("#nr-guess").value, 10), fb = $("#nr-fb"), ok = g === secret;
     fb.className = "quiz-feedback " + (ok ? "ok" : "ko");
-    fb.textContent = ok ? `Juist! ${secret} = ${nombre(secret)}` : `Het was ${secret}: ${nombre(secret)}`;
+    fb.textContent = ok ? t("Juist! {0} = {1}", secret, nombre(secret)) : t("Het was {0}: {1}", secret, nombre(secret));
   }
   if (e.target.closest("[data-klok]")) newKlok();
   if (e.target.closest("[data-klok-say]")) speak(informeel(klok.h, klok.m));

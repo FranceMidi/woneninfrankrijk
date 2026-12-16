@@ -141,3 +141,10 @@ export async function speak(text, { stukken, geslacht } = {}) {
 
 export const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 export const norm = (s = "") => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+// Taal van de pagina. De taaltools bestaan in het Nederlands en het Engels: de Engelse gegevens staan
+// in /data/en/ met de vertaling in het veld `en` (Nederlands: `nl`). Teksten gaan via window.WIF_T.
+export const TAAL = document.documentElement.lang || "nl";
+export const VERT = TAAL === "nl" ? "nl" : "en";
+export const DATA = TAAL === "nl" ? "/data/" : `/data/${TAAL}/`;
+export const t = (s, ...a) => ((window.WIF_T || {})[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[i]);
