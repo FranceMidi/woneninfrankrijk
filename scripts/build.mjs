@@ -817,6 +817,7 @@ write("beheer/index.html", layout({
   body: `<section class="cat-head"><div class="wrap"><p class="eyebrow">Beheer</p><h1>Beheer France Midi Café</h1><p class="lead">Alles om de site te beheren op één plek. Zelfde adressen als op de andere France Midi-sites: /beheer/ en /stats/.</p></div></section>
 <section class="block"><div class="wrap"><div class="cards">
   <a class="card" href="/stats/"><h3>📊 Statistieken</h3><p>Bezoekers, populairste pagina's, rubrieken en nieuwsbriefinschrijvers (met je statscode).</p></a>
+  <a class="card" href="/stats/#accounts"><h3>👥 Accounts en ledenlijst</h3><p>Hoeveel mensen een account hebben, wie het leerpad volgt, en de lijst met e-mailadressen (met je statscode).</p></a>
   <a class="card" href="/community/#cm-beheer"><h3>💡 Community</h3><p>Voorstellen goedkeuren, status en roadmap aanpassen, beheerders toevoegen. Log in met je beheerdersaccount; het beheerblok staat onderaan.</p></a>
   <a class="card" href="https://supabase.com/dashboard" target="_blank" rel="noopener"><h3>🗄️ Supabase</h3><p>Database: accounts, community, leerpad (SQL Editor).</p></a>
   <a class="card" href="https://dash.cloudflare.com" target="_blank" rel="noopener"><h3>☁️ Cloudflare</h3><p>Worker, geheimen (STATS_CODE, MailerLite) en Web Analytics.</p></a>
