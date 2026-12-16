@@ -54,6 +54,7 @@ const TOOLS = [
   { href: "/taal/themakaarten/", name: "Themakaarten", icon: "🗂️", text: "Woorden per situatie met tekening, uitspraak en voorbeeldzin. Om af te drukken voor op de koelkast." },
   { href: "/taal/le-la/", name: "Le of la?", icon: "🎯", text: "Oefen het geslacht van Franse woorden met een snelle quiz." },
   { href: "/taal/getallen-en-tijd/", name: "Getallen, klok en telefoon", icon: "🕒", text: "Soixante-dix, quatre-vingts, het uur en telefoonnummers: oefen met je oren." },
+  { href: "/taal/kompas/", name: "Frans kompas", icon: "🧭", text: "Nord, sud-ouest, plein sud: de windrichting en de ligging van een huis in het Frans, en een pijl terug naar je auto. Werkt zonder internet." },
 ];
 
 // ---------- helpers ----------
@@ -517,6 +518,63 @@ for (const t of tools) {
   urls.push(`/taal/${t.slug}/`);
 }
 
+
+// ---------- Frans kompas (offline: sensor + gps, niets wordt verstuurd) ----------
+const KOMPAS_WOORDEN = [
+  ["le nord", "het noorden"], ["le sud", "het zuiden"], ["l'est", "het oosten"], ["l'ouest", "het westen"],
+  ["plein sud", "pal op het zuiden"], ["l'exposition", "de ligging (naar de zon)"], ["la boussole", "het kompas"], ["ensoleillé", "zonnig"],
+  ["l'adret", "de zonnige berghelling (naar het zuiden)"], ["l'ubac", "de schaduwhelling (naar het noorden)"], ["le soleil levant", "de opkomende zon (oosten)"], ["le soleil couchant", "de ondergaande zon (westen)"],
+];
+const KOMPAS_ZINNEN = [
+  ["Quelle est l'exposition du jardin ?", "Naar welke kant ligt de tuin?"],
+  ["La terrasse est orientée sud-ouest.", "Het terras ligt op het zuidwesten."],
+  ["La maison est exposée plein sud.", "Het huis ligt pal op het zuiden."],
+  ["Le jardin est à l'ombre l'après-midi ?", "Ligt de tuin 's middags in de schaduw?"],
+  ["Je suis garé au nord du village.", "Ik sta geparkeerd aan de noordkant van het dorp."],
+];
+write("taal/kompas/index.html", layout({
+  title: "Frans kompas: windrichting en ligging in het Frans",
+  description: "Kompas op je gsm dat de windrichting in het Frans toont en voorleest (nord, sud-ouest, plein sud), de ligging van een huis of tuin bepaalt en je terugwijst naar je auto. Werkt zonder internet.",
+  canonical: "/taal/kompas/",
+  crumbs: [{ name: "Frans leren", href: "/taal/" }, { name: "Frans kompas" }],
+  scripts: ["/assets/js/kompas.js"],
+  body: `<section class="cat-head"><div class="wrap"><p class="eyebrow"><a href="/taal/">💬 Frans leren</a></p><h1>🧭 Frans kompas</h1><p class="lead">Bij een huisbezoek, een wandeling of aan de telefoon met de bezorger: zie en hoor de windrichting in het Frans, bepaal de ligging van een gevel of tuin, en vind je auto terug. Werkt zonder internet.</p></div></section>
+<section class="block"><div class="wrap" id="kompas">
+  <p><button class="btn btn-rouge btn-groot" type="button" data-start>🧭 Start het kompas</button></p>
+  <div class="kp" data-kompas hidden>
+    <div class="kp-modus" role="group" aria-label="Wat wil je weten?"><button class="chip" type="button" data-modus="kijk" aria-pressed="true">Waar kijk ik naartoe?</button><button class="chip" type="button" data-modus="ligging" aria-pressed="false">Ligging van een gevel of tuin</button></div>
+    <div class="kp-wijzer">
+      <div class="kp-roos" data-roos aria-hidden="true"><span class="kp-n">N</span><span class="kp-e">E</span><span class="kp-s">S</span><span class="kp-o">O</span></div>
+      <div class="kp-naald" aria-hidden="true"></div>
+      <div class="kp-pijl" data-pijl hidden aria-hidden="true">⬆</div>
+    </div>
+    <p class="kp-fr" lang="fr" data-fr aria-live="polite">…</p>
+    <p class="kp-nl"><span data-nl></span> · <span data-graden></span></p>
+    <p class="kp-zin"><b lang="fr" data-zin></b> <button class="btn btn-line btn-small" type="button" data-spreek>🔊 Lees voor</button></p>
+    <p class="wbi-melding" data-melding aria-live="polite"></p>
+    <div class="kp-terug wbi-blok">
+      <p class="box-title">Terug naar je auto of je huis</p>
+      <p>Bewaar de plek waar je nu staat. Daarna wijst de groene pijl op het kompas de weg terug, met de afstand in vogelvlucht.</p>
+      <p class="kp-rij"><select data-doel aria-label="Welke plek"><option value="auto">Mijn auto</option><option value="huis">Mijn huis of gîte</option><option value="plek">Andere plek</option></select> <button class="btn btn-line btn-small" type="button" data-bewaar>📍 Bewaar deze plek</button></p>
+      <p class="kp-afstand"><b data-afstand></b></p>
+      <p class="wbi-klein" data-bewaard></p>
+    </div>
+  </div>
+  <div class="box box-kort wbi-tips"><p class="box-title">Zo gebruik je het</p><ul>
+    <li><b>Richting:</b> hou je gsm plat voor je en kijk over de bovenkant. Bovenaan staat de richting in het Frans.</li>
+    <li><b>Ligging (exposition):</b> ga met je rug tegen de gevel of aan de rand van het terras staan en kijk naar buiten. Een huis <i lang="fr">exposé plein sud</i> krijgt de hele dag zon, ook in de winter; een gevel op het westen krijgt in de zomer de hete namiddagzon.</li>
+    <li>Blijf weg van metaal, auto's en magneten (een gsm-hoesje met magneet stoort het kompas). Draai bij twijfel een paar keer een acht met je gsm.</li>
+    <li>Je positie blijft op je toestel. Er wordt niets doorgestuurd of bewaard op onze server.</li>
+  </ul></div>
+  <h2 class="wbi-h2">De woorden</h2>
+  <ul class="wbi-zinnen kp-woorden">${KOMPAS_WOORDEN.map(([fr, nl]) => `<li><button class="icon-btn" type="button" data-say="${esc(fr)}" aria-label="Lees voor">🔊</button><span><b lang="fr">${esc(fr)}</b><br><span class="lp-nl">${esc(nl)}</span></span></li>`).join("")}</ul>
+  <h2 class="wbi-h2">Handige zinnen</h2>
+  <ul class="wbi-zinnen">${KOMPAS_ZINNEN.map(([fr, nl]) => `<li><button class="icon-btn" type="button" data-say="${esc(fr)}" aria-label="Lees voor">🔊</button><span><b lang="fr">${esc(fr)}</b><br><span class="lp-nl">${esc(nl)}</span></span></li>`).join("")}</ul>
+  <p>Weet je niet waar je bent in een noodgeval? Gebruik dan <a href="/sos/waar-ben-ik/">Waar ben ik?</a>: dat toont je adres en gps-coördinaten en leest ze in het Frans voor.</p>
+</div></section>`,
+}));
+urls.push("/taal/kompas/");
+
 function leerpadBand() {
   const lessen = LEERPAD.reduce((n, v) => n + v.lessen.length, 0);
   return `<a class="lp-band" href="/taal/leerpad/"><span class="lp-band-icon" aria-hidden="true">🎓</span><span class="lp-band-tekst"><span class="eyebrow">Nieuw · gratis</span><b>Leerpad Frans</b><span>${lessen} korte lessen met woorden, zinnen en een quiz. Begin bij les 1 en volg je vooruitgang.</span></span><span class="btn btn-rouge">Start het leerpad</span></a>`;
@@ -555,7 +613,7 @@ THEMAKAARTEN.forEach((t, idx) => {
 <section class="block"><div class="wrap" id="themakaart" data-id="${t.id}">
   <div class="tk-quiz" data-quiz hidden></div>
   <p class="tk-printtitel"><b>${esc(t.titel)}</b> · <i lang="fr">${esc(t.fr)}</i> · le = blauw, la = rood · cafe.francemidi.com</p>
-  <div class="tk-kaarten">${t.woorden.map((w) => `
+  <div class="tk-kaarten${t.woorden.length > 12 ? " tk-16" : ""}">${t.woorden.map((w) => `
     <article class="tk-kaart">
       <div class="tk-knoppen"><button class="icon-btn" type="button" data-bewaar="${esc(JSON.stringify({ fr: w.fr, nl: w.nl, g: w.g }))}" aria-pressed="false" aria-label="Bewaar ${esc(w.fr)} in Mijn woorden">☆</button><button class="icon-btn" type="button" data-say="${esc(lidwoord(w) + w.fr)}" aria-label="Luister">🔊</button></div>
       <img src="/themakaarten/${t.id}/${w.beeld}.webp" alt="${esc(w.nl)}" width="240" height="240" loading="lazy">
@@ -878,6 +936,7 @@ write("beheer/index.html", layout({
     <li>Doof of slechthorend? Gebruik de <b>114</b>: per sms, app of video, 24 uur op 24.</li>
     <li>De hulpdiensten bellen je soms terug vanaf <b>0 800 112 112</b>. Neem dan op.</li>
     <li>Coördinaten lezen Fransen met <i>virgule</i> en de cijfers erna per twee: 43,9812 wordt <i lang="fr">quarante-trois virgule quatre-vingt-dix-huit, douze</i>.</li>
+    <li>Je auto terugvinden of de windrichting in het Frans zeggen? Gebruik het <a href="/taal/kompas/">Frans kompas</a>, ook zonder internet.</li>
     <li>Je positie blijft op je toestel. Alleen om het adres op te zoeken (met internet) gaan je coördinaten naar de officiële Franse adresdienst.</li>
   </ul><p class="wbi-klein">Noodnummers nagekeken op ${fmtDate(n.gecontroleerd)} bij <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F33954">service-public.gouv.fr</a>. Alle nummers staan op de pagina <a href="/sos/noodnummers/">Noodnummers</a>.</p></div>
 </div></section>`,

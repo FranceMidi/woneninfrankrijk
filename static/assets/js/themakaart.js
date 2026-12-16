@@ -68,7 +68,7 @@ function quiz() {
 // ---------- opslaan als afbeelding (PNG, staand formaat voor gsm en print) ----------
 const laad = (src) => new Promise((ok, nee) => { const im = new Image(); im.onload = () => ok(im); im.onerror = nee; im.src = src; });
 async function png() {
-  const W = 1240, H = 1754, kol = 3, rijen = Math.ceil(t.woorden.length / kol);
+  const W = 1240, H = 1754, kol = t.woorden.length > 12 ? 4 : 3, rijen = Math.ceil(t.woorden.length / kol);
   const c = document.createElement("canvas");
   c.width = W; c.height = H;
   const x = c.getContext("2d");
@@ -89,12 +89,16 @@ async function png() {
     if (beelden[i]) x.drawImage(beelden[i], cx + (celW - s) / 2, cy + 22, s, s);
     x.textAlign = "center";
     const lid = lw(w).trim(), woord = (lid.endsWith("'") ? "" : " ") + w.fr;
-    x.font = "700 40px Archivo, sans-serif";
+    // lettergrootte verkleinen tot het woord in de cel past (4 kolommen bij 16 woorden)
+    let fs = kol === 4 ? 34 : 40;
+    do { x.font = `700 ${fs}px Archivo, sans-serif`; fs -= 2; } while (fs > 18 && x.measureText(lid + woord).width > celW - 44);
     const bl = x.measureText(lid).width, bw = x.measureText(woord).width, start = cx + celW / 2 - (bl + bw) / 2;
     x.textAlign = "left";
     x.fillStyle = w.g === "m" ? "#1f5fbf" : "#d7262e"; x.fillText(lid, start, cy + s + 70);
     x.fillStyle = "#101d47"; x.fillText(woord, start + bl, cy + s + 70);
-    x.textAlign = "center"; x.fillStyle = "#4f5873"; x.font = "30px 'Instrument Sans', sans-serif";
+    x.textAlign = "center"; x.fillStyle = "#4f5873";
+    let fn = kol === 4 ? 26 : 30;
+    do { x.font = `${fn}px 'Instrument Sans', sans-serif`; fn -= 2; } while (fn > 14 && x.measureText(w.nl).width > celW - 44);
     x.fillText(w.nl, cx + celW / 2, cy + s + 110);
   });
   x.fillStyle = "#4f5873"; x.font = "26px 'Instrument Sans', sans-serif"; x.textAlign = "center";
