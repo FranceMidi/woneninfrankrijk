@@ -43,6 +43,6 @@ Anders dan in België en Nederland is 26 december (tweede kerstdag) geen feestda
 - **Januari:** de **galette des rois**, een bladerdeegtaart met amandelvulling en een boontje (*fève*). Wie het vindt, is koning(in) en krijgt de papieren kroon. Gemeenten en verenigingen organiseren *vœux du maire* met een glas en een galette.
 - **Pasen:** chocolade-eieren worden gebracht door de **klokken** (*les cloches*), die terugkomen uit Rome.
 - **21 juni:** **Fête de la musique**, overal gratis muziek op straat.
-- **14 juli:** vuurwerk, bal populaire en vaak een maaltijd op het dorpsplein.
+- **14 juli:** vuurwerk, bal populaire en vaak een maaltijd op het dorpsplein. Zelf vuurwerk afsteken? Lees eerst [Vuurwerk, pétards en feestvergunningen](/gemeente/vuurwerk-en-feestvergunningen/).
 - **Zomer:** in het zuiden de **fête votive** of **fête du village**, met muziek, stierenspelen (*course camarguaise*) in de Gard en de Camargue, en veel pastis.
-- **December:** kerstmarkten en het grote kerstmaal met oesters en foie gras, vaak op kerstavond (*le réveillon*).
+- **December:** kerstmarkten en het grote kerstmaal met oesters en foie gras, vaak op kerstavond (*le réveillon*). Alles over de kerstperiode lees je in [Kerst en oudejaar in Frankrijk](/dagelijks-leven/kerst-en-oudejaar/).

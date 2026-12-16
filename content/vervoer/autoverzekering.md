@@ -1,11 +1,12 @@
 ---
 title: Je auto verzekeren in Frankrijk
 description: Welke verzekering is verplicht, hoe werkt het Franse bonus-malus-systeem, en hoe neem je je schadevrije jaren mee?
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-16
 volgorde: 4
 trefwoorden: [autoverzekering, assurance auto, responsabilité civile, au tiers, tous risques, bonus-malus, relevé d'information, schadevrije jaren, constat amiable]
 kort:
   - Een aansprakelijkheidsverzekering (au tiers) is verplicht voor elke auto
+  - Ook een auto die stilstaat in je eigen garage moet verzekerd blijven
   - Je bonus-malus start op 1 en daalt 5% per jaar zonder schade
   - Bewijs je schadevrije jaren met een attest van je Belgische of Nederlandse verzekeraar
   - Bij een ongeval vul je samen een constat amiable in
@@ -23,6 +24,10 @@ Zodra je auto een Franse nummerplaat heeft (zie [Je auto inschrijven](/vervoer/a
 ## Wat is verplicht?
 
 Elke auto die op de openbare weg rijdt, of er alleen maar geparkeerd staat, moet minstens verzekerd zijn voor de **burgerlijke aansprakelijkheid** (*responsabilité civile*). Die formule heet **« au tiers »**: ze betaalt de schade die je aan anderen toebrengt.
+
+Let op: die plicht geldt **ook als je auto stilstaat**, lange tijd niet gebruikt wordt of in je **eigen garage of schuur** staat. Je mag de verzekering dus niet opzeggen of "op pauze zetten" omdat de auto de winter binnen staat. Alleen een auto die aantoonbaar niet meer kan rijden (bijvoorbeeld zonder motor of zonder wielen) hoeft niet verzekerd te zijn. Rijden of de auto op de weg zetten zonder verzekering kost tot **3.750 euro** boete, of een forfaitaire boete van 500 euro, met mogelijk intrekking van je rijbewijs en inbeslagname van de auto.
+
+Rij je weinig, vraag dan naar een formule **au kilomètre** (je betaalt per gereden kilometer) in plaats van op te zeggen.
 
 Daarbovenop kun je kiezen voor:
 

@@ -44,6 +44,6 @@ Contrairement à la Belgique et à plusieurs cantons suisses, le 26 décembre n'
 - **Janvier :** la **galette des rois**, une pâte feuilletée à la frangipane avec une **fève**. Qui la trouve est roi ou reine et reçoit la couronne en papier. Communes et associations organisent des **vœux du maire** avec un verre et une galette.
 - **Pâques :** les œufs en chocolat sont apportés par les **cloches**, qui reviennent de Rome.
 - **21 juin :** la **Fête de la musique**, de la musique gratuite partout dans la rue.
-- **14 juillet :** feu d'artifice, bal populaire et souvent un repas sur la place du village.
+- **14 juillet :** feu d'artifice, bal populaire et souvent un repas sur la place du village. Vous voulez tirer vous-même des artifices ? Lisez d'abord [feux d'artifice, pétards et autorisations](/gemeente/vuurwerk-en-feestvergunningen/).
 - **Été :** dans le Sud, la **fête votive** ou **fête du village**, avec de la musique, des courses camarguaises dans le Gard et en Camargue, et beaucoup de pastis.
-- **Décembre :** marchés de Noël et le grand repas avec huîtres et foie gras, souvent le soir du **réveillon**.
+- **Décembre :** marchés de Noël et le grand repas avec huîtres et foie gras, souvent le soir du **réveillon**. Tout sur cette période dans [Noël et Nouvel An en France](/dagelijks-leven/kerst-en-oudejaar/).

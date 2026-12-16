@@ -2,11 +2,12 @@
 slug: assurance-auto
 title: Assurer votre voiture en France
 description: Quelle assurance est obligatoire, comment fonctionne le bonus-malus français, et comment faire valoir vos années sans sinistre ?
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-16
 volgorde: 4
 trefwoorden: [assurance auto, responsabilité civile, au tiers, tous risques, bonus-malus, CRM, relevé d'information, constat amiable, e-constat]
 kort:
   - "Une assurance responsabilité civile (au tiers) est obligatoire pour toute voiture"
+  - "Même une voiture immobilisée dans votre garage doit rester assurée"
   - "Votre bonus-malus démarre à 1 et baisse de 5 % par an sans sinistre"
   - "Prouvez vos années sans sinistre avec une attestation de votre assureur belge ou suisse"
   - "En cas d'accident, vous remplissez ensemble un constat amiable"
@@ -21,6 +22,10 @@ Dès que votre voiture a une plaque française (voir [immatriculer votre voiture
 ## Ce qui est obligatoire
 
 Toute voiture qui roule sur la voie publique, ou y est simplement stationnée, doit être assurée au minimum en **responsabilité civile**. Cette formule s'appelle **« au tiers »** : elle paie les dommages que vous causez aux autres.
+
+Attention : cette obligation vaut **aussi quand la voiture ne roule pas**, reste longtemps inutilisée ou est garée dans votre **garage ou votre grange**. Vous ne pouvez donc pas résilier ni « suspendre » l'assurance parce que la voiture passe l'hiver à l'abri. Seul un véhicule qui ne peut manifestement plus rouler (par exemple sans moteur ou sans roues) n'a pas besoin d'être assuré. Rouler ou mettre la voiture en circulation sans assurance coûte jusqu'à **3 750 euros** d'amende, ou une amende forfaitaire de 500 euros, avec un possible retrait du permis et la confiscation du véhicule.
+
+Vous roulez peu ? Demandez une formule **au kilomètre** plutôt que de résilier.
 
 En plus, vous pouvez choisir :
 
