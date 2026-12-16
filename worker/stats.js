@@ -431,11 +431,17 @@ function statsPage() {
   var datum = function (s) { return s ? new Date(s).toLocaleDateString('nl-BE', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Paris' }) : '–'; };
   function laadLeden() {
     var knop = document.getElementById('toon-leden'), el = document.getElementById('ledenlijst');
+    if (el.dataset.geladen) { // al geladen: gewoon open- of dichtvouwen
+      el.hidden = !el.hidden;
+      knop.textContent = el.hidden ? 'Toon ledenlijst (e-mailadressen)' : 'Verberg ledenlijst';
+      return;
+    }
     knop.disabled = true; knop.textContent = 'Laden…';
     fetch('/stats/leden', { credentials: 'same-origin' })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        knop.remove();
+        el.dataset.geladen = '1';
+        knop.disabled = false; knop.textContent = 'Verberg ledenlijst';
         if (!d || !d.configured) { el.innerHTML = '<p class="st-note">Nog niet gekoppeld (SUPABASE_SECRET_KEY ontbreekt).</p>'; return; }
         if (d.error) { el.innerHTML = '<p class="st-note" style="color:var(--rouge)">' + esc(d.error) + '</p>'; return; }
         var rows = d.rows || [];
