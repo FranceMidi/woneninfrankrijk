@@ -144,6 +144,43 @@ async function leden(env, days) {
   return { configured: true, ...JSON.parse(txt) };
 }
 
+// Ledenlijst (e-mailadressen) uit Supabase, plus of elk adres in de MailerLite-groep staat.
+// Alleen achter de statscode; wordt pas geladen als je op "Toon ledenlijst" klikt.
+async function ledenlijst(env) {
+  const key = String(env.SUPABASE_SECRET_KEY || "");
+  if (!key) return { configured: false };
+  const headers = { "content-type": "application/json", accept: "application/json", apikey: key };
+  if (!key.startsWith("sb_")) headers.authorization = `Bearer ${key}`;
+  const res = await fetch(`${String(env.SUPABASE_URL || SUPABASE_URL)}/rest/v1/rpc/cafe_ledenlijst`, { method: "POST", headers, body: "{}" });
+  const txt = await res.text();
+  if (!res.ok) {
+    const geenFunctie = res.status === 404 || /cafe_ledenlijst/.test(txt);
+    return { configured: true, error: geenFunctie ? "Draai eerst de nieuwste supabase/ledencijfers.sql in Supabase (SQL Editor)." : `Supabase HTTP ${res.status}: ${txt.slice(0, 200)}` };
+  }
+  const rows = JSON.parse(txt) || [];
+  const nb = await nieuwsbriefAdressen(env).catch(() => null);
+  for (const r of rows) r.nieuwsbrief = nb ? nb.get(String(r.email || "").toLowerCase()) || "" : null;
+  return { configured: true, rows, nieuwsbrief: Boolean(nb) };
+}
+
+// E-mailadres → status ("active", "unconfirmed", "unsubscribed", …) in de MailerLite-groep.
+async function nieuwsbriefAdressen(env) {
+  if (!env.MAILERLITE_API_KEY || !env.MAILERLITE_GROUP_ID) return null;
+  const map = new Map();
+  let cursor = "";
+  for (let i = 0; i < 20; i++) {
+    const res = await fetch(`https://connect.mailerlite.com/api/groups/${encodeURIComponent(String(env.MAILERLITE_GROUP_ID))}/subscribers?limit=1000${cursor ? "&cursor=" + encodeURIComponent(cursor) : ""}`, {
+      headers: { accept: "application/json", authorization: `Bearer ${env.MAILERLITE_API_KEY}` },
+    });
+    if (!res.ok) return null;
+    const body = await res.json();
+    for (const sub of body.data || []) map.set(String(sub.email || "").toLowerCase(), sub.status || "");
+    cursor = (body.meta && body.meta.next_cursor) || "";
+    if (!cursor) break;
+  }
+  return map;
+}
+
 // ---------- pagina's ----------
 
 const HEAD = `<!doctype html><html lang="nl"><head><meta charset="utf-8">
@@ -193,6 +230,16 @@ function statsPage() {
   .st-chart svg { width: 100%; height: 180px; display: block; }
   .st-err { background: #fff4f4; border-color: #f2c4c6; }
   .st-fm { margin-top: 26px; font-size: 14px; }
+  .st-jump { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; }
+  .st-jump a { font-size: 14px; padding: 6px 12px; border-radius: 999px; background: var(--terra); color: #fff; text-decoration: none; font-weight: 600; }
+  .st-jump a.alt { background: #fff; color: var(--bleu-deep); border: 1.5px solid var(--line); }
+  #accounts, #nieuwsbrief { scroll-margin-top: 16px; }
+  .st-leden { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 10px; }
+  .st-leden th, .st-leden td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .st-leden th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-soft); }
+  .st-leden td.n { font-variant-numeric: tabular-nums; text-align: right; }
+  .st-leden-wrap { overflow-x: auto; }
+  .st-knop { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--bleu-deep); background: #fff; color: var(--bleu-deep); cursor: pointer; margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -200,6 +247,7 @@ function statsPage() {
 <main><div class="wrap st">
   <p class="eyebrow">Intern · niet geïndexeerd</p>
   <h1>Bezoekers <span>cafe.francemidi.com</span></h1>
+  <nav class="st-jump" aria-label="Spring naar"><a href="#accounts">👥 Accounts en ledenlijst ↓</a><a class="alt" href="#nieuwsbrief">✉️ Nieuwsbrief ↓</a></nav>
   <div class="st-bar" id="range">
     <button data-d="7">7 dagen</button>
     <button data-d="30" aria-pressed="true">30 dagen</button>
@@ -207,8 +255,8 @@ function statsPage() {
     <span class="st-note" id="period"></span>
   </div>
   <div id="cf"><p class="st-note">Laden…</p></div>
-  <div id="leden"></div>
-  <div id="nb"></div>
+  <div id="accounts"><div id="leden"></div></div>
+  <div id="nieuwsbrief"><div id="nb"></div></div>
   <p class="st-fm"><a href="https://francemidi.com/stats/" target="_blank" rel="noopener">Statistieken van francemidi.com en de subdomeinen</a></p>
 </div></main>
 
@@ -218,6 +266,23 @@ function statsPage() {
   var nf = new Intl.NumberFormat('nl-BE');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var RUBRIEK = { '': 'Startpagina', huis: 'Huis', administratie: 'Administratie', gezondheid: 'Gezondheid', 'dagelijks-leven': 'Dagelijks leven', vervoer: 'Vervoer', werk: 'Werk', onderwijs: 'Onderwijs', gemeente: 'Gemeente', 'dieren-natuur': 'Dieren & natuur', 'streek-cultuur': 'Streek & cultuur', sos: 'SOS', taal: 'Frans leren (taaltools)', budget: 'Budget', zoeken: 'Zoeken', 'mijn-lijst': 'Mijn lijst', nieuwsbrief: 'Nieuwsbrief', over: 'Over', privacy: 'Privacy' };
+
+  var TALEN = { nl: 'Nederlands', fr: 'Frans', en: 'Engels', de: 'Duits' };
+  // Rubriekslugs uit i18n/fr.mjs en i18n/en.mjs → Nederlandse sleutel (aanvullen bij een nieuwe taal).
+  var SLUG_NL = { logement: 'huis', housing: 'huis', administration: 'administratie', paperwork: 'administratie', sante: 'gezondheid', health: 'gezondheid',
+    'vie-quotidienne': 'dagelijks-leven', 'daily-life': 'dagelijks-leven', transports: 'vervoer', transport: 'vervoer', travail: 'werk', work: 'werk',
+    ecole: 'onderwijs', school: 'onderwijs', commune: 'gemeente', 'animaux-nature': 'dieren-natuur', 'animals-nature': 'dieren-natuur', 'region-culture': 'streek-cultuur',
+    'a-propos': 'over', about: 'over', confidentialite: 'privacy', soutenir: 'steun', support: 'steun', recherche: 'zoeken', search: 'zoeken' };
+  RUBRIEK.steun = 'Steun';
+  function perTaal(pages) {
+    var sum = {};
+    (pages || []).forEach(function (p) {
+      var seg = String(p.key || '/').split('/')[1] || '';
+      var name = TALEN[seg] || 'Zonder taal (startpagina, stats…)';
+      sum[name] = (sum[name] || 0) + p.views;
+    });
+    return Object.keys(sum).map(function (k) { return { key: k, views: sum[k] }; }).sort(function (a, b) { return b.views - a.views; });
+  }
 
   function list(rows, label, max, link) {
     rows = (rows || []).slice(0, max || 15);
@@ -233,7 +298,10 @@ function statsPage() {
   function perRubriek(pages) {
     var sum = {};
     (pages || []).forEach(function (p) {
-      var seg = String(p.key || '/').split('/')[1] || '';
+      var delen = String(p.key || '/').split('/');
+      if (TALEN[delen[1]]) delen.splice(1, 1); // /nl/huis/… → huis
+      var seg = delen[1] || '';
+      seg = SLUG_NL[seg] || seg; // Franse/Engelse rubrieknaam → zelfde rubriek als in het Nederlands
       var name = RUBRIEK[seg] || 'Andere';
       sum[name] = (sum[name] || 0) + p.views;
     });
@@ -323,7 +391,7 @@ function statsPage() {
       timeCharts(cf.perHour) +
       '<div class="st-grid">' +
         '<div class="st-card"><h2>Meest bekeken pagina’s</h2>' + list(cf.pages, null, 25, true) + '</div>' +
-        '<div class="st-card"><h2>Per rubriek</h2>' + list(perRubriek(cf.pages), null, 20) + '</div>' +
+        '<div class="st-card"><h2>Per rubriek</h2>' + list(perRubriek(cf.pages), null, 20) + '<p class="st-note">Alle talen samen.</p><h2 style="margin-top:18px">Per taal</h2>' + list(perTaal(cf.pages), null, 6) + '</div>' +
       '</div>' +
       '<div class="st-grid">' +
         '<div class="st-card"><h2>Waar komen ze vandaan</h2>' + list(cf.referrers, refLabel) + '</div>' +
@@ -354,7 +422,43 @@ function statsPage() {
         k(l.leerpad, 'volgen het leerpad Frans') + k(l.leerpad_actief, 'leerpad gebruikt, laatste ' + days + ' dagen') + k(l.lessen_klaar, 'lessen voltooid (samen)') +
         k(l.woorden, 'bewaren woorden in Mijn lijst') + k(l.community, 'doen mee in de community') +
       '</div>' + grafiek +
-      '<p class="st-note">' + nf.format(l.bevestigd || 0) + ' van de ' + nf.format(l.totaal || 0) + ' bevestigden hun e-mailadres of logden al eens in; ' + nf.format(l.google || 0) + ' via Google. Een account komt niet automatisch op de nieuwsbrief: alleen wie het vakje aanvinkt, komt in MailerLite (blok hieronder).</p></div>';
+      '<p class="st-note">' + nf.format(l.bevestigd || 0) + ' van de ' + nf.format(l.totaal || 0) + ' bevestigden hun e-mailadres of logden al eens in; ' + nf.format(l.google || 0) + ' via Google. Een account komt niet automatisch op de nieuwsbrief: alleen wie het vakje aanvinkt, komt in MailerLite (blok hieronder).</p>' +
+      '<button class="st-knop" id="toon-leden" type="button">Toon ledenlijst (e-mailadressen)</button><div id="ledenlijst"></div></div>';
+    document.getElementById('toon-leden').addEventListener('click', laadLeden);
+  }
+
+  var NB = { active: 'ja', unconfirmed: 'nog bevestigen', unsubscribed: 'uitgeschreven', bounced: 'bounce', junk: 'spam' };
+  var datum = function (s) { return s ? new Date(s).toLocaleDateString('nl-BE', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Paris' }) : '–'; };
+  function laadLeden() {
+    var knop = document.getElementById('toon-leden'), el = document.getElementById('ledenlijst');
+    knop.disabled = true; knop.textContent = 'Laden…';
+    fetch('/stats/leden', { credentials: 'same-origin' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        knop.remove();
+        if (!d || !d.configured) { el.innerHTML = '<p class="st-note">Nog niet gekoppeld (SUPABASE_SECRET_KEY ontbreekt).</p>'; return; }
+        if (d.error) { el.innerHTML = '<p class="st-note" style="color:var(--rouge)">' + esc(d.error) + '</p>'; return; }
+        var rows = d.rows || [];
+        if (!rows.length) { el.innerHTML = '<p class="st-note">Nog geen accounts.</p>'; return; }
+        var nbTxt = function (r) { return d.nieuwsbrief ? (r.nieuwsbrief ? (NB[r.nieuwsbrief] || r.nieuwsbrief) : 'nee') : '?'; };
+        el.innerHTML = '<div class="st-leden-wrap"><table class="st-leden"><thead><tr><th>E-mail</th><th>Naam</th><th>Aangemaakt</th><th>Laatst ingelogd</th><th>Via</th><th>Nieuwsbrief</th><th>Lessen</th><th>Woorden</th></tr></thead><tbody>' +
+          rows.map(function (r) {
+            return '<tr><td>' + esc(r.email) + (r.bevestigd ? '' : ' <span class="st-note">(niet bevestigd)</span>') + '</td><td>' + esc(r.naam || '') + '</td><td>' + datum(r.aangemaakt) + '</td><td>' + datum(r.login) + '</td><td>' + (r.google ? 'Google' : 'e-mail') + '</td><td>' + esc(nbTxt(r)) + '</td><td class="n">' + nf.format(r.lessen || 0) + '</td><td class="n">' + nf.format(r.woorden || 0) + '</td></tr>';
+          }).join('') + '</tbody></table></div>' +
+          '<p class="st-note">Nieuwsbrief = staat in de MailerLite-groep. Mail alleen wie daar "ja" heeft: de anderen gaven geen toestemming voor mailings. <a href="#" id="leden-csv">Download als CSV</a></p>';
+        document.getElementById('leden-csv').addEventListener('click', function (e) {
+          e.preventDefault();
+          var q = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
+          var csv = ['email;naam;aangemaakt;laatst_ingelogd;via;nieuwsbrief;lessen;woorden'].concat(rows.map(function (r) {
+            return [r.email, r.naam || '', datum(r.aangemaakt), datum(r.login), r.google ? 'Google' : 'e-mail', nbTxt(r), r.lessen || 0, r.woorden || 0].map(q).join(';');
+          })).join('\\n');
+          var a = document.createElement('a');
+          a.href = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' }));
+          a.download = 'cafe-leden-' + new Date().toISOString().slice(0, 10) + '.csv';
+          a.click();
+        });
+      })
+      .catch(function (e) { el.innerHTML = '<p class="st-note">Kon niet laden: ' + esc(e) + '</p>'; });
   }
 
   function renderNb(nb) {
@@ -367,13 +471,19 @@ function statsPage() {
       '<div class="st-kpi"><b>' + nf.format(nb.unsubscribed) + '</b><span>uitgeschreven</span></div></div></div>';
   }
 
+  var gesprongen = false;
+  function spring() {
+    if (gesprongen || !location.hash) return;
+    var doel = document.getElementById(location.hash.slice(1));
+    if (doel) { gesprongen = true; doel.scrollIntoView(); }
+  }
   var cur = '30';
   function load() {
     [].forEach.call(document.querySelectorAll('#range button'), function (x) { x.setAttribute('aria-pressed', x.dataset.d === cur ? 'true' : 'false'); });
     document.getElementById('cf').innerHTML = '<p class="st-note">Laden…</p>';
     fetch('/stats/data?days=' + cur, { credentials: 'same-origin' })
       .then(function (r) { if (r.status === 401) { location.reload(); return null; } return r.json(); })
-      .then(function (d) { if (!d) return; renderCf(d.cf); renderLeden(d.leden, d.days); renderNb(d.nieuwsbrief); })
+      .then(function (d) { if (!d) return; renderCf(d.cf); renderLeden(d.leden, d.days); renderNb(d.nieuwsbrief); spring(); })
       .catch(function (e) { document.getElementById('cf').innerHTML = '<p class="st-note">Kon niet laden: ' + esc(e) + '</p>'; });
   }
   document.getElementById('range').addEventListener('click', function (e) {
@@ -413,7 +523,11 @@ export async function stats(request, env) {
   }
 
   if (readCookie(request) !== good) {
-    return url.pathname.startsWith("/stats/data") ? json({ error: "niet ingelogd" }, 401) : loginPage(false);
+    return /^\/stats\/(data|leden)/.test(url.pathname) ? json({ error: "niet ingelogd" }, 401) : loginPage(false);
+  }
+
+  if (url.pathname.startsWith("/stats/leden")) {
+    return json(await ledenlijst(env).catch((e) => ({ configured: true, error: String(e) })));
   }
 
   if (url.pathname.startsWith("/stats/data")) {
