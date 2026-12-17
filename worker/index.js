@@ -57,7 +57,7 @@ const TAAL = "nl"; // oorspronkelijke taal: oude adressen zonder taal gaan hierh
 // Talen die af zijn en die de startpagina volgens de browser kiest. Zelfde lijst als `live` in scripts/build.mjs.
 const LIVE = ["nl", "fr", "en"];
 // Bestanden die voor alle talen dezelfde zijn en dus niet onder /nl/ staan.
-const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|llms(-full)?\.txt|404\.html|favicon\.ico|\.well-known|__wif)/;
 
 // Taal voor de startpagina: eerst de keuze uit de taalkiezer (cookie), dan de taal van de browser.
 // Nederlands, Frans en Duits naar hun eigen versie; alle andere talen naar Engels (zodra live).
@@ -119,7 +119,29 @@ export default {
     if (url.pathname === "/api/v") return countVisit(request, env, [HOOFDDOMEIN]);
     if (url.pathname === "/stats" || url.pathname.startsWith("/stats/")) return stats(request, env);
 
-    const res = await env.ASSETS.fetch(request);
+    // AI-agents: wie om Markdown vraagt, krijgt de Markdown-versie van een artikel (index.md naast index.html).
+    const wilMd = /text\/markdown/i.test(request.headers.get("accept") || "");
+    if (wilMd && url.pathname.endsWith("/")) {
+      const md = await env.ASSETS.fetch(new Request(`${url.origin}${url.pathname}index.md`, request));
+      if (md.ok) return new Response(md.body, { headers: { "content-type": "text/markdown; charset=utf-8", vary: "accept", "x-robots-tag": "noindex", "x-markdown-tokens": String(Math.ceil(Number(md.headers.get("content-length") || 0) / 4)) } });
+    }
+
+    let res = await env.ASSETS.fetch(request);
+    if (url.pathname.endsWith(".md") && res.ok) {
+      res = new Response(res.body, res);
+      res.headers.set("content-type", "text/markdown; charset=utf-8");
+      res.headers.set("x-robots-tag", "noindex");
+    }
+    if (/^\/llms(-full)?\.txt$/.test(url.pathname) && res.ok) {
+      res = new Response(res.body, res);
+      res.headers.set("content-type", "text/plain; charset=utf-8");
+    }
+    // Startpagina's per taal: wijs agents de weg naar llms.txt en de sitemap.
+    if (/^\/(nl|fr|en|de)\/$/.test(url.pathname) && res.ok) {
+      res = new Response(res.body, res);
+      res.headers.set("link", '</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"');
+      if (wilMd) res.headers.append("vary", "accept");
+    }
 
     // workers.dev (productie en previews) niet laten indexeren: zoekmachines
     // moeten alleen cafe.francemidi.com tonen.

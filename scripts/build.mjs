@@ -25,7 +25,7 @@ const LIVE = Object.keys(TALEN).filter((t) => TALEN[t].live);
 let TAAL = "nl";
 let PREFIX = "/" + TAAL;
 let T = TALEN.nl;
-const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|404\.html|favicon\.ico|__wif)/;
+const GEDEELD = /^\/(assets|og|audio|data|themakaarten|api|stats|sw\.js|manifest(-\w+)?\.webmanifest|offline-lijst\.json|zoek-index(-\w+)?\.json|sitemap\.xml|robots\.txt|llms(-full)?\.txt|404\.html|favicon\.ico|__wif)/;
 const FM = "https://francemidi.com";
 const STEUN = JSON.parse(fs.readFileSync(new URL("../data/steun.json", import.meta.url), "utf8"));
 const steunBoxNL = STEUN.url ? `<div class="box box-steun"><p class="box-title">☕ Steun deze gids</p><p>Alles hier is gratis en zonder reclame. Een kleine bijdrage helpt om dat zo te houden.</p><p><a class="btn btn-rouge" href="/steun/">Trakteer ons op een koffie</a></p></div>` : "";
@@ -237,7 +237,13 @@ function voetAnders() {
 const catNaam = (c) => (TAAL === "nl" ? c.name : T.cats[c.slug].name);
 const catIntro = (c) => (TAAL === "nl" ? c.intro : T.cats[c.slug].intro);
 
-function layout({ title, description, canonical, body, scripts = [], crumbs = [] }) {
+function layout({ title, description, canonical, body, scripts = [], crumbs = [], jsonld = null }) {
+  // Gestructureerde gegevens (schema.org) voor zoekmachines en AI-agents: WebSite op de startpagina,
+  // Article + BreadcrumbList op artikels (meegegeven via jsonld).
+  const ld = [];
+  if (canonical === "/") ld.push({ "@context": "https://schema.org", "@type": "WebSite", name: "France Midi Café", url: `${SITE}/${TAAL}/`, inLanguage: T.locale || "nl-BE", description, publisher: { "@type": "Organization", name: "France Midi", url: FM } });
+  if (jsonld) ld.push(...[].concat(jsonld));
+  const ldHtml = ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`).join("\n");
   const ogImg = ogBeeld(canonical, title, description, crumbs);
   const nl = TAAL === "nl", U = T.ui || {};
   const fullTitle = title ? `${title} · France Midi Café` : nl ? "Leven in Frankrijk, helder uitgelegd | France Midi Café" : T.titelHome;
@@ -272,6 +278,7 @@ function layout({ title, description, canonical, body, scripts = [], crumbs = []
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(title || "France Midi Café")}">
 <meta name="twitter:card" content="summary_large_image">
+${ldHtml}
 </head>
 <body>
 <div class="tricolore" aria-hidden="true"></div>
@@ -418,6 +425,14 @@ ${TAAL === "nl" ? `<div class="wrap">${nieuwsbrief("artikel:" + a.cat.slug + "/"
     canonical: `/${a.cat.slug}/${a.slug}/`,
     body,
     crumbs: [{ name: catNaam(a.cat), href: `/${a.cat.slug}/` }, { name: a.title }],
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.description, inLanguage: T.locale || "nl-BE", dateModified: isoDate(a.gecontroleerd), url: SITE + canon(`/${a.cat.slug}/${a.slug}/`), mainEntityOfPage: SITE + canon(`/${a.cat.slug}/${a.slug}/`), author: { "@type": "Organization", name: "France Midi", url: FM }, publisher: { "@type": "Organization", name: "France Midi", url: FM, logo: { "@type": "ImageObject", url: `${SITE}/assets/img/icon-512.png` } }, isBasedOn: (a.bronnen || []).map((b) => b.url).filter(Boolean) },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "France Midi Café", item: `${SITE}/${TAAL}/` },
+        { "@type": "ListItem", position: 2, name: catNaam(a.cat), item: SITE + canon(`/${a.cat.slug}/`) },
+        { "@type": "ListItem", position: 3, name: a.title, item: SITE + canon(`/${a.cat.slug}/${a.slug}/`) },
+      ] },
+    ],
   });
 }
 
@@ -1079,7 +1094,47 @@ const sitemapRegels = LIVE.flatMap((t) => URLS[t].map((u) => {
   return `  <url><loc>${SITE}/${t}${vertaalPad(t, u)}</loc><lastmod>${lastmods[t === "nl" ? u : `${t}:${u}`] || today}</lastmod>${links}</url>`;
 }));
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${meerTalig ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ""}>\n${sitemapRegels.join("\n")}\n</urlset>\n`);
-write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+write("robots.txt", `User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+
+// ---------- voor AI-agents: Markdown-versie van elk artikel, llms.txt en llms-full.txt ----------
+// Elk artikel krijgt naast index.html een index.md (zelfde map). De Worker geeft die terug aan wie
+// "Accept: text/markdown" vraagt. Zie ook CLAUDE.md.
+const mdArtikel = (a, t) => {
+  const pad = t === "nl" ? `/nl/${a.cat.slug}/${a.slug}/` : `/${t}${ART_PADEN[t].get(`/${a.cat.slug}/${a.slug}/`)}`;
+  const bronnen = (a.bronnen || []).map((b) => `- [${b.titel || b.url}](${b.url})`).join("\n");
+  const md = `# ${a.title}\n\n> ${a.description}\n\nBron: ${SITE}${pad}\nGecontroleerd bij de officiële bronnen op: ${isoDate(a.gecontroleerd)}\n\n${a.text.trim().replace(/\]\((\/[^)\s]*)\)/g, (m, u) => `](${SITE}${lokaal(u, t) || lokaal(u, "nl")})`)}\n${bronnen ? `\n## Officiële bronnen\n\n${bronnen}\n` : ""}`;
+  return { pad, md };
+};
+const MD = {};
+for (const t of LIVE) {
+  MD[t] = (t === "nl" ? articles : VERTAALD[t]).map((a) => ({ a, ...mdArtikel(a, t) }));
+  for (const { pad, md } of MD[t]) {
+    const f = path.join(DIST, pad.slice(1), "index.md");
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, md);
+  }
+}
+const TAALLABEL = { nl: "Nederlands", fr: "Français", en: "English", de: "Deutsch" };
+fs.writeFileSync(path.join(DIST, "llms.txt"), [
+  "# France Midi Café",
+  "",
+  "> Gratis, praktische kennisbank over leven in Frankrijk (huis, administratie, gezondheid, dagelijks leven, vervoer, werk, onderwijs, SOS) en taaltools voor Nederlandstaligen. Elk artikel is gecontroleerd bij de officiële Franse bronnen; de controledatum staat bij elk artikel. Een project van France Midi (https://francemidi.com).",
+  "",
+  "Elk artikel bestaat ook als Markdown: zet index.md achter het adres, of vraag de pagina op met de header Accept: text/markdown.",
+  "",
+  ...LIVE.flatMap((t) => [`## Artikels (${TAALLABEL[t] || t})`, "", ...CATEGORIES.flatMap((c) => MD[t].filter((x) => x.a.cat.slug === c.slug).map((x) => `- [${x.a.title}](${SITE}${x.pad}index.md): ${x.a.description}`)), ""]),
+  "## Taaltools (Nederlands)",
+  "",
+  ...TOOLS.map((tl) => `- [${tl.name}](${SITE}/nl${tl.href}): ${tl.text}`),
+  "",
+  "## Meer",
+  "",
+  `- [Alle Nederlandse artikels in één bestand](${SITE}/llms-full.txt)`,
+  `- [Sitemap](${SITE}/sitemap.xml)`,
+  `- [France Midi: verhuizen, kopen en verhuren in het zuiden van Frankrijk](${FM}/llms.txt)`,
+  "",
+].join("\n"));
+fs.writeFileSync(path.join(DIST, "llms-full.txt"), `# France Midi Café: alle artikels (Nederlands)\n\n` + MD.nl.map((x) => x.md).join("\n---\n\n"));
 
 
 // ---------- offline-app: manifest, lijst en service worker ----------
