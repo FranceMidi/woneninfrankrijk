@@ -1,7 +1,7 @@
 ---
 title: Je woning verhuren aan een vaste huurder
 description: Verhuur je een huis of appartement voor langere tijd? De regels voor het huurcontract, de borg, het energielabel en het opzeggen als verhuurder.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 19
 trefwoorden: [verhuren, verhuurder, bailleur, propriétaire, huurcontract, bail, location vide, location meublée, borg, dépôt de garantie, opzeggen, congé, DPE]
 kort:
@@ -34,7 +34,7 @@ Een gemeubelde woning moet een minimum aan meubilair hebben (bed, tafel, stoelen
 ## Voor je verhuurt
 
 - Gebruik een **huurcontract** volgens het wettelijke model.
-- Geef de huurder het pak **diagnoses**, met het energielabel (**DPE**). Woningen met label **G** mag je sinds 2025 niet meer verhuren, **F** vanaf 2028 en **E** vanaf 2034. Zie [verplichte diagnoses](/huis/diagnostics-bij-verkoop-en-verhuur/).
+- Geef de huurder het pak **diagnoses**, met het energielabel (**DPE**). Woningen met label **G** mag je sinds 2025 niet meer verhuren, **F** vanaf 2028 en **E** vanaf 2034. Zie [verplichte diagnoses](/huis/diagnostics-bij-verkoop-en-verhuur/). Verwarm je elektrisch en zit je op F of G, kijk dan of je DPE [na de nieuwe berekening van 2027](/huis/dpe-opnieuw-berekenen/) niet beter uitvalt.
 - Maak samen een **plaatsbeschrijving** (*état des lieux*) bij intrede en bij vertrek.
 - De huurder moet een **woonverzekering** hebben. Vraag elk jaar het attest.
 

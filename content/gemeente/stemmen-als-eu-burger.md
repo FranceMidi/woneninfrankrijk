@@ -1,7 +1,7 @@
 ---
 title: Stemmen in Frankrijk als Belg of Nederlander
 description: Als EU-burger mag je in Frankrijk stemmen voor de gemeenteraad en het Europees Parlement. Zo schrijf je je in.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 2
 trefwoorden: [stemmen, verkiezingen, élections, municipales, européennes, liste électorale complémentaire, kiezerslijst, stemrecht, gemeenteraad]
 kort:
@@ -12,6 +12,8 @@ kort:
 bronnen:
   - titel: "Service-public.fr: Droit de vote d'un citoyen européen en France (F1937)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1937
+  - titel: "Service-public.fr: procuration, nouvelle date limite (A19184)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A19184
 ---
 In een Frans dorp beslist de gemeenteraad over heel wat dat je dagelijks leven raakt: de school, de wegen, het bestemmingsplan. Als EU-burger mag je meebeslissen.
 
@@ -33,6 +35,12 @@ Je wordt **niet automatisch** ingeschreven. Je moet zelf vragen om op de aanvull
 - **Uiterste datum:** de **6e vrijdag** voor de eerste ronde van de verkiezing.
 
 Je inschrijving blijft geldig voor de volgende verkiezingen zolang je in de gemeente woont. Verhuis je binnen Frankrijk, dan schrijf je je opnieuw in in je nieuwe gemeente.
+
+## Niet thuis op de verkiezingsdag?
+
+Dan geef je een **volmacht** (*procuration*) aan iemand anders die op een Franse kiezerslijst staat. Vraag na op de mairie of die persoon ook voor deze verkiezing mag stemmen. De aanvraag start je online op maprocuration.gouv.fr of op papier, en je bevestigt ze bij de gendarmerie, de politie of het consulaat.
+
+Voor verkiezingen vanaf april 2027 is er een **uiterste datum**: je volmacht moet aangevraagd zijn tegen de **vrijdag voor de stemronde, middernacht**.
 
 ## Kandidaat zijn?
 

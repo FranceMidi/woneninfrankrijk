@@ -1,7 +1,7 @@
 ---
 title: Fiets en elektrische step
 description: Welke uitrusting verplicht is op je fiets, wanneer een helm moet en wat de regels zijn voor een elektrische step.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 10
 trefwoorden: [fiets, vélo, elektrische fiets, VAE, step, trottinette électrique, helm, casque, fluohesje, gilet, verlichting, bicycode, verzekering]
 kort:
@@ -40,6 +40,10 @@ Een fiets die je **nieuw koopt** bij een winkel, of tweedehands bij een professi
 ## Elektrische fiets
 
 Een **elektrische fiets** (*VAE, vélo à assistance électrique*) die ondersteunt tot 25 km/u en alleen als je trapt, valt onder dezelfde regels als een gewone fiets. Snellere modellen (speedpedelecs) zijn bromfietsen: kenteken, verzekering en helm verplicht.
+
+## Met de fiets op de trein
+
+In de meeste regionale treinen (TER, in Occitanie liO) mag je fiets mee. In de **TGV INOUI en Intercités** zijn de regels strenger: sinds 13 december 2026 zijn fatbikes, bakfietsen, longtails en fietsen met meer dan twee wielen er verboden. Meer in [trein en bus](/vervoer/trein-en-bus/).
 
 ## Elektrische step
 

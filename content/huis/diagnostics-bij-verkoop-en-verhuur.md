@@ -1,7 +1,7 @@
 ---
 title: Verplichte diagnoses bij verkoop en verhuur
 description: Wie in Frankrijk een huis verkoopt of verhuurt, moet een pak diagnoses laten maken. Welke, wanneer, en wat het energielabel (DPE) betekent.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 12
 trefwoorden: [diagnostic, DDT, dossier de diagnostic technique, DPE, energielabel, audit énergétique, amiante, asbest, plomb, lood, termites, termieten, électricité, gaz, assainissement, état des risques]
 kort:
@@ -14,6 +14,8 @@ bronnen:
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F10798
   - titel: "Service-public.fr: Diagnostic de performance énergétique, DPE (F16096)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F16096
+  - titel: "Service-public.fr: le calcul du DPE évolue au 1er janvier 2027 (A18446)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18446
 francemidi:
   - titel: HuisCheck voor je een huis koopt
     url: /huischeck/
@@ -44,7 +46,7 @@ In de Gard zijn vooral de *état des risques* (veel gemeenten liggen in een over
 
 De **DPE** (*diagnostic de performance énergétique*) geeft je huis twee letters van A tot G: een voor het energieverbruik en een voor de uitstoot. Een DPE gemaakt sinds 1 juli 2021 is **10 jaar geldig**.
 
-Sinds 1 januari 2026 telt elektriciteit gunstiger mee in de berekening. Een huis dat elektrisch verwarmd wordt, kan daardoor een beter label krijgen. Een oude DPE blijft geldig, maar je kunt hem gratis online laten bijwerken als het label verbetert.
+Vanaf **1 januari 2027** telt elektriciteit gunstiger mee in de berekening: de omrekenfactor gaat van 1,9 naar 1,7. Een huis dat elektrisch verwarmd wordt, kan daardoor een klasse beter scoren. Niemand gaat erop achteruit. Een oude DPE blijft geldig, maar je kunt hem gratis online laten bijwerken als het label verbetert. Hoe dat gaat, lees je in [je DPE opnieuw laten berekenen](/huis/dpe-opnieuw-berekenen/).
 
 ## Verhuur: de slechtste labels verdwijnen
 

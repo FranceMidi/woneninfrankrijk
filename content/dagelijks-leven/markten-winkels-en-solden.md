@@ -1,7 +1,7 @@
 ---
 title: Markten, winkels en soldenperiodes
 description: Wanneer de winkels open zijn, hoe de wekelijkse markt werkt en wanneer de solden beginnen. Plus je rechten als je iets terug wilt brengen.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 6
 trefwoorden: [markt, marché, winkels, openingsuren, zondag, solden, soldes, ruilen, terugbrengen, garantie, herroepingsrecht, boulangerie]
 kort:
@@ -12,6 +12,8 @@ kort:
 bronnen:
   - titel: "Service-public.fr: Soldes, règles à respecter (F24037)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F24037
+  - titel: "Service-public.fr: soldes d'hiver 2027 (A17952)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A17952
 francemidi:
   - titel: Online kopen en je herroepingsrecht
     url: /blog/online-kopen-herroepingsrecht-frankrijk/
@@ -45,13 +47,15 @@ Er zijn **twee soldenperiodes** per jaar, elk van **4 weken**, vanaf 8 uur 's oc
 | **Wintersolden** | Tweede woensdag van januari (of de eerste, als die tweede na de 12e valt) |
 | **Zomersolden** | Laatste woensdag van juni (of de voorlaatste, als die laatste na de 28e valt) |
 
-Sommige departementen (bijvoorbeeld in grensstreken en overzee) hebben andere data. De exacte data verschijnen elk jaar op de site van het ministerie van Economie.
+De **wintersolden 2027** lopen van woensdag **6 januari** tot dinsdag **2 februari**. Sommige departementen (in Lotharingen en overzee) hebben andere data. Online winkels volgen altijd de nationale data. De exacte data verschijnen elk jaar op service-public.fr.
+
+**Let op de doorstreepte prijs.** De oude prijs naast de soldenprijs moet de laagste prijs zijn die de winkel in de **30 dagen** voor de solden vroeg. Een opgeblazen "oude prijs" is verboden. Gesoldeerde en gewone artikelen moeten duidelijk uit elkaar te houden zijn.
 
 ## Ruilen en terugbrengen
 
 - In een **winkel** is de verkoper **niet verplicht** om iets te ruilen of terug te nemen, ook niet in de solden. Veel winkels doen het wel uit goodwill: vraag het bij de aankoop.
 - Is het product **defect** of niet zoals beloofd, dan geldt de **wettelijke garantie** (*garantie légale de conformité*), ook in de solden. De verkoper moet het herstellen, vervangen of terugbetalen.
-- **Online** gekocht? Dan heb je **14 dagen** om af te zien van je aankoop, zonder reden.
+- **Online** gekocht? Dan heb je **14 dagen** om af te zien van je aankoop, zonder reden, ook in de solden. Sinds 19 juni 2026 moet elke webwinkel een knop hebben om dat online te doen (*rétractation en un clic*).
 
 ## Handige zinnen
 
