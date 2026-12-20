@@ -1,7 +1,7 @@
 ---
 title: Brevet, lycée en Parcoursup
 description: Hoe het verder gaat na het collège. Het brevet, de keuze voor het lycée en hoe je via Parcoursup een plaats in het hoger onderwijs vraagt, met de data voor 2027.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 8
 trefwoorden: [brevet, DNB, lycée, bac, baccalauréat, Parcoursup, hoger onderwijs, université, BTS, vœux, seconde, inschrijving]
 kort:

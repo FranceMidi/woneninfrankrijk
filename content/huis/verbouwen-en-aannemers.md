@@ -1,7 +1,7 @@
 ---
 title: Verbouwen met een Franse aannemer
 description: Offertes, garanties en verzekeringen. Waar je op let als je een artisan inschakelt, en wat de garantie décennale is.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 8
 trefwoorden: [verbouwen, aannemer, artisan, devis, offerte, garantie décennale, dommages-ouvrage, réception, factuur, MaPrimeRénov]
 kort:
@@ -51,5 +51,7 @@ Na de werken teken je samen met de vakman een **procès-verbal de réception**. 
 ## 4. Premies
 
 Voor isolatie, een warmtepomp of andere energiebesparende werken bestaan er premies, zoals **MaPrimeRénov'**. De voorwaarden veranderen geregeld en je moet bijna altijd werken met een vakman met het label **RGE**. Begin bij **France Rénov'** (france-renov.gouv.fr): daar krijg je gratis en onafhankelijk advies. Pas op voor bedrijven die je opbellen met "gratis" isolatie.
+
+Vervang je je verwarmingsketel, dan is een **thermostaat** al sinds 2018 verplicht. Voor nieuwbouw met een bouwaanvraag vanaf 1 januari 2027 moet er een regeling per woning zijn met minstens de standen comfort, verlaagd, vorstvrij en uit. Voor bestaande woningen komt die plicht er pas in 2030. Een eenvoudige programmeerbare thermostaat volstaat, hij hoeft niet "slim" te zijn.
 
 > **Handige zin:** *« Pouvez-vous me faire un devis détaillé, avec votre attestation d'assurance décennale ? »*

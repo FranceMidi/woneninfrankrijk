@@ -1,7 +1,7 @@
 ---
 title: Ziek als werknemer (arrêt de travail)
 description: Je bent ziek en kunt niet werken. Wanneer je je werkgever moet verwittigen, hoeveel dagen je niets krijgt, en hoeveel de ziekteverzekering betaalt.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 12
 trefwoorden: [ziek, ziekteverlof, arrêt de travail, arrêt maladie, indemnités journalières, IJ, carence, wachtdagen, werkgever, CPAM]
 kort:
@@ -10,6 +10,8 @@ kort:
   - Je krijgt 50% van je dagloon, met een maximum
   - Na 1 jaar bij je werkgever vult die het bedrag aan, vanaf de 8e dag
 bronnen:
+  - titel: "Service-public.fr: indemnités journalières AT-MP limitées à 4 ans (A18969)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18969
   - titel: "Service-public.fr: Arrêt maladie, indemnités journalières versées au salarié (F2022)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2022
 ---
@@ -23,7 +25,7 @@ Ben je in loondienst in Frankrijk en word je ziek, dan heb je recht op een vergo
 
 ## Hoeveel krijg je?
 
-- **Wachtdagen** (*délai de carence*): de eerste **3 dagen** krijg je niets van de ziekteverzekering. Dat geldt bij elk nieuw ziekteverlof. Bij een arbeidsongeval of beroepsziekte is er geen wachttijd.
+- **Wachtdagen** (*délai de carence*): de eerste **3 dagen** krijg je niets van de ziekteverzekering. Dat geldt bij elk nieuw ziekteverlof. Bij een arbeidsongeval of beroepsziekte is er geen wachttijd. Voor een arbeidsongeval vanaf 1 januari 2027 krijg je de dagvergoedingen wel maximaal **4 jaar**; daarna volgt een andere regeling voor blijvende arbeidsongeschiktheid.
 - Daarna: **50% van je dagloon**, met een maximum van ongeveer **43,67 euro bruto per dag** (het loon telt maar mee tot 1,4 keer het minimumloon).
 
 Om er recht op te hebben, moet je bijvoorbeeld minstens **150 uur** gewerkt hebben in de 3 maanden voor je ziekte.

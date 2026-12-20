@@ -1,7 +1,7 @@
 ---
 title: Elektriciteit, water en internet aansluiten
 description: Wat regel je als je een huis betrekt? Stroom, water en internet in Frankrijk, met de woorden die je op de facturen tegenkomt.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 4
 trefwoorden: [EDF, elektriciteit, stroom, Linky, PDL, compteur, water, internet, box, fibre, heures creuses]
 kort:
@@ -11,6 +11,10 @@ kort:
 bronnen:
   - titel: "Service-public.fr: Je déménage en France (F14128)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F14128
+  - titel: "Service-public.fr: prix repère du gaz au 1er janvier 2027 (A19181)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A19181
+  - titel: "Service-public.fr: chèque énergie 2027 (A17885)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A17885
   - titel: "Energie-info.fr: le médiateur national de l'énergie"
     url: https://www.energie-info.fr/
 francemidi:
@@ -35,7 +39,15 @@ Je kiest ook een **puissance** (aansluitwaarde in kVA) en een tarief: één prij
 
 ## Gas
 
-Veel huizen in het zuiden hebben geen aardgas. Dan verwarm je met elektriciteit, een warmtepomp (*pompe à chaleur*), hout of stookolie (*fioul*), of met een gastank (*citerne de gaz*) of flessen.
+Veel huizen in het zuiden hebben geen aardgas. Dan verwarm je met elektriciteit, een warmtepomp (*pompe à chaleur*), hout of stookolie (*fioul*), of met een [gastank](/huis/gastank-en-propaan/) (*citerne de gaz*) of flessen.
+
+Heb je wel aardgas, dan kies je ook hier zelf je leverancier. Veel contracten volgen de **prix repère**: een referentieprijs die de energieregulator (CRE) elke maand bekendmaakt. Op 1 januari 2027 stijgt die met 3,9%, tot 214,37 euro per MWh. Met een contract met vaste prijs (*prix fixe*) merk je dat niet.
+
+## De chèque énergie
+
+Met een bescheiden inkomen krijg je elk jaar automatisch een **chèque énergie**: een cheque waarmee je een deel van je energiefactuur betaalt (stroom, gas, stookolie, hout). De belastingen bepalen wie er recht op heeft, op basis van je inkomen en je gezin. Je hoeft dus eerst een Franse belastingaangifte te doen.
+
+De cheques voor 2027 worden verstuurd vanaf **14 januari 2027**. In 2026 lag het bedrag tussen 48 en 277 euro. Pas op met e-mails over de chèque énergie: de overheid vraagt nooit je bankgegevens. Alles staat op chequeenergie.gouv.fr.
 
 ## Water
 

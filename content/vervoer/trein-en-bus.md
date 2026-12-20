@@ -1,7 +1,7 @@
 ---
 title: Met de trein en de bus
 description: TGV, Intercités en TER, de kortingskaarten van de SNCF en de regionale bussen. Zo reis je zonder auto in het zuiden.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-20
 volgorde: 9
 trefwoorden: [trein, train, SNCF, TGV INOUI, Ouigo, Intercités, TER, liO, bus, carte Avantage, Senior, korting, SNCF Connect]
 kort:
@@ -10,6 +10,8 @@ kort:
   - Carte Avantage Senior vanaf 60 jaar, ook voor korting op TER in sommige regio's
   - In Occitanie heet het regionale net van trein en bus liO
 bronnen:
+  - titel: "Service-public.fr: vélos dans les TGV INOUI et Intercités (A19110)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A19110
   - titel: "SNCF Voyageurs: Carte Avantage Senior"
     url: https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/en-france/tarifs-grandes-lignes/carte-avantage/carte-avantage-senior/
   - titel: "SNCF Connect"
@@ -54,7 +56,7 @@ In de regio Occitanie heten de regionale treinen en bussen **liO**. Dienstregeli
 
 - Heb je een papieren TER-ticket en staat er op het perron een automaat om te valideren (*composteur*), stempel het dan voor je instapt.
 - Bij **staking** (*grève*) rijden er minder treinen. De SNCF kondigt dat de dag voordien aan in de app.
-- Een fiets mag mee op de meeste TER's, in de TGV alleen gedemonteerd of op gereserveerde plaatsen.
+- Een fiets mag mee op de meeste TER's. In de **TGV INOUI en Intercités** mag hij mee op de voorziene fietsplaatsen, of als vouwfiets of gedemonteerd in een hoes van maximaal 90 x 130 x 50 cm. Sinds 13 december 2026 zijn **fatbikes**, fietsen met meer dan twee wielen en fietsen langer dan een gewone fiets daar verboden, net als bakfietsen, ligfietsen en longtails. Te grote bagage kost 50 euro boete per stuk.
 
 ## Handige zinnen
 
