@@ -53,3 +53,4 @@ In Occitanie, the regional trains and buses are called **liO**. Timetables and f
 - If you have a paper TER ticket and there's a **validating machine** (*composteur*) on the platform, stamp it before boarding.
 - During a **strike** (*grève*), there are fewer trains. The SNCF announces it the day before in the app.
 - You can take a bike on most TER trains; on the TGV, only dismantled or in reserved spaces.
+- Arriving by train but need a **car** after all? You can hire one at the stations in Nîmes, Montpellier and Avignon. Compare the rental companies' prices on <a href="https://www.discovercars.com/?a_aid=kguldent&amp;a_bid=f29909e9" target="_blank" rel="sponsored noopener">DiscoverCars</a>. That is a partner link: we receive a small fee, you pay nothing extra.

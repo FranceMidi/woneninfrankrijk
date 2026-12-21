@@ -63,3 +63,4 @@ In de regio Occitanie heten de regionale treinen en bussen **liO**. Dienstregeli
 - *Un aller-retour pour Nîmes, s'il vous plaît.* (Een heen-en-terug naar Nîmes, alstublieft.)
 - *Le train a du retard ?* (Heeft de trein vertraging?)
 - *C'est quel quai ?* (Welk perron is het?)
+- Kom je met de trein en heb je daarna toch een **auto** nodig? Aan de stations van Nîmes, Montpellier en Avignon kan je een wagen huren. De prijzen van de verhuurbedrijven vergelijk je via <a href="https://www.discovercars.com/?a_aid=kguldent&amp;a_bid=f29909e9" target="_blank" rel="sponsored noopener">DiscoverCars</a>. Dat is een partnerlink: wij krijgen een kleine vergoeding, jij betaalt niets extra.

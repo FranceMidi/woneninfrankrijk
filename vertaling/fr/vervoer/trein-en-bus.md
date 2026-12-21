@@ -53,3 +53,4 @@ En Occitanie, les trains et bus régionaux s'appellent **liO**. Horaires et tari
 - Si vous avez un billet TER papier et qu'un **composteur** se trouve sur le quai, validez-le avant de monter.
 - En cas de **grève**, il y a moins de trains. La SNCF l'annonce la veille dans l'application.
 - Un vélo peut monter dans la plupart des TER ; dans le TGV, seulement démonté ou sur des places réservées.
+- Vous arrivez en train mais il vous faut quand même une **voiture** ? Vous pouvez en louer une dans les gares de Nîmes, Montpellier et Avignon. Comparez les prix des loueurs sur <a href="https://www.discovercars.com/?a_aid=kguldent&amp;a_bid=f29909e9" target="_blank" rel="sponsored noopener">DiscoverCars</a>. C'est un lien partenaire : nous recevons une petite commission, vous ne payez rien de plus.
