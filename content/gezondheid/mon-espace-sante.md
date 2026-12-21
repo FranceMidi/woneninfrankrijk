@@ -1,7 +1,7 @@
 ---
 title: Mon espace santé, je digitale medisch dossier
 description: Iedereen met een Franse ziekteverzekering krijgt een online gezondheidsruimte met je medisch dossier, berichten van artsen en je vaccinaties. Hoe je het activeert en wie erin kan kijken.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-21
 volgorde: 18
 trefwoorden: [Mon espace santé, DMP, dossier médical partagé, medisch dossier, carte Vitale, ameli, messagerie, gezondheidsruimte, 3422]
 kort:
@@ -10,6 +10,8 @@ kort:
   - Bevat je medisch dossier, een beveiligde berichtendienst en een agenda
   - Jij beslist welke zorgverleners erin kunnen kijken
 bronnen:
+  - titel: "Service-public.fr: Dossier médical partagé, nouveautés depuis le 11 décembre 2026 (A19183)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A19183
   - titel: "Service-public.fr: Mon espace santé (F10872)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F10872
 francemidi:
@@ -43,6 +45,9 @@ Kinderen hebben er ook een, beheerd door de ouders. Op 18 jaar krijgen ze berich
 - de zorgverleners die je toelating geeft, en je behandelend team
 - apps die je zelf toelaat
 - in **nood**: artsen en de arts van de 15, tenzij je dat weigert
+- de **arbeidsgeneesheer** (*médecin du travail*): alleen met jouw uitdrukkelijke toestemming en alleen wat nodig is. Weigeren mag, zonder gevolgen.
+
+Sinds december 2026 komt ook je **ontslagbrief van het ziekenhuis** digitaal in je dossier en in je berichtenbox. Wil je toch een papieren exemplaar, vraag het dan.
 
 Je kan bepaalde artsen **blokkeren** en afzonderlijke documenten **verbergen**.
 

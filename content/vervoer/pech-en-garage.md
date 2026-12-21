@@ -1,7 +1,7 @@
 ---
 title: Pech onderweg en de garage
 description: Panne op de autosnelweg? Dan mag alleen een erkende takeldienst komen, tegen een vast tarief. Wat je doet bij pech, wat het kost in 2026 en hoe je een goede garage vindt.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-21
 volgorde: 15
 trefwoorden: [pech, panne, dépannage, dépanneuse, takeldienst, remorquage, autosnelweg, autoroute, garage, garagiste, onderhoud, révision, assistance]
 kort:
@@ -10,6 +10,8 @@ kort:
   - "Op gewone wegen bel je je eigen assistance"
   - "Vraag bij de garage altijd eerst een devis"
 bronnen:
+  - titel: "Service-public.fr: un garagiste est-il responsable d'une pièce défectueuse ? (A19193)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A19193
   - titel: "Arrêté du 8 décembre 2025: tarieven dépannage op autosnelwegen (tarieflijst VINCI Autoroutes, januari 2026)"
     url: https://www.vinci-autoroutes.com/static/2ede13aa8e060e142c47db7a06f3afc9/tarifs-depannage-janv2026.pdf
   - titel: "Service-public.fr: Achat d'un produit : garantie légale de conformité (F11094)"
@@ -49,6 +51,7 @@ Bel je eigen **assistance**: het nummer staat op je groene kaart, je verzekering
 - Vraag altijd eerst een **devis** (een prijsofferte) voor grotere werken. Een garagist mag niet zomaar meer werk doen dan je goedkeurde.
 - Voor het onderhoud (*révision*) volg je het boekje van je merk. Een onafhankelijke garage mag dat ook, je garantie blijft geldig.
 - Op nieuwe onderdelen heb je **2 jaar wettelijke garantie**.
+- Gaat een onderdeel dat de garage plaatste later stuk, dan is de **garagist aansprakelijk**, ook als hij zelf geen fout maakte. Zo oordeelde het Hof van Cassatie in november 2026. Hij kan de kosten zelf terugvragen aan de fabrikant; jij spreekt de garage aan.
 
 ## Handige woorden
 

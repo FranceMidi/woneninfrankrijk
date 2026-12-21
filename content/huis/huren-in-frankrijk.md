@@ -1,7 +1,7 @@
 ---
 title: Een woning huren in Frankrijk
 description: Huurcontract, borg, plaatsbeschrijving en verzekering. Wat je moet weten voor je tekent, en hoe je je borg terugkrijgt.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-21
 volgorde: 1
 trefwoorden: [huur, bail, borg, waarborg, dépôt de garantie, état des lieux, location, meublé, vide]
 kort:
@@ -10,6 +10,8 @@ kort:
   - Woonverzekering is verplicht voor de huurder
   - Borg terug binnen 1 maand als alles in orde is, anders binnen 2 maanden
 bronnen:
+  - titel: "Service-public.fr: impayés de loyer et aides au logement, ce qui change en 2027 (A18832)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18832
   - titel: "Service-public.fr: Dépôt de garantie dans un bail d'habitation (F31269)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F31269
   - titel: "Service-public.fr: assurance habitation du locataire (F31300)"
@@ -51,6 +53,10 @@ Na het teruggeven van de sleutels heeft de verhuurder:
 - **2 maanden** als er verschillen zijn. Hij mag dan kosten inhouden, maar moet ze kunnen verantwoorden (met een offerte of factuur).
 
 Te laat? Dan is de verhuurder per begonnen maand vertraging **10% van de maandhuur** extra verschuldigd. Geef bij vertrek wel je nieuwe adres door, anders geldt die boete niet.
+
+## Problemen met betalen?
+
+Kun je je huur even niet betalen, praat dan meteen met je verhuurder en met de Caf als je een huurtoelage krijgt. Met een betalingsplan dat de Caf of MSA goedkeurt, blijf je de toelage normaal houden. Vanaf 2027 geldt een achterstand als die boven 450 euro komt of na 3 maanden niet betalen.
 
 ## Woonverzekering
 
