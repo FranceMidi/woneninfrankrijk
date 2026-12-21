@@ -1,7 +1,7 @@
 ---
 title: Je woning verhuren aan een vaste huurder
 description: Verhuur je een huis of appartement voor langere tijd? De regels voor het huurcontract, de borg, het energielabel en het opzeggen als verhuurder.
-gecontroleerd: 2026-12-20
+gecontroleerd: 2026-12-21
 volgorde: 19
 trefwoorden: [verhuren, verhuurder, bailleur, propriétaire, huurcontract, bail, location vide, location meublée, borg, dépôt de garantie, opzeggen, congé, DPE]
 kort:
@@ -10,6 +10,8 @@ kort:
   - Opzeggen als verhuurder kan alleen tegen het einde van het contract en om een geldige reden
   - Bij een lege woning moet je opzegging minstens 6 maanden vooraf toekomen
 bronnen:
+  - titel: "Service-public.fr: impayés de loyer et aides au logement, ce qui change en 2027 (A18832)"
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18832
   - titel: "Service-public.fr: Préavis et formalités du congé donné par le propriétaire (F929)"
     url: https://www.service-public.gouv.fr/particuliers/vosdroits/F929
   - titel: "Service-public.fr: Dépôt de garantie dans un bail d'habitation (F31269)"
@@ -41,6 +43,12 @@ Een gemeubelde woning moet een minimum aan meubilair hebben (bed, tafel, stoelen
 ## De borg teruggeven
 
 Je stort de borg terug binnen **1 maand** na vertrek als de plaatsbeschrijving overeenkomt, en binnen **2 maanden** als er schade is (dan mag je de herstelkosten aftrekken, met bewijs). Ben je te laat, dan moet je een boete van 10% van de maandhuur per begonnen maand betalen.
+
+## Als de huurder niet betaalt
+
+Betaalt je huurder niet meer, en krijgt hij een huurtoelage van de Caf of de MSA, dan moet je dat binnen **2 maanden** melden, anders riskeer je een boete. Vanaf **1 januari 2027** spreekt men van een huurachterstand zodra die **boven 450 euro** komt, of na **3 maanden** niet betalen, ook als het bedrag lager is. De toelage blijft in principe naar de huurder gaan, ook als het contract afloopt, tenzij de commissie voor het voorkomen van uithuiszettingen anders beslist.
+
+Praat eerst met je huurder: vaak is een betalingsplan de snelste oplossing.
 
 ## Opzeggen als verhuurder
 
