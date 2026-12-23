@@ -149,11 +149,15 @@ function linksLokaal(html, taal) {
 function talenVan(sleutel, taal) {
   return Object.keys(TALEN).filter((t) => (TALEN[t].live || t === taal) && BESTAAT[t]?.has(sleutel));
 }
+// x-default (voor alle andere talen): de Engelse versie van dezelfde pagina, anders de eerste live taal.
+// Nooit "/": die stuurt door per browsertaal, en Google koos ze daardoor boven /nl/ en /en/ (23/12/2026).
+const xDefault = (talen) => (talen.includes("en") ? "en" : talen[0]);
 function afwerken({ taal, sleutel, html }) {
   const talen = talenVan(sleutel, taal);
   const url = (t) => `${SITE}/${t}${vertaalPad(t, sleutel)}`;
+  const live = talen.filter((t) => TALEN[t].live);
   const alt = TALEN[taal].live && talen.length > 1
-    ? talen.filter((t) => TALEN[t].live).map((t) => `<link rel="alternate" hreflang="${t}" href="${url(t)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${SITE}/">\n`
+    ? live.map((t) => `<link rel="alternate" hreflang="${t}" href="${url(t)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${url(xDefault(live))}">\n`
     : "";
   const kiezer = talen.length > 1
     ? `<nav class="talen" aria-label="${taal === "nl" ? "Taal" : TALEN[taal].ui.taal}">${talen.map((t) => (t === taal ? `<span aria-current="true" lang="${t}" title="${TALEN[t].taalNaam}">${t.toUpperCase()}</span>` : `<a href="${url(t).slice(SITE.length)}" hreflang="${t}" lang="${t}" title="${TALEN[t].taalNaam}" data-taal="${t}">${t.toUpperCase()}</a>`)).join("")}</nav>`
@@ -1090,7 +1094,7 @@ const today = isoDate(new Date());
 const meerTalig = LIVE.length > 1;
 const sitemapRegels = LIVE.flatMap((t) => URLS[t].map((u) => {
   const alt = meerTalig ? talenVan(u, t).filter((x) => TALEN[x].live) : [];
-  const links = alt.length > 1 ? alt.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}/${x}${vertaalPad(x, u)}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>` : "";
+  const links = alt.length > 1 ? alt.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}/${x}${vertaalPad(x, u)}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/${xDefault(alt)}${vertaalPad(xDefault(alt), u)}"/>` : "";
   return `  <url><loc>${SITE}/${t}${vertaalPad(t, u)}</loc><lastmod>${lastmods[t === "nl" ? u : `${t}:${u}`] || today}</lastmod>${links}</url>`;
 }));
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${meerTalig ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ""}>\n${sitemapRegels.join("\n")}\n</urlset>\n`);
