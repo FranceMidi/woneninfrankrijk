@@ -1,15 +1,17 @@
 ---
 title: Naar de tandarts in Frankrijk
 description: Hoeveel betaalt de ziekteverzekering terug, wat is 100% Santé, en waarom je altijd een devis krijgt voor een kroon of prothese.
-gecontroleerd: 2026-12-08
+gecontroleerd: 2026-12-28
 volgorde: 5
 trefwoorden: [tandarts, dentiste, chirurgien-dentiste, tanden, kroon, couronne, prothese, 100% Santé, devis, orthodontie, beugel]
 kort:
-  - Consultaties en verzorging worden voor 60% van het basistarief terugbetaald
+  - Sinds 1 januari 2027 betaalt de ziekteverzekering nog 50% van het basistarief terug (was 60%)
   - Met 100% Santé betaal je niets bij voor bepaalde kronen, bruggen en prothesen
   - Voor een prothese moet de tandarts je vooraf een devis geven
   - Je mag rechtstreeks naar de tandarts, zonder verwijzing
 bronnen:
+  - titel: "Légifrance: arrêté du 18 décembre 2026 fixant le taux de la participation des assurés (JO du 19/12/2026)"
+    url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296099
   - titel: "Service-public.fr: Remboursement des soins dentaires (A15499)"
     url: https://www.service-public.gouv.fr/particuliers/actualites/A15499
   - titel: "Justice.fr: Remboursement des soins dentaires"
@@ -21,9 +23,11 @@ Een tandarts vinden is in sommige landelijke streken niet eenvoudig. Begin er du
 
 | Behandeling | Terugbetaling Assurance Maladie |
 |---|---|
-| Consultatie, tandsteen verwijderen, gaatje vullen, zenuwbehandeling, trekken | **60%** van het conventionele tarief |
-| Kronen, bruggen, prothesen | **60%** van een basistarief dat vaak veel lager ligt dan de echte prijs |
+| Consultatie, tandsteen verwijderen, gaatje vullen, zenuwbehandeling, trekken | **50%** van het conventionele tarief |
+| Kronen, bruggen, prothesen | **50%** van een basistarief dat vaak veel lager ligt dan de echte prijs |
 | Orthodontie (beugel) voor kinderen | met voorafgaand akkoord, per semester |
+
+Tot eind 2026 was dat **60%**; sinds **1 januari 2027** is het **50%**. Een consultatie van 23 euro levert je nu 11,50 euro op in plaats van 13,80 euro, min de vaste bijdrage van 2 euro.
 
 Het verschil betaalt je **mutuelle**, of jijzelf. Voor prothesen kan dat stevig oplopen. Lees ook [De mutuelle](/gezondheid/mutuelle/).
 
